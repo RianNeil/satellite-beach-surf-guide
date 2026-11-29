@@ -46,3 +46,13 @@ Times are ISO 8601 in `America/New_York` unless noted. `generated_at` is when th
 `sources.waves` is NDBC 41113, or 41009 if the nearshore buoy has no wave height. `sources.wind` is the NWS Melbourne hourly forecast for the Satellite Beach gridpoint. Earlier hours that the hourly forecast has already dropped are filled from that same grid. `sources.tides` is NOAA CO-OPS 8721604 (Port Canaveral, Trident Pier), not the beach. `sources.rip` is the Satellite Beach section of the Melbourne surf zone forecast. A failed fetch keeps the last good value and sets `stale` to true.
 
 Header chip colors: green is `GO`, blue is `CAUTION`, red is `AVOID`. The bar uses `GO`, `OK`, and `AVOID` for those same colors. An hour is red when rip risk is high or onshore or cross-onshore wind is over 10 knots. An hour is green when waves are 1–4 ft, wind is offshore or under 8 knots, and the hour is not within 60 minutes of low tide. Every other hour is blue. The same measured wave height is used for every hour.
+
+## Tests
+
+Ability scores, daylight peaks, the offshore wind-cell check, and NWS rip parsing:
+
+```bash
+node --test scoring/surf-score.test.js
+```
+
+The same command runs in GitHub Actions on pull requests.
