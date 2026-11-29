@@ -91,7 +91,7 @@
       flex: 1;
       min-height: 0;
       display: grid;
-      grid-template-rows: 368px 124px 104px minmax(120px, 1fr) 186px;
+      grid-template-rows: 316px 168px 94px minmax(0, 1fr) 150px;
       gap: 10px;
       padding: 12px 22px 8px;
     }
@@ -105,16 +105,18 @@
 
     .conditions {
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      grid-template-rows: auto auto 1fr;
-      column-gap: 18px;
-      padding: 16px 22px 12px;
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      grid-template-rows: auto auto minmax(0, 1fr);
+      column-gap: 28px;
+      row-gap: 2px;
+      padding: 12px 26px 10px;
     }
+    .title-block { grid-column: 1; grid-row: 1; align-self: end; min-width: 0; }
     .title-block h1 {
       margin: 0;
       font-family: "Oswald", "Arial Narrow", sans-serif;
       font-weight: 700;
-      font-size: 54px;
+      font-size: 48px;
       line-height: 0.95;
       letter-spacing: 0.01em;
       text-transform: uppercase;
@@ -130,13 +132,18 @@
       color: #6a4a34;
     }
     .clock {
+      grid-column: 2;
+      grid-row: 1;
+      justify-self: end;
+      align-self: start;
       text-align: right;
+      min-width: 0;
     }
     .clock .date {
       margin: 0;
       font-family: "Oswald", sans-serif;
       font-weight: 700;
-      font-size: 28px;
+      font-size: 24px;
       letter-spacing: 0.04em;
       text-transform: uppercase;
     }
@@ -144,9 +151,10 @@
       margin: 0;
       font-family: "Oswald", sans-serif;
       font-weight: 700;
-      font-size: 40px;
+      font-size: 36px;
       line-height: 1;
       letter-spacing: 0.03em;
+      white-space: nowrap;
     }
     .clock .updated {
       margin: 4px 0 0;
@@ -165,45 +173,48 @@
       font-family: "Oswald", sans-serif;
       letter-spacing: 0.08em;
     }
-    .chip-row { grid-column: 1; align-self: center; }
+    .chip-row { grid-column: 1; grid-row: 2; align-self: end; }
     .chip {
       display: inline-block;
-      margin: 8px 0 0;
-      padding: 6px 16px 4px;
+      margin: 6px 0 0;
+      padding: 5px 16px 3px;
       border: 3px solid #3a2214;
       border-radius: 12px;
       background: #ffd000;
       color: #3a2214;
       font-family: "Oswald", sans-serif;
       font-weight: 700;
-      font-size: 30px;
+      font-size: 32px;
       letter-spacing: 0.03em;
       text-transform: uppercase;
-      line-height: 1.1;
+      line-height: 1.05;
     }
     .reads {
       grid-column: 1;
+      grid-row: 3;
       list-style: none;
-      margin: 8px 0 0;
+      margin: 6px 0 0;
       padding: 0;
       display: flex;
       flex-direction: column;
-      justify-content: center;
-      gap: 7px;
+      justify-content: space-between;
+      gap: 6px;
+      min-height: 0;
     }
     .reads li {
       display: flex;
       align-items: center;
-      gap: 10px;
-      min-height: 32px;
+      gap: 12px;
+      min-height: 0;
       font-family: "Oswald", sans-serif;
       font-weight: 500;
-      font-size: 23px;
+      font-size: 30px;
       letter-spacing: 0.02em;
       text-transform: uppercase;
-      line-height: 1.1;
+      line-height: 1.05;
+      white-space: nowrap;
     }
-    .reads svg { width: 28px; height: 28px; flex: none; }
+    .reads svg { width: 34px; height: 34px; flex: none; }
     .tide-wrap {
       grid-column: 2;
       grid-row: 2 / span 2;
@@ -216,16 +227,19 @@
       width: 100%;
       flex: 1;
       min-height: 0;
+      display: block;
     }
     .tide-caption {
       display: flex;
       justify-content: space-between;
-      gap: 12px;
-      margin: 0;
+      align-items: baseline;
+      gap: 16px;
+      margin: 2px 0 0;
       font-family: "Nunito", Arial, sans-serif;
-      font-size: 16px;
+      font-size: 18px;
       font-weight: 800;
       color: #3a2214;
+      white-space: nowrap;
     }
     .tide-caption .water { color: #127ea8; }
 
@@ -251,37 +265,49 @@
     .swatch.go { background: #1cbf62; }
     .swatch.ok { background: #1a90f0; }
     .swatch.avoid { background: #f04830; }
-    .bar-wrap { position: relative; margin-top: 22px; }
-    .bar {
+    .bar-wrap { position: relative; flex: 1; min-height: 0; }
+    .hours {
+      display: grid;
+      grid-template-columns: repeat(var(--hours, 13), minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 36px;
+      height: calc(100% - 36px);
+      align-content: stretch;
+    }
+    .hour-cell {
       display: flex;
-      height: 36px;
+      flex-direction: column;
+      align-items: stretch;
+      justify-content: flex-start;
+      gap: 8px;
+      min-width: 0;
+    }
+    .seg {
+      height: 44px;
       border: 3px solid #3a2214;
       border-radius: 10px;
-      overflow: hidden;
-      background: #efe2cc;
     }
-    .seg { flex: 1; }
     .seg.go { background: #1cbf62; }
     .seg.ok { background: #1a90f0; }
     .seg.avoid { background: #f04830; }
-    .seg.missing { background: repeating-linear-gradient(135deg, #1a90f0, #1a90f0 8px, #8ec4f6 8px, #8ec4f6 14px); }
-    .tick-labels { display: flex; margin-top: 3px; }
-    .tick-labels span {
-      flex: 1;
+    .hour-cell span {
       text-align: center;
       font-family: "Oswald", sans-serif;
-      font-size: 16px;
+      font-size: 24px;
       font-weight: 700;
       letter-spacing: 0.01em;
+      line-height: 1;
       color: #3a2214;
+      white-space: nowrap;
     }
     .now {
       position: absolute;
-      top: -28px;
+      top: 0;
       z-index: 2;
       display: flex;
       flex-direction: column;
       align-items: center;
+      transform: translateX(-50%);
       pointer-events: none;
     }
     .now-pill {
@@ -291,14 +317,15 @@
       padding: 1px 10px 0;
       font-family: "Oswald", sans-serif;
       font-weight: 700;
-      font-size: 16px;
+      font-size: 18px;
       letter-spacing: 0.04em;
+      line-height: 1.15;
       white-space: nowrap;
     }
     .now-dot {
-      width: 14px;
-      height: 14px;
-      margin-top: 16px;
+      width: 16px;
+      height: 16px;
+      margin-top: 22px;
       border: 3px solid #3a2214;
       border-radius: 50%;
       background: #fff;
@@ -332,11 +359,11 @@
       color: #3a2214;
     }
 
-    .scene-row { position: relative; min-height: 0; }
+    .scene-row { position: relative; min-height: 0; overflow: hidden; }
     .scene-art { position: absolute; inset: 0; width: 100%; height: 100%; }
-    .sign, .tower { position: absolute; bottom: 8px; }
-    .sign { left: 18px; width: 230px; height: 148px; }
-    .tower { right: 36px; width: 200px; height: 176px; }
+    .sign, .tower { position: absolute; }
+    .sign { left: 28px; bottom: 18px; width: 268px; height: 158px; }
+    .tower { right: 42px; bottom: 10px; width: 248px; height: 198px; }
 
     .spots {
       display: grid;
@@ -421,7 +448,7 @@
             </li>
           </ul>
           <div class="tide-wrap">
-            <svg id="tide" viewBox="0 0 640 230" role="img" aria-label="Tide curve"></svg>
+            <svg id="tide" viewBox="0 0 640 230" preserveAspectRatio="none" role="img" aria-label="Tide curve"></svg>
             <p class="tide-caption"><span id="tide-next">—</span><span id="temp-side">—</span></p>
           </div>
         </section>
@@ -440,8 +467,7 @@
               <span class="now-pill" id="now-pill">—</span>
               <span class="now-dot"></span>
             </div>
-            <div class="bar" id="bar"></div>
-            <div class="tick-labels" id="ticks"></div>
+            <div class="hours" id="hours"></div>
           </div>
         </section>
 
@@ -462,42 +488,81 @@
         </section>
 
         <div class="scene-row" aria-hidden="true">
-          <svg class="scene-art" viewBox="0 0 1880 250" preserveAspectRatio="xMidYMax slice">
-            <path fill="#f6d48a" d="M0 120C220 70 420 160 720 110C1040 56 1280 150 1600 96C1740 74 1840 110 1880 100V250H0Z"/>
-            <path fill="#e7b45c" d="M0 160C260 130 520 200 860 160C1220 118 1500 190 1880 150V250H0Z"/>
-            <g fill="#7cb342" stroke="#4f8f2c" stroke-width="3" stroke-linecap="round">
-              <path d="M180 150c-8-28 6-40 0-62M180 150c8-26 18-34 10-58M196 154c14-24 8-42 18-60"/>
-              <path d="M430 138c-6-24 4-36 0-54M430 138c10-22 16-30 8-50"/>
-              <path d="M980 128c-8-26 2-40 0-58M980 128c10-24 16-32 8-52M996 132c12-20 6-36 14-50"/>
-              <path d="M1240 146c-8-24 4-36 0-52M1240 146c12-22 8-38 16-52"/>
-              <path d="M1480 132c-6-22 6-34 0-50M1480 132c10-20 14-28 6-46"/>
+          <svg class="scene-art" viewBox="0 0 1880 210" preserveAspectRatio="none">
+            <rect width="1880" height="210" fill="#f6d48a"/>
+            <path fill="#f8e2b4" d="M0 36C240 8 420 62 680 28C980-2 1140 58 1460 24C1660 4 1780 40 1880 22V210H0Z"/>
+            <path fill="#efcf8c" d="M0 62C280 34 520 96 860 58C1180 24 1380 92 1660 54C1780 38 1840 64 1880 52V210H0Z"/>
+            <path fill="#e4b65e" d="M0 96C320 74 600 128 960 92C1280 62 1520 118 1880 84V210H0Z"/>
+            <path fill="#d7a44c" d="M0 128C360 112 700 152 1040 124C1380 98 1620 140 1880 118V210H0Z"/>
+            <defs>
+              <g id="oats">
+                <path fill="#5f8e2c" d="M18 78C12 48 8 22 2 4c6 16 10 36 12 74H18z"/>
+                <path fill="#7eaa38" d="M20 78C18 44 22 18 16 0c8 16 10 40 8 78h-4z"/>
+                <path fill="#97c04a" d="M24 78C30 46 36 24 34 2c6 18 4 42-2 76h-8z"/>
+                <path fill="#6d9a32" d="M28 78C36 50 48 28 58 6c-4 20-10 42-16 72H28z"/>
+                <path fill="#c4a24a" d="M8 78C2 52 0 30-4 10c6 16 8 38 10 68h2z"/>
+                <ellipse cx="4" cy="12" rx="5" ry="9" fill="#e8c86e"/>
+                <ellipse cx="17" cy="4" rx="4" ry="8" fill="#f3d78a"/>
+                <ellipse cx="36" cy="6" rx="4.5" ry="8" fill="#e6c56a"/>
+                <ellipse cx="56" cy="12" rx="5" ry="9" fill="#f0d48a"/>
+              </g>
+            </defs>
+            <use href="#oats" transform="translate(70 18) scale(1.05)"/>
+            <use href="#oats" transform="translate(230 28) scale(0.9)"/>
+            <use href="#oats" transform="translate(390 8) scale(1.15)"/>
+            <use href="#oats" transform="translate(560 30) scale(0.85)"/>
+            <use href="#oats" transform="translate(720 14) scale(1.05)"/>
+            <use href="#oats" transform="translate(900 26) scale(0.95)"/>
+            <use href="#oats" transform="translate(1060 6) scale(1.12)"/>
+            <use href="#oats" transform="translate(1240 24) scale(0.88)"/>
+            <use href="#oats" transform="translate(1400 12) scale(1.08)"/>
+            <use href="#oats" transform="translate(1580 28) scale(0.82)"/>
+            <path fill="#49c6e8" d="M0 132C220 118 420 156 680 134C980 108 1160 158 1460 132C1660 116 1780 146 1880 132V210H0Z"/>
+            <path fill="#169ed2" d="M0 156C260 146 500 176 820 156C1140 136 1380 172 1660 154C1780 146 1840 162 1880 156V210H0Z"/>
+            <path fill="#0c78b4" d="M0 180C300 172 620 194 960 180C1300 166 1560 192 1880 176V210H0Z"/>
+            <path fill="#fff" d="M0 146c40-12 54 8 90 0 28-8 40 10 72 2 30-10 48 8 80 0 26-8 44 8 74 0 34-10 50 6 86-2 28-8 46 8 78 0 32-10 52 6 84-2 24-6 42 8 70 0 36-12 48 6 86-2 22-6 40 6 66 0 30-10 46 8 78 0 26-6 44 8 70 0v18H0z"/>
+            <path fill="#fff" opacity=".9" d="M30 172c36-8 48 8 78 0 24-6 40 8 66 2 28-8 44 6 74-2 22-6 40 6 64 0 30-8 46 6 78-2 20-4 36 6 58 0v14H30z"/>
+            <path fill="none" stroke="#f7fbff" stroke-width="4" stroke-linecap="round" d="M0 164C200 154 380 182 600 164C860 144 1040 186 1320 162C1560 144 1720 176 1880 160"/>
+            <g fill="#fff">
+              <ellipse cx="160" cy="150" rx="18" ry="5"/>
+              <ellipse cx="470" cy="168" rx="14" ry="4"/>
+              <ellipse cx="820" cy="148" rx="20" ry="5"/>
+              <ellipse cx="1180" cy="170" rx="16" ry="4"/>
+              <ellipse cx="1540" cy="154" rx="18" ry="5"/>
             </g>
-            <path fill="#1aa3d4" d="M0 188C180 170 340 210 560 186C820 158 980 214 1240 186C1480 162 1680 206 1880 184V250H0Z"/>
-            <path fill="#0d86b8" d="M0 214C240 198 460 230 760 210C1080 190 1320 228 1880 206V250H0Z"/>
-            <path fill="none" stroke="#f7fbff" stroke-width="4" stroke-linecap="round" opacity=".85" d="M0 196C200 184 360 214 560 196C800 174 1000 220 1260 196C1500 176 1700 210 1880 194"/>
-            <path fill="none" stroke="#f7fbff" stroke-width="3" stroke-linecap="round" opacity=".7" d="M40 224C260 210 480 236 760 220C1060 204 1360 234 1880 216"/>
+            <use href="#oats" transform="translate(180 78) scale(0.55)"/>
+            <use href="#oats" transform="translate(640 86) scale(0.5)"/>
+            <use href="#oats" transform="translate(1320 80) scale(0.52)"/>
           </svg>
-          <svg class="sign" viewBox="0 0 250 170">
-            <rect x="36" y="118" width="12" height="50" rx="2" fill="#8a5a32"/>
-            <rect x="202" y="118" width="12" height="50" rx="2" fill="#8a5a32"/>
-            <rect x="8" y="18" width="234" height="108" rx="12" fill="#1f8a4c" stroke="#143c22" stroke-width="4"/>
-            <path d="M46 78c8-28 28-36 28-36s2 20-6 32c10-4 22 2 24 14-16 2-32-2-46-10z" fill="#d8f3c8"/>
-            <text x="132" y="58" text-anchor="middle" fill="#fff" font-family="Oswald, Arial Narrow, sans-serif" font-size="28" font-weight="700">Hightower</text>
-            <text x="132" y="86" text-anchor="middle" fill="#fff" font-family="Oswald, Arial Narrow, sans-serif" font-size="26" font-weight="700">Beach Park</text>
-            <text x="132" y="110" text-anchor="middle" fill="#e7f6df" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1">SATELLITE BEACH, FL</text>
+          <svg class="sign" viewBox="0 0 280 170">
+            <rect x="42" y="124" width="14" height="46" rx="3" fill="#8a5a32"/>
+            <rect x="224" y="124" width="14" height="46" rx="3" fill="#8a5a32"/>
+            <rect x="6" y="14" width="268" height="116" rx="14" fill="#1f8a4c" stroke="#143c22" stroke-width="5"/>
+            <path d="M36 92c2-28 18-40 22-44-2 16 6 22 6 22s-8 6-6 18c8-8 20-4 22 6-14 4-30 2-44-2z" fill="#d8f3c8"/>
+            <path d="M48 96c6 16 8 28 6 36" stroke="#6b4428" stroke-width="4" fill="none" stroke-linecap="round"/>
+            <text x="158" y="62" text-anchor="middle" fill="#fff" font-family="Oswald, Arial Narrow, sans-serif" font-size="32" font-weight="700">Hightower</text>
+            <text x="158" y="94" text-anchor="middle" fill="#fff" font-family="Oswald, Arial Narrow, sans-serif" font-size="30" font-weight="700">Beach Park</text>
+            <text x="158" y="116" text-anchor="middle" fill="#e7f6df" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">SATELLITE BEACH, FL</text>
           </svg>
-          <svg class="tower" viewBox="0 0 230 220">
-            <path d="M48 210 L70 108 M182 210 L160 108 M78 210 L92 108 M158 210 L140 108" stroke="#8d6a45" stroke-width="6" stroke-linecap="round"/>
-            <path d="M40 112 H190" stroke="#8d6a45" stroke-width="6"/>
-            <rect x="58" y="48" width="114" height="64" rx="4" fill="#7ec8ea" stroke="#1d4e72" stroke-width="4"/>
-            <rect x="70" y="60" width="28" height="22" rx="2" fill="#e9f7ff" stroke="#1d4e72" stroke-width="2"/>
-            <rect x="132" y="60" width="28" height="22" rx="2" fill="#e9f7ff" stroke="#1d4e72" stroke-width="2"/>
-            <path d="M50 50 H180 L166 28 H64 Z" fill="#f4f7f8" stroke="#1d4e72" stroke-width="4"/>
-            <path d="M168 28 V8" stroke="#6b4428" stroke-width="3"/>
-            <path d="M168 12 L206 22 L168 32 Z" fill="#e10600" stroke="#8d1010" stroke-width="2"/>
-            <rect x="96" y="112" width="16" height="46" fill="#d7ecf5" stroke="#1d4e72" stroke-width="2"/>
-            <path d="M24 150c18-20 28-8 36 6 8-16 22-22 30-6" fill="none" stroke="#f08a2a" stroke-width="8" stroke-linecap="round"/>
-            <path d="M186 168c16-16 26-6 32 6" fill="none" stroke="#f2c14b" stroke-width="8" stroke-linecap="round"/>
+          <svg class="tower" viewBox="0 0 300 250">
+            <path d="M78 242 L108 108 M230 242 L198 108" stroke="#8d6a45" stroke-width="9" stroke-linecap="round"/>
+            <path d="M98 242 L118 108 M210 242 L190 108" stroke="#a07850" stroke-width="7" stroke-linecap="round"/>
+            <path d="M92 196 L214 172 M108 158 L196 144" stroke="#8d6a45" stroke-width="5"/>
+            <path d="M36 176 H112 L122 108 H58 Z" fill="#ead7b4" stroke="#6b4428" stroke-width="3"/>
+            <path d="M48 164 H102 M54 150 H108 M60 136 H114" stroke="#8d6a45" stroke-width="4" stroke-linecap="round"/>
+            <rect x="70" y="98" width="164" height="16" rx="3" fill="#d7b98a" stroke="#6b4428" stroke-width="3"/>
+            <path d="M78 100 H226" stroke="#6b4428" stroke-width="4"/>
+            <path d="M92 100 v-12 M150 100 v-12 M208 100 v-12" stroke="#1d4e72" stroke-width="4" stroke-linecap="round"/>
+            <rect x="86" y="40" width="132" height="64" rx="4" fill="#8fd0ee" stroke="#1d4e72" stroke-width="4"/>
+            <rect x="98" y="50" width="34" height="24" rx="2" fill="#f4fbff" stroke="#1d4e72" stroke-width="3"/>
+            <rect x="172" y="50" width="34" height="24" rx="2" fill="#f4fbff" stroke="#1d4e72" stroke-width="3"/>
+            <rect x="140" y="66" width="26" height="38" rx="2" fill="#f7fbfe" stroke="#1d4e72" stroke-width="3"/>
+            <path d="M72 44 H232 L210 14 H94 Z" fill="#f7f4ef" stroke="#1d4e72" stroke-width="4"/>
+            <path d="M214 18 V2" stroke="#6b4428" stroke-width="4" stroke-linecap="round"/>
+            <path d="M214 6 L268 22 L214 38 Z" fill="#e10600" stroke="#8d1010" stroke-width="2"/>
+            <circle cx="64" cy="118" r="13" fill="none" stroke="#e23b2f" stroke-width="5"/>
+            <circle cx="64" cy="118" r="4" fill="#e23b2f"/>
+            <path d="M236 156c22-20 36-6 46 10 8-18 24-22 32-4" fill="none" stroke="#f08a2a" stroke-width="8" stroke-linecap="round"/>
           </svg>
         </div>
 
@@ -645,37 +710,49 @@
       }
 
       function renderBar(hourNow) {
-        var bar = document.getElementById("bar");
-        var ticks = document.getElementById("ticks");
-        bar.replaceChildren();
-        ticks.replaceChildren();
+        var grid = document.getElementById("hours");
+        var marker = document.getElementById("now");
+        grid.replaceChildren();
         var hours = (data && data.hourly) || [];
+        grid.style.setProperty("--hours", String(hours.length || 13));
         hours.forEach(function (hour) {
+          var cell = document.createElement("div");
+          cell.className = "hour-cell";
           var seg = document.createElement("div");
           var tone = hour.label_status === "GO" ? "go" : hour.label_status === "AVOID" ? "avoid" : "ok";
           if (hour.wind_speed_kt == null) tone = "ok";
           seg.className = "seg " + tone;
           seg.title = hour.label + ": " + (hour.reasons || []).join(", ");
-          bar.appendChild(seg);
           var tick = document.createElement("span");
           tick.textContent = hour.label;
-          ticks.appendChild(tick);
+          cell.appendChild(seg);
+          cell.appendChild(tick);
+          grid.appendChild(cell);
         });
-        var marker = document.getElementById("now");
         if (!hourNow || !hours.length) {
           marker.hidden = true;
           return;
         }
-        var start = Date.parse(hours[0].start);
-        var end = Date.parse(hours[hours.length - 1].start) + 3600000;
-        var fraction = (Date.now() - start) / (end - start);
-        fraction = Math.max(0, Math.min(1, fraction));
+        var index = -1;
+        for (var i = 0; i < hours.length; i++) {
+          if (hours[i].start === hourNow.start) index = i;
+        }
+        if (index < 0) {
+          marker.hidden = true;
+          return;
+        }
         marker.hidden = false;
-        marker.style.left = (fraction * 100) + "%";
-        var shift = 50;
-        if (fraction < 0.08) shift = (fraction / 0.08) * 50;
-        if (fraction > 0.92) shift = 50 + ((fraction - 0.92) / 0.08) * 50;
-        marker.style.transform = "translateX(-" + shift + "%)";
+        var width = grid.clientWidth;
+        var styles = window.getComputedStyle(grid);
+        var gap = parseFloat(styles.columnGap) || 0;
+        var col = (width - gap * (hours.length - 1)) / hours.length;
+        var minute = (Date.now() - Date.parse(hourNow.start)) / 3600000;
+        minute = Math.max(0, Math.min(1, minute));
+        var x = index * (col + gap) + minute * col;
+        var pill = document.getElementById("now-pill");
+        var pillW = pill.offsetWidth || 96;
+        var left = Math.max(pillW / 2, Math.min(width - pillW / 2, x));
+        marker.style.left = left + "px";
       }
 
       function renderTide(now, parts) {
