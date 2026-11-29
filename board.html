@@ -406,7 +406,188 @@
       line-height: 1.3;
       color: #3a2214;
     }
+    .mast { display: contents; }
+    .reads li.temp-read { display: none; }
+
+    html:not(.tv),
+    html:not(.tv) body {
+      height: auto;
+      min-height: 100%;
+      overflow-x: hidden;
+      overflow-y: auto;
+    }
+    html:not(.tv) #viewport {
+      width: 100%;
+      height: auto;
+      min-height: 100vh;
+      overflow: visible;
+    }
+    html:not(.tv) #stage {
+      position: relative;
+      width: 100%;
+      height: auto;
+      left: auto;
+      top: auto;
+      overflow: visible;
+      background: linear-gradient(#7fd4fb 0, #b7e7fb 168px, #f3d48a 168px, #e7b85a 100%);
+    }
+    html:not(.tv) .chrome {
+      height: auto;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 2px;
+      padding: 10px 14px;
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      line-height: 1.3;
+    }
+    html:not(.tv) footer.chrome {
+      flex-direction: row;
+      justify-content: center;
+      text-align: center;
+      padding: 8px 12px;
+      font-size: 11px;
+      letter-spacing: 0.02em;
+    }
+    html:not(.tv) footer.chrome span { white-space: normal; }
+    html:not(.tv) main {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      height: auto;
+      padding: 12px;
+    }
+    html:not(.tv) .conditions { display: contents; }
+    html:not(.tv) .panel { border-width: 3px; border-radius: 16px; }
+    html:not(.tv) .mast {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 2px 12px;
+      align-items: start;
+      background: #fff6e4;
+      border: 3px solid #3a2214;
+      border-radius: 16px;
+      padding: 14px 14px 12px;
+    }
+    html:not(.tv) .title-block h1 { font-size: 28px; line-height: 1; }
+    html:not(.tv) .place { font-size: 13px; letter-spacing: 0.04em; }
+    html:not(.tv) .clock .date { font-size: 14px; }
+    html:not(.tv) .clock .time { font-size: 22px; }
+    html:not(.tv) .clock .updated { font-size: 12px; }
+    html:not(.tv) .chip-row { grid-column: 1 / -1; }
+    html:not(.tv) .chip {
+      margin-top: 8px;
+      font-size: 18px;
+      padding: 4px 10px 3px;
+      max-width: 100%;
+    }
+    html:not(.tv) .reads {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px 14px;
+      margin: 0;
+      padding: 14px;
+      background: #fff6e4;
+      border: 3px solid #3a2214;
+      border-radius: 16px;
+    }
+    html:not(.tv) .reads li {
+      font-size: 16px;
+      line-height: 1.2;
+      white-space: normal;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    html:not(.tv) .reads li span { min-width: 0; }
+    html:not(.tv) .reads svg { width: 22px; height: 22px; margin-top: 1px; }
+    html:not(.tv) .reads li.temp-read { display: flex; grid-column: 1 / -1; }
+    html:not(.tv) .tide-wrap {
+      background: #fff6e4;
+      border: 3px solid #3a2214;
+      border-radius: 16px;
+      padding: 8px 12px 12px;
+    }
+    html:not(.tv) #tide { height: 168px; flex: none; }
+    html:not(.tv) .tide-caption {
+      flex-wrap: wrap;
+      white-space: normal;
+      font-size: 15px;
+      gap: 4px 12px;
+    }
+    html:not(.tv) #temp-side { display: none; }
+    html:not(.tv) .hourly { padding: 12px; }
+    html:not(.tv) .hourly-head { flex-wrap: wrap; align-items: flex-start; gap: 6px 12px; }
+    html:not(.tv) .hourly h2 { font-size: 18px; }
+    html:not(.tv) .legend { font-size: 13px; gap: 10px; flex-wrap: wrap; }
+    html:not(.tv) .hours {
+      grid-template-columns: repeat(42, minmax(0, 1fr));
+      gap: 28px 6px;
+      margin-top: 0;
+      padding-top: 30px;
+      height: auto;
+    }
+    html:not(.tv) .hours .hour-cell:nth-child(-n+7) { grid-column: span 6; }
+    html:not(.tv) .hours .hour-cell:nth-child(n+8) { grid-column: span 7; }
+    html:not(.tv) .hour-cell { gap: 4px; }
+    html:not(.tv) .seg { height: 26px; border-width: 2px; border-radius: 7px; }
+    html:not(.tv) .hour-cell span { font-size: 12px; letter-spacing: 0; }
+    html:not(.tv) .now-pill { font-size: 13px; border-width: 2px; padding: 0 6px; }
+    html:not(.tv) .now-dot { width: 12px; height: 12px; margin-top: 4px; border-width: 2px; }
+    html:not(.tv) .insight { align-items: flex-start; padding: 12px; gap: 12px; }
+    html:not(.tv) .insight-icon { width: 52px; height: 52px; border-radius: 12px; }
+    html:not(.tv) .insight-icon svg { width: 32px; height: 32px; }
+    html:not(.tv) .insight h2 { font-size: 20px; }
+    html:not(.tv) .insight p { font-size: 16px; }
+    html:not(.tv) .spots {
+      order: 6;
+      grid-template-columns: 1fr;
+      padding: 12px;
+      gap: 12px;
+    }
+    html:not(.tv) .spot { grid-template-columns: 64px 1fr; }
+    html:not(.tv) .spot + .spot {
+      border-left: 0;
+      border-top: 3px solid #ead7b4;
+      padding-left: 0;
+      padding-top: 12px;
+    }
+    html:not(.tv) .spot-art { width: 64px; height: 52px; }
+    html:not(.tv) .spot-name { font-size: 22px; }
+    html:not(.tv) .spot-head { flex-wrap: wrap; }
+    html:not(.tv) .spot li { font-size: 15px; }
+    html:not(.tv) .scene-row {
+      order: 7;
+      height: 148px;
+      border-radius: 16px;
+    }
+    html:not(.tv) .sign { left: 12px; bottom: 22px; width: 148px; height: 88px; }
+    html:not(.tv) .tower { right: 12px; bottom: 8px; width: 108px; height: 128px; }
+    @media (min-width: 700px) {
+      html:not(.tv) .title-block h1 { font-size: 36px; }
+      html:not(.tv) .place { font-size: 16px; }
+      html:not(.tv) .clock .time { font-size: 28px; }
+      html:not(.tv) .chip { font-size: 22px; }
+      html:not(.tv) .reads li { font-size: 18px; }
+      html:not(.tv) .hour-cell span { font-size: 15px; }
+      html:not(.tv) .seg { height: 34px; }
+      html:not(.tv) #tide { height: 210px; }
+      html:not(.tv) .spots { grid-template-columns: 1fr 1fr; }
+      html:not(.tv) .spot + .spot {
+        border-top: 0;
+        border-left: 3px solid #ead7b4;
+        padding-top: 0;
+        padding-left: 16px;
+      }
+      html:not(.tv) .scene-row { height: 210px; }
+      html:not(.tv) .sign { width: 230px; height: 136px; left: 24px; bottom: 28px; }
+      html:not(.tv) .tower { width: 180px; height: 190px; right: 28px; bottom: 12px; }
+      html:not(.tv) .chrome { font-size: 14px; flex-direction: row; justify-content: space-between; align-items: center; }
+      html:not(.tv) main { padding: 16px 18px; gap: 14px; }
+    }
   </style>
+  <script>
+    document.documentElement.classList.toggle("tv", window.innerWidth >= 1200 && window.innerWidth > window.innerHeight);
+  </script>
 </head>
 <body>
   <div id="viewport">
@@ -417,17 +598,19 @@
       </header>
       <main>
         <section class="panel conditions" aria-label="Conditions">
-          <div class="title-block">
-            <h1 id="location">Hightower Beach Park</h1>
-            <p class="place" id="area">Satellite Beach, Brevard County, FL</p>
-          </div>
-          <div class="clock">
-            <p class="date" id="date">—</p>
-            <p class="time" id="clock">—</p>
-            <p class="updated" id="updated">Updated —</p>
-          </div>
-          <div class="chip-row">
-            <p class="chip" id="chip">Loading</p>
+          <div class="mast">
+            <div class="title-block">
+              <h1 id="location">Hightower Beach Park</h1>
+              <p class="place" id="area">Satellite Beach, Brevard County, FL</p>
+            </div>
+            <div class="clock">
+              <p class="date" id="date">—</p>
+              <p class="time" id="clock">—</p>
+              <p class="updated" id="updated">Updated —</p>
+            </div>
+            <div class="chip-row">
+              <p class="chip" id="chip">Loading</p>
+            </div>
           </div>
           <ul class="reads">
             <li>
@@ -445,6 +628,10 @@
             <li>
               <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 5l11 18H5L16 5z" fill="#f6c445" stroke="#3a2214" stroke-width="2"/><path d="M16 13v6" stroke="#3a2214" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="22" r="1.3" fill="#3a2214"/></svg>
               <span id="rip-line">—</span>
+            </li>
+            <li class="temp-read">
+              <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M14 6h4v14a6 6 0 1 1-4 0V6z" fill="none" stroke="#e23b2f" stroke-width="2.2"/><circle cx="16" cy="23" r="2.2" fill="#e23b2f"/></svg>
+              <span id="temp-line">—</span>
             </li>
           </ul>
           <div class="tide-wrap">
@@ -605,12 +792,25 @@
       var data = null;
       var CHIP = { green: "GO", blue: "CAUTION", red: "AVOID" };
 
+      function tvMode() {
+        return window.innerWidth >= 1200 && window.innerWidth > window.innerHeight;
+      }
+
       function fit() {
+        var tv = tvMode();
+        document.documentElement.classList.toggle("tv", tv);
         var stage = document.getElementById("stage");
-        var scale = Math.min(window.innerWidth / STAGE_W, window.innerHeight / STAGE_H);
-        stage.style.zoom = scale;
-        stage.style.left = ((window.innerWidth - STAGE_W * scale) / 2) + "px";
-        stage.style.top = ((window.innerHeight - STAGE_H * scale) / 2) + "px";
+        if (tv) {
+          var scale = Math.min(window.innerWidth / STAGE_W, window.innerHeight / STAGE_H);
+          stage.style.zoom = scale;
+          stage.style.left = ((window.innerWidth - STAGE_W * scale) / 2) + "px";
+          stage.style.top = ((window.innerHeight - STAGE_H * scale) / 2) + "px";
+        } else {
+          stage.style.zoom = "";
+          stage.style.left = "";
+          stage.style.top = "";
+        }
+        if (data) renderBar(currentHour(Date.now()));
       }
 
       function nyParts(date) {
@@ -742,17 +942,27 @@
           return;
         }
         marker.hidden = false;
-        var width = grid.clientWidth;
-        var styles = window.getComputedStyle(grid);
-        var gap = parseFloat(styles.columnGap) || 0;
-        var col = (width - gap * (hours.length - 1)) / hours.length;
         var minute = (Date.now() - Date.parse(hourNow.start)) / 3600000;
         minute = Math.max(0, Math.min(1, minute));
-        var x = index * (col + gap) + minute * col;
         var pill = document.getElementById("now-pill");
         var pillW = pill.offsetWidth || 96;
-        var left = Math.max(pillW / 2, Math.min(width - pillW / 2, x));
-        marker.style.left = left + "px";
+        if (document.documentElement.classList.contains("tv")) {
+          var width = grid.clientWidth;
+          var styles = window.getComputedStyle(grid);
+          var gap = parseFloat(styles.columnGap) || 0;
+          var col = (width - gap * (hours.length - 1)) / hours.length;
+          var x = index * (col + gap) + minute * col;
+          var left = Math.max(pillW / 2, Math.min(width - pillW / 2, x));
+          marker.style.top = "";
+          marker.style.left = left + "px";
+          return;
+        }
+        var cell = grid.children[index];
+        var seg = cell.querySelector(".seg");
+        var at = cell.offsetLeft + minute * seg.offsetWidth;
+        var wrap = grid.parentElement.clientWidth;
+        marker.style.left = Math.max(pillW / 2, Math.min(wrap - pillW / 2, at)) + "px";
+        marker.style.top = Math.max(0, cell.offsetTop - pill.offsetHeight - 4) + "px";
       }
 
       function renderTide(now, parts) {
@@ -913,6 +1123,7 @@
         var waterText = water == null ? "Water n/a" : "Water " + water + "°F";
         var side = document.getElementById("temp-side");
         side.innerHTML = airText + ' · <span class="water">' + waterText + "</span>";
+        text("temp-line", airText + " · " + waterText);
         renderTide(now, parts);
         renderBar(hour);
         var pill = document.getElementById("now-pill");
