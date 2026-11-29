@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173c50">
+  <title>Hightower Beach Daily Surf Report</title>
+  <style>
+    @font-face {
+      font-family: "Oswald";
+      src: url("assets/fonts/oswald-500.woff2") format("woff2");
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Oswald";
+      src: url("assets/fonts/oswald-700.woff2") format("woff2");
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Nunito";
+      src: url("assets/fonts/nunito-700.woff2") format("woff2");
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Nunito";
+      src: url("assets/fonts/nunito-800.woff2") format("woff2");
+      font-weight: 800;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #173c50;
+      color: #3a2214;
+    }
+    #viewport { width: 100vw; height: 100vh; position: relative; overflow: hidden; background: #173c50; }
+    #stage {
+      position: absolute;
+      width: 1920px;
+      height: 1080px;
+      left: 0;
+      top: 0;
+      display: flex;
+      flex-direction: column;
+      background: linear-gradient(#7fd4fb 0%, #b7e7fb 42%, #f3d48a 42%, #e7b85a 100%);
+      overflow: hidden;
+    }
+
+    .chrome {
+      flex: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 54px;
+      padding: 0 28px;
+      background: #102f40;
+      color: #fff;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+    }
+    .chrome span:last-child {
+      opacity: 0.7;
+      letter-spacing: 0.04em;
+      font-weight: 600;
+    }
+    footer.chrome {
+      height: 28px;
+      justify-content: center;
+      background: #173c50;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      opacity: 1;
+    }
+    footer.chrome span { opacity: 0.65; letter-spacing: 0.04em; font-weight: 600; }
+
+    main {
+      flex: 1;
+      min-height: 0;
+      display: grid;
+      grid-template-rows: 368px 124px 104px minmax(120px, 1fr) 186px;
+      gap: 10px;
+      padding: 12px 22px 8px;
+    }
+
+    .panel {
+      background: #fff6e4;
+      border: 4px solid #3a2214;
+      border-radius: 22px;
+      min-height: 0;
+    }
+
+    .conditions {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      grid-template-rows: auto auto 1fr;
+      column-gap: 18px;
+      padding: 16px 22px 12px;
+    }
+    .title-block h1 {
+      margin: 0;
+      font-family: "Oswald", "Arial Narrow", sans-serif;
+      font-weight: 700;
+      font-size: 54px;
+      line-height: 0.95;
+      letter-spacing: 0.01em;
+      text-transform: uppercase;
+      color: #3a2214;
+    }
+    .place {
+      margin: 4px 0 0;
+      font-family: "Oswald", "Arial Narrow", sans-serif;
+      font-weight: 500;
+      font-size: 20px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #6a4a34;
+    }
+    .clock {
+      text-align: right;
+    }
+    .clock .date {
+      margin: 0;
+      font-family: "Oswald", sans-serif;
+      font-weight: 700;
+      font-size: 28px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .clock .time {
+      margin: 0;
+      font-family: "Oswald", sans-serif;
+      font-weight: 700;
+      font-size: 40px;
+      line-height: 1;
+      letter-spacing: 0.03em;
+    }
+    .clock .updated {
+      margin: 4px 0 0;
+      font-family: "Nunito", Arial, sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      color: #6a4a34;
+    }
+    .stale {
+      display: inline-block;
+      margin-left: 8px;
+      padding: 0 8px;
+      border-radius: 999px;
+      background: #f04830;
+      color: #fff;
+      font-family: "Oswald", sans-serif;
+      letter-spacing: 0.08em;
+    }
+    .chip-row { grid-column: 1; align-self: center; }
+    .chip {
+      display: inline-block;
+      margin: 8px 0 0;
+      padding: 6px 16px 4px;
+      border: 3px solid #3a2214;
+      border-radius: 12px;
+      background: #ffd000;
+      color: #3a2214;
+      font-family: "Oswald", sans-serif;
+      font-weight: 700;
+      font-size: 30px;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      line-height: 1.1;
+    }
+    .reads {
+      grid-column: 1;
+      list-style: none;
+      margin: 8px 0 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 7px;
+    }
+    .reads li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 32px;
+      font-family: "Oswald", sans-serif;
+      font-weight: 500;
+      font-size: 23px;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      line-height: 1.1;
+    }
+    .reads svg { width: 28px; height: 28px; flex: none; }
+    .tide-wrap {
+      grid-column: 2;
+      grid-row: 2 / span 2;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      min-height: 0;
+    }
+    #tide {
+      width: 100%;
+      flex: 1;
+      min-height: 0;
+    }
+    .tide-caption {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      margin: 0;
+      font-family: "Nunito", Arial, sans-serif;
+      font-size: 16px;
+      font-weight: 800;
+      color: #3a2214;
+    }
+    .tide-caption .water { color: #127ea8; }
+
+    .hourly { padding: 10px 18px 8px; display: flex; flex-direction: column; }
+    .hourly-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .hourly h2, .insight h2, .spot-name {
+      margin: 0;
+      font-family: "Oswald", sans-serif;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: #3a2214;
+    }
+    .hourly h2 { font-size: 26px; }
+    .legend { display: flex; gap: 16px; font-family: "Oswald", sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 0.04em; }
+    .legend span { display: inline-flex; align-items: center; gap: 6px; }
+    .swatch { width: 16px; height: 16px; border-radius: 4px; border: 2px solid #3a2214; }
+    .swatch.go { background: #1cbf62; }
+    .swatch.ok { background: #1a90f0; }
+    .swatch.avoid { background: #f04830; }
+    .bar-wrap { position: relative; margin-top: 22px; }
+    .bar {
+      display: flex;
+      height: 36px;
+      border: 3px solid #3a2214;
+      border-radius: 10px;
+      overflow: hidden;
+      background: #efe2cc;
+    }
+    .seg { flex: 1; }
+    .seg.go { background: #1cbf62; }
+    .seg.ok { background: #1a90f0; }
+    .seg.avoid { background: #f04830; }
+    .seg.missing { background: repeating-linear-gradient(135deg, #1a90f0, #1a90f0 8px, #8ec4f6 8px, #8ec4f6 14px); }
+    .tick-labels { display: flex; margin-top: 3px; }
+    .tick-labels span {
+      flex: 1;
+      text-align: center;
+      font-family: "Oswald", sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      color: #3a2214;
+    }
+    .now {
+      position: absolute;
+      top: -28px;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      pointer-events: none;
+    }
+    .now-pill {
+      background: #ffd000;
+      border: 3px solid #3a2214;
+      border-radius: 10px;
+      padding: 1px 10px 0;
+      font-family: "Oswald", sans-serif;
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+    }
+    .now-dot {
+      width: 14px;
+      height: 14px;
+      margin-top: 16px;
+      border: 3px solid #3a2214;
+      border-radius: 50%;
+      background: #fff;
+    }
+
+    .insight {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 12px 18px;
+      background: #fff;
+    }
+    .insight-icon {
+      flex: none;
+      width: 72px;
+      height: 72px;
+      display: grid;
+      place-items: center;
+      border-radius: 16px;
+      background: #e7f3fb;
+      color: #1a6fa8;
+    }
+    .insight-icon svg { width: 46px; height: 46px; }
+    .insight h2 { font-size: 28px; }
+    .insight p {
+      margin: 2px 0 0;
+      font-family: "Nunito", Arial, sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.25;
+      color: #3a2214;
+    }
+
+    .scene-row { position: relative; min-height: 0; }
+    .scene-art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .sign, .tower { position: absolute; bottom: 8px; }
+    .sign { left: 18px; width: 230px; height: 148px; }
+    .tower { right: 36px; width: 200px; height: 176px; }
+
+    .spots {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      padding: 12px 18px;
+      gap: 0;
+    }
+    .spot {
+      display: grid;
+      grid-template-columns: 92px 1fr;
+      gap: 8px 12px;
+      align-items: center;
+      min-width: 0;
+    }
+    .spot + .spot { border-left: 3px solid #ead7b4; padding-left: 18px; }
+    .spot-art { width: 92px; height: 72px; grid-row: 1 / span 2; }
+    .spot-head { grid-column: 2; grid-row: 1; display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .spot ul { grid-column: 2; grid-row: 2; }
+    .spot-name { font-size: 30px; }
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px 1px;
+      border-radius: 8px;
+      color: #fff;
+      font-family: "Oswald", sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .tag.go { background: #14924f; }
+    .tag.avoid { background: #e23b2f; }
+    .spot ul { margin: 0; padding: 0 0 0 18px; }
+    .spot li {
+      font-family: "Nunito", Arial, sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.3;
+      color: #3a2214;
+    }
+  </style>
+</head>
+<body>
+  <div id="viewport">
+    <div id="stage">
+      <header class="chrome">
+        <span>🌊 SATELLITE BEACH SURF REPORT</span>
+        <span>HIGHTOWER BEACH PARK · BREVARD COUNTY, FL</span>
+      </header>
+      <main>
+        <section class="panel conditions" aria-label="Conditions">
+          <div class="title-block">
+            <h1 id="location">Hightower Beach Park</h1>
+            <p class="place" id="area">Satellite Beach, Brevard County, FL</p>
+          </div>
+          <div class="clock">
+            <p class="date" id="date">—</p>
+            <p class="time" id="clock">—</p>
+            <p class="updated" id="updated">Updated —</p>
+          </div>
+          <div class="chip-row">
+            <p class="chip" id="chip">Loading</p>
+          </div>
+          <ul class="reads">
+            <li>
+              <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 20c4-6 7-6 11 0s7 6 11 0 4-6 7 0" fill="none" stroke="#1a90f0" stroke-width="2.4" stroke-linecap="round"/><path d="M3 25c4-4 7-4 11 0s7 4 11 0 4-4 7 0" fill="none" stroke="#1a90f0" stroke-width="2.2" stroke-linecap="round" opacity=".7"/></svg>
+              <span id="surf-line">—</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 22c6-2 8-8 14-8 2 0 3 .4 4 1" fill="none" stroke="#3a2214" stroke-width="2.2" stroke-linecap="round"/><path d="M8 16c5-1 7-6 12-6" fill="none" stroke="#3a2214" stroke-width="2.2" stroke-linecap="round"/><path d="M16 8l3 3-3 1z" fill="#3a2214"/></svg>
+              <span id="wind-line">—</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 22c4-8 8-8 11 0 2 5 5 6 11 2" fill="none" stroke="#2a9aaf" stroke-width="2.3" stroke-linecap="round"/><path d="M16 6v14" stroke="#3a2214" stroke-width="2" stroke-linecap="round"/><path d="M16 20l-3-3M16 20l3-3" stroke="#3a2214" stroke-width="2" stroke-linecap="round"/></svg>
+              <span id="tide-line">—</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 5l11 18H5L16 5z" fill="#f6c445" stroke="#3a2214" stroke-width="2"/><path d="M16 13v6" stroke="#3a2214" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="22" r="1.3" fill="#3a2214"/></svg>
+              <span id="rip-line">—</span>
+            </li>
+          </ul>
+          <div class="tide-wrap">
+            <svg id="tide" viewBox="0 0 640 230" role="img" aria-label="Tide curve"></svg>
+            <p class="tide-caption"><span id="tide-next">—</span><span id="temp-side">—</span></p>
+          </div>
+        </section>
+
+        <section class="panel hourly" aria-label="Hourly surf window">
+          <div class="hourly-head">
+            <h2>Hourly surf window · local time</h2>
+            <div class="legend">
+              <span><i class="swatch go"></i> GO</span>
+              <span><i class="swatch ok"></i> OK</span>
+              <span><i class="swatch avoid"></i> AVOID</span>
+            </div>
+          </div>
+          <div class="bar-wrap">
+            <div class="now" id="now" hidden>
+              <span class="now-pill" id="now-pill">—</span>
+              <span class="now-dot"></span>
+            </div>
+            <div class="bar" id="bar"></div>
+            <div class="tick-labels" id="ticks"></div>
+          </div>
+        </section>
+
+        <section class="panel insight" aria-label="Insight">
+          <div class="insight-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64">
+              <circle cx="22" cy="30" r="12" fill="none" stroke="#1a6fa8" stroke-width="4"/>
+              <circle cx="42" cy="30" r="12" fill="none" stroke="#1a6fa8" stroke-width="4"/>
+              <circle cx="22" cy="30" r="4" fill="#1a6fa8"/>
+              <circle cx="42" cy="30" r="4" fill="#1a6fa8"/>
+              <path d="M14 44c4 6 10 8 18 8s14-2 18-8" fill="none" stroke="#1a6fa8" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <h2 id="headline">—</h2>
+            <p id="sentence"></p>
+          </div>
+        </section>
+
+        <div class="scene-row" aria-hidden="true">
+          <svg class="scene-art" viewBox="0 0 1880 250" preserveAspectRatio="xMidYMax slice">
+            <path fill="#f6d48a" d="M0 120C220 70 420 160 720 110C1040 56 1280 150 1600 96C1740 74 1840 110 1880 100V250H0Z"/>
+            <path fill="#e7b45c" d="M0 160C260 130 520 200 860 160C1220 118 1500 190 1880 150V250H0Z"/>
+            <g fill="#7cb342" stroke="#4f8f2c" stroke-width="3" stroke-linecap="round">
+              <path d="M180 150c-8-28 6-40 0-62M180 150c8-26 18-34 10-58M196 154c14-24 8-42 18-60"/>
+              <path d="M430 138c-6-24 4-36 0-54M430 138c10-22 16-30 8-50"/>
+              <path d="M980 128c-8-26 2-40 0-58M980 128c10-24 16-32 8-52M996 132c12-20 6-36 14-50"/>
+              <path d="M1240 146c-8-24 4-36 0-52M1240 146c12-22 8-38 16-52"/>
+              <path d="M1480 132c-6-22 6-34 0-50M1480 132c10-20 14-28 6-46"/>
+            </g>
+            <path fill="#1aa3d4" d="M0 188C180 170 340 210 560 186C820 158 980 214 1240 186C1480 162 1680 206 1880 184V250H0Z"/>
+            <path fill="#0d86b8" d="M0 214C240 198 460 230 760 210C1080 190 1320 228 1880 206V250H0Z"/>
+            <path fill="none" stroke="#f7fbff" stroke-width="4" stroke-linecap="round" opacity=".85" d="M0 196C200 184 360 214 560 196C800 174 1000 220 1260 196C1500 176 1700 210 1880 194"/>
+            <path fill="none" stroke="#f7fbff" stroke-width="3" stroke-linecap="round" opacity=".7" d="M40 224C260 210 480 236 760 220C1060 204 1360 234 1880 216"/>
+          </svg>
+          <svg class="sign" viewBox="0 0 250 170">
+            <rect x="36" y="118" width="12" height="50" rx="2" fill="#8a5a32"/>
+            <rect x="202" y="118" width="12" height="50" rx="2" fill="#8a5a32"/>
+            <rect x="8" y="18" width="234" height="108" rx="12" fill="#1f8a4c" stroke="#143c22" stroke-width="4"/>
+            <path d="M46 78c8-28 28-36 28-36s2 20-6 32c10-4 22 2 24 14-16 2-32-2-46-10z" fill="#d8f3c8"/>
+            <text x="132" y="58" text-anchor="middle" fill="#fff" font-family="Oswald, Arial Narrow, sans-serif" font-size="28" font-weight="700">Hightower</text>
+            <text x="132" y="86" text-anchor="middle" fill="#fff" font-family="Oswald, Arial Narrow, sans-serif" font-size="26" font-weight="700">Beach Park</text>
+            <text x="132" y="110" text-anchor="middle" fill="#e7f6df" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1">SATELLITE BEACH, FL</text>
+          </svg>
+          <svg class="tower" viewBox="0 0 230 220">
+            <path d="M48 210 L70 108 M182 210 L160 108 M78 210 L92 108 M158 210 L140 108" stroke="#8d6a45" stroke-width="6" stroke-linecap="round"/>
+            <path d="M40 112 H190" stroke="#8d6a45" stroke-width="6"/>
+            <rect x="58" y="48" width="114" height="64" rx="4" fill="#7ec8ea" stroke="#1d4e72" stroke-width="4"/>
+            <rect x="70" y="60" width="28" height="22" rx="2" fill="#e9f7ff" stroke="#1d4e72" stroke-width="2"/>
+            <rect x="132" y="60" width="28" height="22" rx="2" fill="#e9f7ff" stroke="#1d4e72" stroke-width="2"/>
+            <path d="M50 50 H180 L166 28 H64 Z" fill="#f4f7f8" stroke="#1d4e72" stroke-width="4"/>
+            <path d="M168 28 V8" stroke="#6b4428" stroke-width="3"/>
+            <path d="M168 12 L206 22 L168 32 Z" fill="#e10600" stroke="#8d1010" stroke-width="2"/>
+            <rect x="96" y="112" width="16" height="46" fill="#d7ecf5" stroke="#1d4e72" stroke-width="2"/>
+            <path d="M24 150c18-20 28-8 36 6 8-16 22-22 30-6" fill="none" stroke="#f08a2a" stroke-width="8" stroke-linecap="round"/>
+            <path d="M186 168c16-16 26-6 32 6" fill="none" stroke="#f2c14b" stroke-width="8" stroke-linecap="round"/>
+          </svg>
+        </div>
+
+        <section class="panel spots" aria-label="Spot comparison">
+          <article class="spot" id="spot-rc">
+            <svg class="spot-art" viewBox="0 0 92 72" aria-hidden="true">
+              <path d="M8 46c12-16 22-16 34 0s22 16 34 0" fill="none" stroke="#1a90f0" stroke-width="4" stroke-linecap="round"/>
+              <path d="M8 58c12-10 22-10 34 0s22 10 34 0" fill="none" stroke="#7ec8ea" stroke-width="3" stroke-linecap="round"/>
+              <ellipse cx="22" cy="64" rx="10" ry="6" fill="#8a5a32"/>
+              <ellipse cx="40" cy="66" rx="12" ry="6" fill="#c4a06a"/>
+              <ellipse cx="58" cy="64" rx="9" ry="5" fill="#8a5a32"/>
+            </svg>
+            <div class="spot-head">
+              <h2 class="spot-name" id="rc-name">RC's Reef</h2>
+              <span class="tag avoid" id="rc-tag">—</span>
+            </div>
+            <ul id="rc-bullets"></ul>
+          </article>
+          <article class="spot" id="spot-ht">
+            <svg class="spot-art" viewBox="0 0 92 72" aria-hidden="true">
+              <path d="M8 40c14-14 24-8 36 4 10 10 20 8 40-6v22H8Z" fill="#7fd4fb"/>
+              <path d="M8 48c14-12 24-6 36 4 8 8 18 6 40-8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+              <path d="M6 62c16-6 24 4 40-2 14-5 22 2 40-4v10H6Z" fill="#f0c56e"/>
+            </svg>
+            <div class="spot-head">
+              <h2 class="spot-name" id="ht-name">Hightower</h2>
+              <span class="tag go" id="ht-tag">—</span>
+            </div>
+            <ul id="ht-bullets"></ul>
+          </article>
+        </section>
+      </main>
+      <footer class="chrome"><span>DISPLAY MODE · FITS DESKTOP MONITORS · ORIGINAL REPORT ARTWORK</span></footer>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var STAGE_W = 1920;
+      var STAGE_H = 1080;
+      var data = null;
+      var CHIP = { green: "GO", blue: "CAUTION", red: "AVOID" };
+
+      function fit() {
+        var stage = document.getElementById("stage");
+        var scale = Math.min(window.innerWidth / STAGE_W, window.innerHeight / STAGE_H);
+        stage.style.zoom = scale;
+        stage.style.left = ((window.innerWidth - STAGE_W * scale) / 2) + "px";
+        stage.style.top = ((window.innerHeight - STAGE_H * scale) / 2) + "px";
+      }
+
+      function nyParts(date) {
+        var fmt = new Intl.DateTimeFormat("en-US", {
+          timeZone: "America/New_York",
+          year: "numeric",
+          month: "2-digit",
+          day: "2-digit",
+          weekday: "short",
+          hour: "2-digit",
+          minute: "2-digit",
+          hourCycle: "h23",
+          timeZoneName: "short"
+        });
+        var parts = {};
+        fmt.formatToParts(date).forEach(function (part) { parts[part.type] = part.value; });
+        var hour = +parts.hour;
+        if (hour === 24) hour = 0;
+        return {
+          y: +parts.year,
+          mo: +parts.month,
+          d: +parts.day,
+          hour: hour,
+          minute: +parts.minute,
+          weekday: parts.weekday,
+          month: parts.month,
+          tz: parts.timeZoneName || "ET"
+        };
+      }
+
+      function monthName(date) {
+        return new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", month: "short" })
+          .format(date).toUpperCase();
+      }
+
+      function clockLabel(parts) {
+        var h = parts.hour % 12 || 12;
+        var suffix = parts.hour < 12 ? "AM" : "PM";
+        return h + ":" + String(parts.minute).padStart(2, "0") + " " + suffix + " " + parts.tz;
+      }
+
+      function dateLabel(date, parts) {
+        return parts.weekday.toUpperCase() + " · " + monthName(date) + " " + parts.d;
+      }
+
+      function num(value, digits) {
+        if (value == null || !isFinite(+value)) return null;
+        return (+value).toFixed(digits);
+      }
+
+      function text(id, value) {
+        document.getElementById(id).textContent = value;
+      }
+
+      function currentHour(now) {
+        var hours = (data && data.hourly) || [];
+        for (var i = 0; i < hours.length; i++) {
+          var start = Date.parse(hours[i].start);
+          if (start <= now && now < start + 3600000) return hours[i];
+        }
+        return null;
+      }
+
+      function upcoming(extremes, now, type) {
+        var best = null;
+        (extremes || []).forEach(function (item) {
+          var t = Date.parse(item.time);
+          if (item.type === type && t >= now && (best == null || t < Date.parse(best.time))) best = item;
+        });
+        return best;
+      }
+
+      function previousExtreme(extremes, now) {
+        var best = null;
+        (extremes || []).forEach(function (item) {
+          var t = Date.parse(item.time);
+          if (t <= now && (best == null || t > Date.parse(best.time))) best = item;
+        });
+        return best;
+      }
+
+      function formatWhen(iso, nowParts) {
+        var t = new Date(iso);
+        var p = nyParts(t);
+        var h = p.hour % 12 || 12;
+        var suffix = p.hour < 12 ? "AM" : "PM";
+        var label = h + ":" + String(p.minute).padStart(2, "0") + " " + suffix;
+        if (p.y !== nowParts.y || p.mo !== nowParts.mo || p.d !== nowParts.d) {
+          label += " " + p.weekday.toUpperCase();
+        }
+        return label;
+      }
+
+      function feet(value) {
+        var n = num(value, 1);
+        return n == null ? "n/a" : n + " ft";
+      }
+
+      function renderBar(hourNow) {
+        var bar = document.getElementById("bar");
+        var ticks = document.getElementById("ticks");
+        bar.replaceChildren();
+        ticks.replaceChildren();
+        var hours = (data && data.hourly) || [];
+        hours.forEach(function (hour) {
+          var seg = document.createElement("div");
+          var tone = hour.label_status === "GO" ? "go" : hour.label_status === "AVOID" ? "avoid" : "ok";
+          if (hour.wind_speed_kt == null) tone = "ok";
+          seg.className = "seg " + tone;
+          seg.title = hour.label + ": " + (hour.reasons || []).join(", ");
+          bar.appendChild(seg);
+          var tick = document.createElement("span");
+          tick.textContent = hour.label;
+          ticks.appendChild(tick);
+        });
+        var marker = document.getElementById("now");
+        if (!hourNow || !hours.length) {
+          marker.hidden = true;
+          return;
+        }
+        var start = Date.parse(hours[0].start);
+        var end = Date.parse(hours[hours.length - 1].start) + 3600000;
+        var fraction = (Date.now() - start) / (end - start);
+        fraction = Math.max(0, Math.min(1, fraction));
+        marker.hidden = false;
+        marker.style.left = (fraction * 100) + "%";
+        var shift = 50;
+        if (fraction < 0.08) shift = (fraction / 0.08) * 50;
+        if (fraction > 0.92) shift = 50 + ((fraction - 0.92) / 0.08) * 50;
+        marker.style.transform = "translateX(-" + shift + "%)";
+      }
+
+      function renderTide(now, parts) {
+        var svg = document.getElementById("tide");
+        var curve = (data.tide && data.tide.curve) || [];
+        var extremes = (data.tide && data.tide.extremes) || [];
+        var prev = previousExtreme(extremes, now);
+        var nextHigh = upcoming(extremes, now, "H") || data.tide.next_high;
+        var nextLow = upcoming(extremes, now, "L") || data.tide.next_low;
+        var start = now - 8 * 3600000;
+        var end = now + 8 * 3600000;
+        if (prev) start = Math.min(start, Date.parse(prev.time) - 90 * 60000);
+        [nextHigh, nextLow].forEach(function (item) {
+          if (item && item.time) end = Math.max(end, Date.parse(item.time) + 60 * 60000);
+        });
+        if (end - start > 16 * 3600000) end = start + 16 * 3600000;
+        var pts = curve.filter(function (point) {
+          var t = Date.parse(point.time);
+          return t >= start && t <= end;
+        }).map(function (point) {
+          return { t: Date.parse(point.time), ft: +point.ft };
+        });
+        svg.replaceChildren();
+        if (pts.length < 2) return;
+        var min = pts[0].ft;
+        var max = pts[0].ft;
+        pts.forEach(function (point) {
+          if (point.ft < min) min = point.ft;
+          if (point.ft > max) max = point.ft;
+        });
+        var pad = Math.max(0.4, (max - min) * 0.18);
+        min -= pad;
+        max += pad;
+        var w = 640;
+        var h = 200;
+        var top = 16;
+        function x(t) { return ((t - start) / (end - start)) * (w - 24) + 12; }
+        function y(ft) { return top + (1 - (ft - min) / (max - min)) * (h - top - 8); }
+        var d = "M" + x(pts[0].t).toFixed(1) + " " + y(pts[0].ft).toFixed(1);
+        for (var i = 0; i < pts.length - 1; i++) {
+          var p0 = pts[i - 1] || pts[i];
+          var p1 = pts[i];
+          var p2 = pts[i + 1];
+          var p3 = pts[i + 2] || p2;
+          var c1x = x(p1.t) + (x(p2.t) - x(p0.t)) / 6;
+          var c1y = y(p1.ft) + (y(p2.ft) - y(p0.ft)) / 6;
+          var c2x = x(p2.t) - (x(p3.t) - x(p1.t)) / 6;
+          var c2y = y(p2.ft) - (y(p3.ft) - y(p1.ft)) / 6;
+          d += " C" + c1x.toFixed(1) + " " + c1y.toFixed(1) + " " + c2x.toFixed(1) + " " + c2y.toFixed(1) + " " + x(p2.t).toFixed(1) + " " + y(p2.ft).toFixed(1);
+        }
+        var fill = d + " L" + x(pts[pts.length - 1].t).toFixed(1) + " " + h + " L" + x(pts[0].t).toFixed(1) + " " + h + " Z";
+        svg.insertAdjacentHTML("beforeend",
+          '<path d="' + fill + '" fill="#9fe3df"></path>' +
+          '<path d="' + d + '" fill="none" stroke="#2a9aaf" stroke-width="4" stroke-linejoin="round"></path>'
+        );
+        if (now >= start && now <= end) {
+          var nx = x(now);
+          var before = pts[0];
+          var after = pts[pts.length - 1];
+          for (var j = 0; j < pts.length - 1; j++) {
+            if (pts[j].t <= now && pts[j + 1].t >= now) {
+              before = pts[j];
+              after = pts[j + 1];
+              break;
+            }
+          }
+          var span = after.t - before.t || 1;
+          var ny = y(before.ft + (after.ft - before.ft) * ((now - before.t) / span));
+          svg.insertAdjacentHTML("beforeend",
+            '<line x1="' + nx.toFixed(1) + '" y1="8" x2="' + nx.toFixed(1) + '" y2="' + h + '" stroke="#3a2214" stroke-width="2"></line>' +
+            '<circle cx="' + nx.toFixed(1) + '" cy="' + ny.toFixed(1) + '" r="7" fill="#fff" stroke="#3a2214" stroke-width="3"></circle>'
+          );
+        }
+        var state = "tide";
+        var nextExtreme = null;
+        if (nextLow && (!nextHigh || Date.parse(nextLow.time) < Date.parse(nextHigh.time))) {
+          state = "falling";
+          nextExtreme = nextLow;
+        } else if (nextHigh) {
+          state = "rising";
+          nextExtreme = nextHigh;
+        } else if (data.tide.state) {
+          state = data.tide.state;
+        }
+        var tideLine = state.toUpperCase() + " TIDE";
+        if (nextExtreme && nextExtreme.time) {
+          tideLine += " · " + (nextExtreme.type === "H" || nextExtreme === nextHigh && state === "rising" ? "HIGH " : "LOW ");
+          tideLine += formatWhen(nextExtreme.time, parts);
+        }
+        text("tide-line", tideLine);
+        var bits = [];
+        if (nextHigh && nextHigh.time) bits.push("Next high " + feet(nextHigh.height_ft != null ? nextHigh.height_ft : nextHigh.ft) + " · " + formatWhen(nextHigh.time, parts));
+        if (nextLow && nextLow.time) bits.push("Next low " + feet(nextLow.height_ft != null ? nextLow.height_ft : nextLow.ft) + " · " + formatWhen(nextLow.time, parts));
+        text("tide-next", bits.join("   ") || "Tide unavailable");
+      }
+
+      function fillSpot(prefix, spot) {
+        text(prefix + "-name", spot.name);
+        var tag = document.getElementById(prefix + "-tag");
+        tag.textContent = spot.tag;
+        tag.className = "tag " + (spot.tone === "avoid" ? "avoid" : "go");
+        var list = document.getElementById(prefix + "-bullets");
+        list.replaceChildren();
+        (spot.bullets || []).forEach(function (bullet) {
+          var li = document.createElement("li");
+          li.textContent = bullet;
+          list.appendChild(li);
+        });
+      }
+
+      function paint() {
+        if (!data) return;
+        var nowDate = new Date();
+        var now = nowDate.getTime();
+        var parts = nyParts(nowDate);
+        text("date", dateLabel(nowDate, parts));
+        text("clock", clockLabel(parts));
+        var header = data.header || {};
+        text("location", header.location || "Hightower Beach Park");
+        text("area", header.area || "Satellite Beach, Brevard County, FL");
+        var updated = document.getElementById("updated");
+        updated.replaceChildren();
+        updated.appendChild(document.createTextNode("Updated " + (header.updated_label || "—")));
+        var stale = ["waves", "wind", "tides", "rip"].some(function (key) {
+          return data.sources && data.sources[key] && data.sources[key].stale;
+        });
+        var age = header.updated ? now - Date.parse(header.updated) : 0;
+        if (stale || age > 8 * 3600000) {
+          var mark = document.createElement("span");
+          mark.className = "stale";
+          mark.textContent = "STALE";
+          updated.appendChild(mark);
+        }
+        var hour = currentHour(now);
+        var surf = data.surf || {};
+        var wind = (hour && hour.wind_class) ? hour : (data.wind || {});
+        var rating = hour ? hour.color : (data.chip && data.chip.rating);
+        var status = CHIP[rating] || (data.chip && data.chip.status) || "—";
+        var label = (data.chip && data.chip.label) || "";
+        text("chip", label ? status + " · " + label : status);
+        var period = surf.period_s == null ? "n/a" : (Math.round(surf.period_s * 10) / 10) + "s";
+        if (typeof surf.period_s === "number" && surf.period_s % 1 === 0) period = surf.period_s.toFixed(0) + "s";
+        var range = (surf.range_label || "—").toUpperCase();
+        text("surf-line", range + " · " + period + " · " + (surf.direction_compass || "—") + (surf.direction_deg == null ? "" : " " + surf.direction_deg + "°"));
+        var mph = wind.speed_mph != null ? Math.round(wind.speed_mph) : (data.wind && data.wind.speed_mph != null ? Math.round(data.wind.speed_mph) : null);
+        var kt = wind.speed_kt != null ? wind.speed_kt : (data.wind && data.wind.speed_kt);
+        var compass = wind.direction_compass || (data.wind && data.wind.direction_compass) || "—";
+        var deg = wind.direction_deg != null ? wind.direction_deg : (data.wind && data.wind.direction_deg);
+        var klass = (wind.wind_class || wind.class || (data.wind && data.wind.class) || "—").toUpperCase();
+        var windLine = (mph == null ? "—" : mph + " MPH") + (kt == null ? "" : " · " + Math.round(kt) + " KT");
+        windLine += " · " + compass + (deg == null ? "" : " " + deg + "°") + " · " + klass;
+        text("wind-line", windLine);
+        var rip = (hour && hour.rip_risk) || (data.rip && data.rip.risk);
+        text("rip-line", rip ? rip.toUpperCase() + " RIP CURRENT RISK" : "RIP RISK UNAVAILABLE");
+        var air = hour && hour.air_f != null ? hour.air_f : (data.temps && data.temps.air_f);
+        var water = data.temps && data.temps.water_f;
+        var airText = air == null ? "Air n/a" : "Air " + air + "°F";
+        var waterText = water == null ? "Water n/a" : "Water " + water + "°F";
+        var side = document.getElementById("temp-side");
+        side.innerHTML = airText + ' · <span class="water">' + waterText + "</span>";
+        renderTide(now, parts);
+        renderBar(hour);
+        var pill = document.getElementById("now-pill");
+        pill.textContent = (parts.hour % 12 || 12) + ":" + String(parts.minute).padStart(2, "0") + " " + (parts.hour < 12 ? "AM" : "PM");
+        var insight = (hour && hour.insight) || data.insight || {};
+        text("headline", insight.headline || "—");
+        text("sentence", insight.sentence || "");
+        var spots = (hour && hour.spots) || data.spots || {};
+        if (spots.rc_reef) fillSpot("rc", spots.rc_reef);
+        if (spots.hightower) fillSpot("ht", spots.hightower);
+      }
+
+      function load() {
+        fetch("data.json?t=" + Date.now(), { cache: "no-store" }).then(function (response) {
+          if (!response.ok) throw new Error("missing data");
+          return response.json();
+        }).then(function (json) {
+          data = json;
+          paint();
+        }).catch(function () {
+          if (!data) text("chip", "Conditions unavailable");
+        });
+      }
+
+      fit();
+      window.addEventListener("resize", fit);
+      load();
+      setInterval(load, 10 * 60 * 1000);
+      setInterval(paint, 30 * 1000);
+    })();
+  </script>
+</body>
+</html>
