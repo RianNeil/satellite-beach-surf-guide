@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-01T02:27:26-05:00",
+  "generated_at": "2026-12-01T04:49:53-05:00",
   "timezone": "America/New_York",
   "header": {
     "location": "Hightower Beach Park",
     "area": "Satellite Beach, Brevard County, FL",
     "date": "2026-12-01",
     "date_label": "TUE \u00b7 DEC 1",
-    "updated": "2026-12-01T02:27:26-05:00",
-    "updated_label": "2:27 AM EST"
+    "updated": "2026-12-01T04:49:53-05:00",
+    "updated_label": "4:49 AM EST"
   },
   "chip": {
     "status": "CAUTION",
@@ -20,9 +20,9 @@
     "range_high_ft": 2,
     "range_label": "1-2 ft",
     "size_label": "knee-thigh",
-    "period_s": 8.0,
-    "direction_deg": 102,
-    "direction_compass": "ESE"
+    "period_s": 9.0,
+    "direction_deg": 93,
+    "direction_compass": "E"
   },
   "wind": {
     "speed_mph": 10.0,
@@ -209,6 +209,26 @@
       {
         "time": "2026-12-01T20:00:00-05:00",
         "ft": 0.42
+      },
+      {
+        "time": "2026-12-01T20:30:00-05:00",
+        "ft": 0.5
+      },
+      {
+        "time": "2026-12-01T21:00:00-05:00",
+        "ft": 0.67
+      },
+      {
+        "time": "2026-12-01T21:30:00-05:00",
+        "ft": 0.92
+      },
+      {
+        "time": "2026-12-01T22:00:00-05:00",
+        "ft": 1.23
+      },
+      {
+        "time": "2026-12-01T22:30:00-05:00",
+        "ft": 1.6
       }
     ],
     "extremes": [
@@ -886,7 +906,7 @@
       "name": "NDBC 41113",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-01T01:56:00-05:00",
+      "fetched_at": "2026-12-01T03:56:00-05:00",
       "error": null,
       "detail": "41113"
     },
@@ -894,14 +914,14 @@
       "name": "NWS MLB hourly MLB 58,56",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-01T02:27:26-05:00",
+      "fetched_at": "2026-12-01T04:49:53-05:00",
       "error": null
     },
     "tides": {
       "name": "CO-OPS 8721604",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-01T02:27:26-05:00",
+      "fetched_at": "2026-12-01T04:49:53-05:00",
       "error": null,
       "detail": "MLLW, Port Canaveral Trident Pier"
     },
@@ -909,23 +929,23 @@
       "name": "NWS Melbourne SRF",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-11-30T11:00:00-05:00",
+      "fetched_at": "2026-12-01T03:00:00-05:00",
       "error": null,
       "detail": "Southern Brevard Barrier Islands"
     }
   },
   "rip_spans": [
     {
-      "name": "REST OF TODAY",
-      "risk": "moderate",
-      "start": "2026-11-30T00:00:00-05:00",
-      "end": "2026-12-01T00:00:00-05:00"
-    },
-    {
-      "name": "TUESDAY",
+      "name": "TODAY",
       "risk": "moderate",
       "start": "2026-12-01T00:00:00-05:00",
       "end": "2026-12-02T00:00:00-05:00"
+    },
+    {
+      "name": "WEDNESDAY",
+      "risk": "moderate",
+      "start": "2026-12-02T00:00:00-05:00",
+      "end": "2026-12-03T00:00:00-05:00"
     }
   ]
 }
