@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-02T04:11:45-05:00",
+  "generated_at": "2026-12-02T09:14:27-05:00",
   "timezone": "America/New_York",
   "header": {
     "location": "Hightower Beach Park",
     "area": "Satellite Beach, Brevard County, FL",
     "date": "2026-12-02",
     "date_label": "WED \u00b7 DEC 2",
-    "updated": "2026-12-02T04:11:45-05:00",
-    "updated_label": "4:11 AM EST"
+    "updated": "2026-12-02T09:14:27-05:00",
+    "updated_label": "9:14 AM EST"
   },
   "chip": {
     "status": "CAUTION",
@@ -20,9 +20,9 @@
     "range_high_ft": 2,
     "range_label": "1-2 ft",
     "size_label": "knee-thigh",
-    "period_s": 9.0,
-    "direction_deg": 93,
-    "direction_compass": "E"
+    "period_s": 6.0,
+    "direction_deg": 64,
+    "direction_compass": "ENE"
   },
   "wind": {
     "speed_mph": 10.0,
@@ -32,7 +32,7 @@
     "class": "cross"
   },
   "tide": {
-    "state": "falling",
+    "state": "rising",
     "datum": "MLLW",
     "station": "8721604",
     "next_high": {
@@ -41,9 +41,9 @@
       "height_ft": 3.56
     },
     "next_low": {
-      "time": "2026-12-02T08:17:00-05:00",
-      "time_label": "8:17 AM",
-      "height_ft": 0.67
+      "time": "2026-12-02T20:44:00-05:00",
+      "time_label": "8:44 PM",
+      "height_ft": 0.38
     },
     "curve": [
       {
@@ -225,6 +225,46 @@
       {
         "time": "2026-12-02T22:00:00-05:00",
         "ft": 0.68
+      },
+      {
+        "time": "2026-12-02T22:30:00-05:00",
+        "ft": 0.94
+      },
+      {
+        "time": "2026-12-02T23:00:00-05:00",
+        "ft": 1.28
+      },
+      {
+        "time": "2026-12-02T23:30:00-05:00",
+        "ft": 1.66
+      },
+      {
+        "time": "2026-12-03T00:00:00-05:00",
+        "ft": 2.09
+      },
+      {
+        "time": "2026-12-03T00:30:00-05:00",
+        "ft": 2.52
+      },
+      {
+        "time": "2026-12-03T01:00:00-05:00",
+        "ft": 2.93
+      },
+      {
+        "time": "2026-12-03T01:30:00-05:00",
+        "ft": 3.28
+      },
+      {
+        "time": "2026-12-03T02:00:00-05:00",
+        "ft": 3.55
+      },
+      {
+        "time": "2026-12-03T02:30:00-05:00",
+        "ft": 3.74
+      },
+      {
+        "time": "2026-12-03T03:00:00-05:00",
+        "ft": 3.83
       }
     ],
     "extremes": [
@@ -260,7 +300,7 @@
     "source": "NWS Melbourne surf zone forecast, Southern Brevard Barrier Islands"
   },
   "temps": {
-    "air_f": 71,
+    "air_f": 72,
     "water_f": 73
   },
   "hourly": [
@@ -268,23 +308,25 @@
       "hour": 6,
       "label": "6 AM",
       "start": "2026-12-02T06:00:00-05:00",
-      "color": "blue",
-      "label_status": "OK",
+      "color": "green",
+      "label_status": "GO",
       "reasons": [
-        "wind is cross and not under 8 kt"
+        "wind under 8 kt",
+        "waves 1.6 ft",
+        "tide off the low"
       ],
-      "wind_speed_mph": 10.0,
-      "wind_speed_kt": 8.69,
+      "wind_speed_mph": 8.1,
+      "wind_speed_kt": 7.0,
       "wind_direction_deg": 0,
       "wind_direction_compass": "N",
       "wind_class": "cross",
-      "wind_source": "hourly-forecast",
+      "wind_source": "gridpoint",
       "air_f": 70,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
-        "headline": "Check it, then decide",
-        "sentence": "Wind is N at 10 mph (cross), so the face is less clean, with waves about 1.6 ft."
+        "headline": "Window is open",
+        "sentence": "Waves are 1.6 ft with N at 8 mph (cross), and the tide is off the low, so look before you paddle."
       },
       "spots": {
         "rc_reef": {
@@ -319,18 +361,18 @@
         "wind is cross and not under 8 kt",
         "near low tide"
       ],
-      "wind_speed_mph": 10.0,
-      "wind_speed_kt": 8.69,
-      "wind_direction_deg": 0,
+      "wind_speed_mph": 9.2,
+      "wind_speed_kt": 8.0,
+      "wind_direction_deg": 350,
       "wind_direction_compass": "N",
       "wind_class": "cross",
-      "wind_source": "hourly-forecast",
+      "wind_source": "gridpoint",
       "air_f": 70,
       "rip_risk": "moderate",
       "dead_low": true,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "The tide is near low, waves are 1.6 ft with N at 10 mph (cross), and the window is mixed."
+        "sentence": "The tide is near low, waves are 1.6 ft with N at 9 mph (cross), and the window is mixed."
       },
       "spots": {
         "rc_reef": {
@@ -365,18 +407,18 @@
         "wind is cross and not under 8 kt",
         "near low tide"
       ],
-      "wind_speed_mph": 10.0,
-      "wind_speed_kt": 8.69,
-      "wind_direction_deg": 0,
+      "wind_speed_mph": 9.2,
+      "wind_speed_kt": 8.0,
+      "wind_direction_deg": 350,
       "wind_direction_compass": "N",
       "wind_class": "cross",
-      "wind_source": "hourly-forecast",
+      "wind_source": "gridpoint",
       "air_f": 71,
       "rip_risk": "moderate",
       "dead_low": true,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "The tide is near low, waves are 1.6 ft with N at 10 mph (cross), and the window is mixed."
+        "sentence": "The tide is near low, waves are 1.6 ft with N at 9 mph (cross), and the window is mixed."
       },
       "spots": {
         "rc_reef": {
@@ -883,7 +925,7 @@
       "name": "NDBC 41113",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-02T03:26:00-05:00",
+      "fetched_at": "2026-12-02T08:26:00-05:00",
       "error": null,
       "detail": "41113"
     },
@@ -891,14 +933,14 @@
       "name": "NWS MLB hourly MLB 58,56",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-02T04:11:45-05:00",
+      "fetched_at": "2026-12-02T09:14:27-05:00",
       "error": null
     },
     "tides": {
       "name": "CO-OPS 8721604",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-02T04:11:45-05:00",
+      "fetched_at": "2026-12-02T09:14:27-05:00",
       "error": null,
       "detail": "MLLW, Port Canaveral Trident Pier"
     },
