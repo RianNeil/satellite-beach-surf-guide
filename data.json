@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-02T09:14:27-05:00",
+  "generated_at": "2026-12-02T11:42:38-05:00",
   "timezone": "America/New_York",
   "header": {
     "location": "Hightower Beach Park",
     "area": "Satellite Beach, Brevard County, FL",
     "date": "2026-12-02",
     "date_label": "WED \u00b7 DEC 2",
-    "updated": "2026-12-02T09:14:27-05:00",
-    "updated_label": "9:14 AM EST"
+    "updated": "2026-12-02T11:42:38-05:00",
+    "updated_label": "11:42 AM EST"
   },
   "chip": {
     "status": "CAUTION",
@@ -21,7 +21,7 @@
     "range_label": "1-2 ft",
     "size_label": "knee-thigh",
     "period_s": 6.0,
-    "direction_deg": 64,
+    "direction_deg": 78,
     "direction_compass": "ENE"
   },
   "wind": {
@@ -265,6 +265,26 @@
       {
         "time": "2026-12-03T03:00:00-05:00",
         "ft": 3.83
+      },
+      {
+        "time": "2026-12-03T03:30:00-05:00",
+        "ft": 3.85
+      },
+      {
+        "time": "2026-12-03T04:00:00-05:00",
+        "ft": 3.78
+      },
+      {
+        "time": "2026-12-03T04:30:00-05:00",
+        "ft": 3.62
+      },
+      {
+        "time": "2026-12-03T05:00:00-05:00",
+        "ft": 3.37
+      },
+      {
+        "time": "2026-12-03T05:30:00-05:00",
+        "ft": 3.02
       }
     ],
     "extremes": [
@@ -292,6 +312,11 @@
         "time": "2026-12-02T20:44:00-05:00",
         "height_ft": 0.38,
         "type": "L"
+      },
+      {
+        "time": "2026-12-03T03:21:00-05:00",
+        "height_ft": 3.85,
+        "type": "H"
       }
     ]
   },
@@ -300,7 +325,7 @@
     "source": "NWS Melbourne surf zone forecast, Southern Brevard Barrier Islands"
   },
   "temps": {
-    "air_f": 72,
+    "air_f": 76,
     "water_f": 73
   },
   "hourly": [
@@ -452,18 +477,18 @@
       "reasons": [
         "wind is cross and not under 8 kt"
       ],
-      "wind_speed_mph": 10.0,
-      "wind_speed_kt": 8.69,
+      "wind_speed_mph": 9.2,
+      "wind_speed_kt": 8.0,
       "wind_direction_deg": 0,
       "wind_direction_compass": "N",
       "wind_class": "cross",
-      "wind_source": "hourly-forecast",
+      "wind_source": "gridpoint",
       "air_f": 72,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is N at 10 mph (cross), so the face is less clean, with waves about 1.6 ft."
+        "sentence": "Wind is N at 9 mph (cross), so the face is less clean, with waves about 1.6 ft."
       },
       "spots": {
         "rc_reef": {
@@ -497,18 +522,18 @@
       "reasons": [
         "wind is cross and not under 8 kt"
       ],
-      "wind_speed_mph": 10.0,
-      "wind_speed_kt": 8.69,
+      "wind_speed_mph": 9.2,
+      "wind_speed_kt": 8.0,
       "wind_direction_deg": 0,
       "wind_direction_compass": "N",
       "wind_class": "cross",
-      "wind_source": "hourly-forecast",
+      "wind_source": "gridpoint",
       "air_f": 73,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is N at 10 mph (cross), so the face is less clean, with waves about 1.6 ft."
+        "sentence": "Wind is N at 9 mph (cross), so the face is less clean, with waves about 1.6 ft."
       },
       "spots": {
         "rc_reef": {
@@ -925,7 +950,7 @@
       "name": "NDBC 41113",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-02T08:26:00-05:00",
+      "fetched_at": "2026-12-02T10:56:00-05:00",
       "error": null,
       "detail": "41113"
     },
@@ -933,14 +958,14 @@
       "name": "NWS MLB hourly MLB 58,56",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-02T09:14:27-05:00",
+      "fetched_at": "2026-12-02T11:42:38-05:00",
       "error": null
     },
     "tides": {
       "name": "CO-OPS 8721604",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-02T09:14:27-05:00",
+      "fetched_at": "2026-12-02T11:42:38-05:00",
       "error": null,
       "detail": "MLLW, Port Canaveral Trident Pier"
     },
@@ -948,14 +973,14 @@
       "name": "NWS Melbourne SRF",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-02T03:00:00-05:00",
+      "fetched_at": "2026-12-02T11:00:00-05:00",
       "error": null,
       "detail": "Southern Brevard Barrier Islands"
     }
   },
   "rip_spans": [
     {
-      "name": "TODAY",
+      "name": "REST OF TODAY",
       "risk": "moderate",
       "start": "2026-12-02T00:00:00-05:00",
       "end": "2026-12-03T00:00:00-05:00"
