@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-04T14:48:53-05:00",
+  "generated_at": "2026-12-04T18:36:56-05:00",
   "timezone": "America/New_York",
   "header": {
     "location": "Hightower Beach Park",
     "area": "Satellite Beach, Brevard County, FL",
     "date": "2026-12-04",
     "date_label": "FRI \u00b7 DEC 4",
-    "updated": "2026-12-04T14:48:53-05:00",
-    "updated_label": "2:48 PM EST"
+    "updated": "2026-12-04T18:36:56-05:00",
+    "updated_label": "6:36 PM EST"
   },
   "chip": {
     "status": "CAUTION",
-    "label": "2-3 ft (waist)",
+    "label": "2-3 ft (knee-thigh)",
     "rating": "blue"
   },
   "surf": {
-    "height_ft": 2.6,
+    "height_ft": 2.3,
     "range_low_ft": 2,
     "range_high_ft": 3,
     "range_label": "2-3 ft",
-    "size_label": "waist",
+    "size_label": "knee-thigh",
     "period_s": 5.0,
-    "direction_deg": 121,
+    "direction_deg": 119,
     "direction_compass": "ESE"
   },
   "wind": {
@@ -32,13 +32,13 @@
     "class": "onshore"
   },
   "tide": {
-    "state": "rising",
+    "state": "falling",
     "datum": "MLLW",
     "station": "8721604",
     "next_high": {
-      "time": "2026-12-04T16:22:00-05:00",
-      "time_label": "4:22 PM",
-      "height_ft": 3.24
+      "time": "2026-12-05T05:03:00-05:00",
+      "time_label": "5:03 AM SAT",
+      "height_ft": 4.13
     },
     "next_low": {
       "time": "2026-12-04T22:22:00-05:00",
@@ -309,6 +309,38 @@
       {
         "time": "2026-12-05T08:30:00-05:00",
         "ft": 2.12
+      },
+      {
+        "time": "2026-12-05T09:00:00-05:00",
+        "ft": 1.7
+      },
+      {
+        "time": "2026-12-05T09:30:00-05:00",
+        "ft": 1.33
+      },
+      {
+        "time": "2026-12-05T10:00:00-05:00",
+        "ft": 1.03
+      },
+      {
+        "time": "2026-12-05T10:30:00-05:00",
+        "ft": 0.83
+      },
+      {
+        "time": "2026-12-05T11:00:00-05:00",
+        "ft": 0.72
+      },
+      {
+        "time": "2026-12-05T11:30:00-05:00",
+        "ft": 0.71
+      },
+      {
+        "time": "2026-12-05T12:00:00-05:00",
+        "ft": 0.78
+      },
+      {
+        "time": "2026-12-05T12:30:00-05:00",
+        "ft": 0.93
       }
     ],
     "extremes": [
@@ -341,6 +373,11 @@
         "time": "2026-12-05T05:03:00-05:00",
         "height_ft": 4.13,
         "type": "H"
+      },
+      {
+        "time": "2026-12-05T11:19:00-05:00",
+        "height_ft": 0.71,
+        "type": "L"
       }
     ]
   },
@@ -361,7 +398,7 @@
       "label_status": "GO",
       "reasons": [
         "wind under 8 kt",
-        "waves 2.6 ft",
+        "waves 2.3 ft",
         "tide off the low"
       ],
       "wind_speed_mph": 5.0,
@@ -375,7 +412,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Window is open",
-        "sentence": "Waves are 2.6 ft with ESE at 5 mph (onshore), and the tide is off the low, so look before you paddle."
+        "sentence": "Waves are 2.3 ft with ESE at 5 mph (onshore), and the tide is off the low, so look before you paddle."
       },
       "spots": {
         "rc_reef": {
@@ -420,7 +457,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is SE at 10 mph (onshore), so the face is less clean, with waves about 2.6 ft."
+        "sentence": "Wind is SE at 10 mph (onshore), so the face is less clean, with waves about 2.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -453,7 +490,7 @@
       "label_status": "GO",
       "reasons": [
         "wind under 8 kt",
-        "waves 2.6 ft",
+        "waves 2.3 ft",
         "tide off the low"
       ],
       "wind_speed_mph": 8.1,
@@ -461,13 +498,13 @@
       "wind_direction_deg": 130,
       "wind_direction_compass": "SE",
       "wind_class": "onshore",
-      "wind_source": "gridpoint",
+      "wind_source": "previous",
       "air_f": 77,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Window is open",
-        "sentence": "Waves are 2.6 ft with SE at 8 mph (onshore), and the tide is off the low, so look before you paddle."
+        "sentence": "Waves are 2.3 ft with SE at 8 mph (onshore), and the tide is off the low, so look before you paddle."
       },
       "spots": {
         "rc_reef": {
@@ -507,13 +544,13 @@
       "wind_direction_deg": 140,
       "wind_direction_compass": "SE",
       "wind_class": "cross-onshore",
-      "wind_source": "gridpoint",
+      "wind_source": "previous",
       "air_f": 77,
       "rip_risk": "moderate",
       "dead_low": true,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "The tide is near low, waves are 2.6 ft with SE at 9 mph (cross-onshore), and the window is mixed."
+        "sentence": "The tide is near low, waves are 2.3 ft with SE at 9 mph (cross-onshore), and the window is mixed."
       },
       "spots": {
         "rc_reef": {
@@ -553,13 +590,13 @@
       "wind_direction_deg": 140,
       "wind_direction_compass": "SE",
       "wind_class": "cross-onshore",
-      "wind_source": "gridpoint",
+      "wind_source": "previous",
       "air_f": 78,
       "rip_risk": "moderate",
       "dead_low": true,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "The tide is near low, waves are 2.6 ft with SE at 9 mph (cross-onshore), and the window is mixed."
+        "sentence": "The tide is near low, waves are 2.3 ft with SE at 9 mph (cross-onshore), and the window is mixed."
       },
       "spots": {
         "rc_reef": {
@@ -598,13 +635,13 @@
       "wind_direction_deg": 140,
       "wind_direction_compass": "SE",
       "wind_class": "cross-onshore",
-      "wind_source": "gridpoint",
+      "wind_source": "previous",
       "air_f": 79,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is SE at 10 mph (cross-onshore), so the face is less clean, with waves about 2.6 ft."
+        "sentence": "Wind is SE at 10 mph (cross-onshore), so the face is less clean, with waves about 2.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -649,7 +686,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is SE at 12 mph (cross-onshore), so the face is less clean, with waves about 2.6 ft."
+        "sentence": "Wind is SE at 12 mph (cross-onshore), so the face is less clean, with waves about 2.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -694,7 +731,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is SE at 12 mph (onshore), so the face is less clean, with waves about 2.6 ft."
+        "sentence": "Wind is SE at 12 mph (onshore), so the face is less clean, with waves about 2.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -728,18 +765,18 @@
       "reasons": [
         "wind is onshore and not under 8 kt"
       ],
-      "wind_speed_mph": 10.0,
-      "wind_speed_kt": 8.69,
-      "wind_direction_deg": 135,
+      "wind_speed_mph": 11.5,
+      "wind_speed_kt": 10.0,
+      "wind_direction_deg": 130,
       "wind_direction_compass": "SE",
       "wind_class": "onshore",
-      "wind_source": "hourly-forecast",
+      "wind_source": "gridpoint",
       "air_f": 79,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is SE at 10 mph (onshore), so the face is less clean, with waves about 2.6 ft."
+        "sentence": "Wind is SE at 12 mph (onshore), so the face is less clean, with waves about 2.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -773,18 +810,18 @@
       "reasons": [
         "wind is onshore and not under 8 kt"
       ],
-      "wind_speed_mph": 10.0,
-      "wind_speed_kt": 8.69,
-      "wind_direction_deg": 135,
+      "wind_speed_mph": 11.5,
+      "wind_speed_kt": 10.0,
+      "wind_direction_deg": 130,
       "wind_direction_compass": "SE",
       "wind_class": "onshore",
-      "wind_source": "hourly-forecast",
+      "wind_source": "gridpoint",
       "air_f": 80,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is SE at 10 mph (onshore), so the face is less clean, with waves about 2.6 ft."
+        "sentence": "Wind is SE at 12 mph (onshore), so the face is less clean, with waves about 2.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -818,18 +855,18 @@
       "reasons": [
         "wind is onshore and not under 8 kt"
       ],
-      "wind_speed_mph": 10.0,
-      "wind_speed_kt": 8.69,
-      "wind_direction_deg": 135,
+      "wind_speed_mph": 10.4,
+      "wind_speed_kt": 9.0,
+      "wind_direction_deg": 130,
       "wind_direction_compass": "SE",
       "wind_class": "onshore",
-      "wind_source": "hourly-forecast",
+      "wind_source": "gridpoint",
       "air_f": 79,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is SE at 10 mph (onshore), so the face is less clean, with waves about 2.6 ft."
+        "sentence": "Wind is SE at 10 mph (onshore), so the face is less clean, with waves about 2.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -863,18 +900,18 @@
       "reasons": [
         "wind is onshore and not under 8 kt"
       ],
-      "wind_speed_mph": 10.0,
-      "wind_speed_kt": 8.69,
-      "wind_direction_deg": 113,
+      "wind_speed_mph": 10.4,
+      "wind_speed_kt": 9.0,
+      "wind_direction_deg": 120,
       "wind_direction_compass": "ESE",
       "wind_class": "onshore",
-      "wind_source": "hourly-forecast",
+      "wind_source": "gridpoint",
       "air_f": 79,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is ESE at 10 mph (onshore), so the face is less clean, with waves about 2.6 ft."
+        "sentence": "Wind is ESE at 10 mph (onshore), so the face is less clean, with waves about 2.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -919,7 +956,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is SE at 10 mph (onshore), so the face is less clean, with waves about 2.6 ft."
+        "sentence": "Wind is SE at 10 mph (onshore), so the face is less clean, with waves about 2.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -947,7 +984,7 @@
   ],
   "insight": {
     "headline": "Check it, then decide",
-    "sentence": "Wind is SE at 10 mph (onshore), so the face is less clean, with waves about 2.6 ft."
+    "sentence": "Wind is SE at 10 mph (onshore), so the face is less clean, with waves about 2.3 ft."
   },
   "spots": {
     "rc_reef": {
@@ -976,7 +1013,7 @@
       "name": "NDBC 41113",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-04T13:56:00-05:00",
+      "fetched_at": "2026-12-04T17:56:00-05:00",
       "error": null,
       "detail": "41113"
     },
@@ -984,14 +1021,14 @@
       "name": "NWS MLB hourly MLB 58,56",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-04T14:48:53-05:00",
+      "fetched_at": "2026-12-04T18:36:56-05:00",
       "error": null
     },
     "tides": {
       "name": "CO-OPS 8721604",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-04T14:48:53-05:00",
+      "fetched_at": "2026-12-04T18:36:56-05:00",
       "error": null,
       "detail": "MLLW, Port Canaveral Trident Pier"
     },
