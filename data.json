@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-06T18:00:18-05:00",
+  "generated_at": "2026-12-06T21:25:23-05:00",
   "timezone": "America/New_York",
   "header": {
     "location": "Hightower Beach Park",
     "area": "Satellite Beach, Brevard County, FL",
     "date": "2026-12-06",
     "date_label": "SUN \u00b7 DEC 6",
-    "updated": "2026-12-06T18:00:18-05:00",
-    "updated_label": "6:00 PM EST"
+    "updated": "2026-12-06T21:25:23-05:00",
+    "updated_label": "9:25 PM EST"
   },
   "chip": {
-    "status": "AVOID",
+    "status": "CAUTION",
     "label": "1-2 ft (knee-thigh)",
-    "rating": "red"
+    "rating": "blue"
   },
   "surf": {
     "height_ft": 2.0,
@@ -21,15 +21,15 @@
     "range_label": "1-2 ft",
     "size_label": "knee-thigh",
     "period_s": 8.0,
-    "direction_deg": 96,
+    "direction_deg": 90,
     "direction_compass": "E"
   },
   "wind": {
-    "speed_mph": 15.0,
-    "speed_kt": 13.03,
-    "direction_deg": 135,
-    "direction_compass": "SE",
-    "class": "onshore"
+    "speed_mph": 10.0,
+    "speed_kt": 8.69,
+    "direction_deg": 158,
+    "direction_compass": "SSE",
+    "class": "cross-onshore"
   },
   "tide": {
     "state": "falling",
@@ -337,6 +337,30 @@
       {
         "time": "2026-12-07T12:00:00-05:00",
         "ft": 0.77
+      },
+      {
+        "time": "2026-12-07T12:30:00-05:00",
+        "ft": 0.66
+      },
+      {
+        "time": "2026-12-07T13:00:00-05:00",
+        "ft": 0.64
+      },
+      {
+        "time": "2026-12-07T13:30:00-05:00",
+        "ft": 0.7
+      },
+      {
+        "time": "2026-12-07T14:00:00-05:00",
+        "ft": 0.85
+      },
+      {
+        "time": "2026-12-07T14:30:00-05:00",
+        "ft": 1.06
+      },
+      {
+        "time": "2026-12-07T15:00:00-05:00",
+        "ft": 1.34
       }
     ],
     "extremes": [
@@ -369,6 +393,11 @@
         "time": "2026-12-07T06:26:00-05:00",
         "height_ft": 4.21,
         "type": "H"
+      },
+      {
+        "time": "2026-12-07T12:52:00-05:00",
+        "height_ft": 0.63,
+        "type": "L"
       }
     ]
   },
@@ -377,8 +406,8 @@
     "source": "NWS Melbourne surf zone forecast, Southern Brevard Barrier Islands"
   },
   "temps": {
-    "air_f": 78,
-    "water_f": 76
+    "air_f": 77,
+    "water_f": 75
   },
   "hourly": [
     {
@@ -396,7 +425,7 @@
       "wind_direction_compass": null,
       "wind_class": null,
       "wind_source": null,
-      "air_f": 80,
+      "air_f": 78,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
@@ -629,7 +658,7 @@
       "wind_direction_deg": 140,
       "wind_direction_compass": "SE",
       "wind_class": "cross-onshore",
-      "wind_source": "gridpoint",
+      "wind_source": "previous",
       "air_f": 78,
       "rip_risk": "moderate",
       "dead_low": true,
@@ -938,20 +967,20 @@
       "color": "red",
       "label_status": "AVOID",
       "reasons": [
-        "onshore wind over 10 kt"
+        "cross-onshore wind over 10 kt"
       ],
-      "wind_speed_mph": 15.0,
-      "wind_speed_kt": 13.03,
-      "wind_direction_deg": 135,
+      "wind_speed_mph": 12.7,
+      "wind_speed_kt": 11.0,
+      "wind_direction_deg": 140,
       "wind_direction_compass": "SE",
-      "wind_class": "onshore",
-      "wind_source": "hourly-forecast",
+      "wind_class": "cross-onshore",
+      "wind_source": "gridpoint",
       "air_f": 78,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Scout, don't paddle out",
-        "sentence": "Wind is SE at 15 mph (onshore) and over 10 knots, so watch from the dune."
+        "sentence": "Wind is SE at 13 mph (cross-onshore) and over 10 knots, so watch from the dune."
       },
       "spots": {
         "rc_reef": {
@@ -978,8 +1007,8 @@
     }
   ],
   "insight": {
-    "headline": "Scout, don't paddle out",
-    "sentence": "Wind is SE at 15 mph (onshore) and over 10 knots, so watch from the dune."
+    "headline": "Check it, then decide",
+    "sentence": "Wind is SSE at 10 mph (cross-onshore), so the face is less clean, with waves about 2.0 ft."
   },
   "spots": {
     "rc_reef": {
@@ -989,17 +1018,17 @@
       "bullets": [
         "Coquina reef with shallow, rocky sections",
         "Faster, more powerful lefts",
-        "Scout, don't paddle out"
+        "Moderate rip risk, more consequence"
       ]
     },
     "hightower": {
       "name": "Hightower",
-      "tag": "More consequence",
-      "tone": "avoid",
+      "tag": "Scout first",
+      "tone": "go",
       "bullets": [
         "Sandier beach-break sections",
         "Can produce smaller, peaky waves",
-        "Scout, don't paddle out"
+        "Sandier peaks, check for coquina"
       ]
     }
   },
@@ -1008,7 +1037,7 @@
       "name": "NDBC 41113",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-06T17:26:00-05:00",
+      "fetched_at": "2026-12-06T20:56:00-05:00",
       "error": null,
       "detail": "41113"
     },
@@ -1016,14 +1045,14 @@
       "name": "NWS MLB hourly MLB 58,56",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-06T18:00:18-05:00",
+      "fetched_at": "2026-12-06T21:25:23-05:00",
       "error": null
     },
     "tides": {
       "name": "CO-OPS 8721604",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-06T18:00:18-05:00",
+      "fetched_at": "2026-12-06T21:25:23-05:00",
       "error": null,
       "detail": "MLLW, Port Canaveral Trident Pier"
     },
