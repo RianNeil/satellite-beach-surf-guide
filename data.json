@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-10T01:30:30-05:00",
+  "generated_at": "2026-12-10T04:22:56-05:00",
   "timezone": "America/New_York",
   "header": {
     "location": "Hightower Beach Park",
     "area": "Satellite Beach, Brevard County, FL",
     "date": "2026-12-10",
     "date_label": "THU \u00b7 DEC 10",
-    "updated": "2026-12-10T01:30:30-05:00",
-    "updated_label": "1:30 AM EST"
+    "updated": "2026-12-10T04:22:56-05:00",
+    "updated_label": "4:22 AM EST"
   },
   "chip": {
-    "status": "CAUTION",
-    "label": "1-2 ft (knee-thigh)",
-    "rating": "blue"
+    "status": "GO",
+    "label": "2-3 ft (waist)",
+    "rating": "green"
   },
   "surf": {
-    "height_ft": 1.6,
-    "range_low_ft": 1,
-    "range_high_ft": 2,
-    "range_label": "1-2 ft",
-    "size_label": "knee-thigh",
-    "period_s": 13.0,
-    "direction_deg": 81,
-    "direction_compass": "E"
+    "height_ft": 2.6,
+    "range_low_ft": 2,
+    "range_high_ft": 3,
+    "range_label": "2-3 ft",
+    "size_label": "waist",
+    "period_s": 4.0,
+    "direction_deg": 147,
+    "direction_compass": "SSE"
   },
   "wind": {
     "speed_mph": 10.0,
@@ -32,7 +32,7 @@
     "class": "offshore"
   },
   "tide": {
-    "state": "falling",
+    "state": "rising",
     "datum": "MLLW",
     "station": "8721604",
     "next_high": {
@@ -41,9 +41,9 @@
       "height_ft": 4.13
     },
     "next_low": {
-      "time": "2026-12-10T01:46:00-05:00",
-      "time_label": "1:46 AM",
-      "height_ft": 0.27
+      "time": "2026-12-10T14:43:00-05:00",
+      "time_label": "2:43 PM",
+      "height_ft": 0.63
     },
     "curve": [
       {
@@ -205,6 +205,26 @@
       {
         "time": "2026-12-10T19:30:00-05:00",
         "ft": 2.77
+      },
+      {
+        "time": "2026-12-10T20:00:00-05:00",
+        "ft": 2.92
+      },
+      {
+        "time": "2026-12-10T20:30:00-05:00",
+        "ft": 2.97
+      },
+      {
+        "time": "2026-12-10T21:00:00-05:00",
+        "ft": 2.92
+      },
+      {
+        "time": "2026-12-10T21:30:00-05:00",
+        "ft": 2.79
+      },
+      {
+        "time": "2026-12-10T22:00:00-05:00",
+        "ft": 2.59
       }
     ],
     "extremes": [
@@ -227,6 +247,11 @@
         "time": "2026-12-10T14:43:00-05:00",
         "height_ft": 0.63,
         "type": "L"
+      },
+      {
+        "time": "2026-12-10T20:30:00-05:00",
+        "height_ft": 2.97,
+        "type": "H"
       }
     ]
   },
@@ -235,7 +260,7 @@
     "source": "NWS Melbourne surf zone forecast, Southern Brevard Barrier Islands"
   },
   "temps": {
-    "air_f": 74,
+    "air_f": 72,
     "water_f": 75
   },
   "hourly": [
@@ -243,98 +268,6 @@
       "hour": 6,
       "label": "6 AM",
       "start": "2026-12-10T06:00:00-05:00",
-      "color": "green",
-      "label_status": "GO",
-      "reasons": [
-        "offshore wind",
-        "waves 1.6 ft",
-        "tide off the low"
-      ],
-      "wind_speed_mph": 15.0,
-      "wind_speed_kt": 13.03,
-      "wind_direction_deg": 225,
-      "wind_direction_compass": "SW",
-      "wind_class": "offshore",
-      "wind_source": "hourly-forecast",
-      "air_f": 72,
-      "rip_risk": "moderate",
-      "dead_low": false,
-      "insight": {
-        "headline": "Window is open",
-        "sentence": "Waves are 1.6 ft with SW at 15 mph (offshore), and the tide is off the low, so look before you paddle."
-      },
-      "spots": {
-        "rc_reef": {
-          "name": "RC's Reef",
-          "tag": "More consequence",
-          "tone": "avoid",
-          "bullets": [
-            "Coquina reef with shallow, rocky sections",
-            "Faster, more powerful lefts",
-            "Moderate rip risk, more consequence"
-          ]
-        },
-        "hightower": {
-          "name": "Hightower",
-          "tag": "Scout first",
-          "tone": "go",
-          "bullets": [
-            "Sandier beach-break sections",
-            "Smaller, peaky waves on this swell",
-            "Sandier peaks, check for coquina"
-          ]
-        }
-      }
-    },
-    {
-      "hour": 7,
-      "label": "7 AM",
-      "start": "2026-12-10T07:00:00-05:00",
-      "color": "blue",
-      "label_status": "OK",
-      "reasons": [
-        "wind is cross and not under 8 kt"
-      ],
-      "wind_speed_mph": 15.0,
-      "wind_speed_kt": 13.03,
-      "wind_direction_deg": 203,
-      "wind_direction_compass": "SSW",
-      "wind_class": "cross",
-      "wind_source": "hourly-forecast",
-      "air_f": 72,
-      "rip_risk": "moderate",
-      "dead_low": false,
-      "insight": {
-        "headline": "Check it, then decide",
-        "sentence": "Wind is SSW at 15 mph (cross), so the face is less clean, with waves about 1.6 ft."
-      },
-      "spots": {
-        "rc_reef": {
-          "name": "RC's Reef",
-          "tag": "More consequence",
-          "tone": "avoid",
-          "bullets": [
-            "Coquina reef with shallow, rocky sections",
-            "Faster, more powerful lefts",
-            "Moderate rip risk, more consequence"
-          ]
-        },
-        "hightower": {
-          "name": "Hightower",
-          "tag": "Scout first",
-          "tone": "go",
-          "bullets": [
-            "Sandier beach-break sections",
-            "Smaller, peaky waves on this swell",
-            "Sandier peaks, check for coquina"
-          ]
-        }
-      }
-    },
-    {
-      "hour": 8,
-      "label": "8 AM",
-      "start": "2026-12-10T08:00:00-05:00",
       "color": "blue",
       "label_status": "OK",
       "reasons": [
@@ -351,7 +284,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is SSW at 15 mph (cross), so the face is less clean, with waves about 1.6 ft."
+        "sentence": "Wind is SSW at 15 mph (cross), so the face is less clean, with waves about 2.6 ft."
       },
       "spots": {
         "rc_reef": {
@@ -370,7 +303,101 @@
           "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Smaller, peaky waves on this swell",
+            "Can produce smaller, peaky waves",
+            "Sandier peaks, check for coquina"
+          ]
+        }
+      }
+    },
+    {
+      "hour": 7,
+      "label": "7 AM",
+      "start": "2026-12-10T07:00:00-05:00",
+      "color": "green",
+      "label_status": "GO",
+      "reasons": [
+        "offshore wind",
+        "waves 2.6 ft",
+        "tide off the low"
+      ],
+      "wind_speed_mph": 15.0,
+      "wind_speed_kt": 13.03,
+      "wind_direction_deg": 225,
+      "wind_direction_compass": "SW",
+      "wind_class": "offshore",
+      "wind_source": "hourly-forecast",
+      "air_f": 72,
+      "rip_risk": "moderate",
+      "dead_low": false,
+      "insight": {
+        "headline": "Window is open",
+        "sentence": "Waves are 2.6 ft with SW at 15 mph (offshore), and the tide is off the low, so look before you paddle."
+      },
+      "spots": {
+        "rc_reef": {
+          "name": "RC's Reef",
+          "tag": "More consequence",
+          "tone": "avoid",
+          "bullets": [
+            "Coquina reef with shallow, rocky sections",
+            "Faster, more powerful lefts",
+            "Moderate rip risk, more consequence"
+          ]
+        },
+        "hightower": {
+          "name": "Hightower",
+          "tag": "Scout first",
+          "tone": "go",
+          "bullets": [
+            "Sandier beach-break sections",
+            "Can produce smaller, peaky waves",
+            "Sandier peaks, check for coquina"
+          ]
+        }
+      }
+    },
+    {
+      "hour": 8,
+      "label": "8 AM",
+      "start": "2026-12-10T08:00:00-05:00",
+      "color": "green",
+      "label_status": "GO",
+      "reasons": [
+        "offshore wind",
+        "waves 2.6 ft",
+        "tide off the low"
+      ],
+      "wind_speed_mph": 15.0,
+      "wind_speed_kt": 13.03,
+      "wind_direction_deg": 225,
+      "wind_direction_compass": "SW",
+      "wind_class": "offshore",
+      "wind_source": "hourly-forecast",
+      "air_f": 73,
+      "rip_risk": "moderate",
+      "dead_low": false,
+      "insight": {
+        "headline": "Window is open",
+        "sentence": "Waves are 2.6 ft with SW at 15 mph (offshore), and the tide is off the low, so look before you paddle."
+      },
+      "spots": {
+        "rc_reef": {
+          "name": "RC's Reef",
+          "tag": "More consequence",
+          "tone": "avoid",
+          "bullets": [
+            "Coquina reef with shallow, rocky sections",
+            "Faster, more powerful lefts",
+            "Moderate rip risk, more consequence"
+          ]
+        },
+        "hightower": {
+          "name": "Hightower",
+          "tag": "Scout first",
+          "tone": "go",
+          "bullets": [
+            "Sandier beach-break sections",
+            "Can produce smaller, peaky waves",
             "Sandier peaks, check for coquina"
           ]
         }
@@ -384,7 +411,7 @@
       "label_status": "GO",
       "reasons": [
         "offshore wind",
-        "waves 1.6 ft",
+        "waves 2.6 ft",
         "tide off the low"
       ],
       "wind_speed_mph": 15.0,
@@ -398,7 +425,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Window is open",
-        "sentence": "Waves are 1.6 ft with SW at 15 mph (offshore), and the tide is off the low, so look before you paddle."
+        "sentence": "Waves are 2.6 ft with SW at 15 mph (offshore), and the tide is off the low, so look before you paddle."
       },
       "spots": {
         "rc_reef": {
@@ -417,7 +444,7 @@
           "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Smaller, peaky waves on this swell",
+            "Can produce smaller, peaky waves",
             "Sandier peaks, check for coquina"
           ]
         }
@@ -431,21 +458,21 @@
       "label_status": "GO",
       "reasons": [
         "offshore wind",
-        "waves 1.6 ft",
+        "waves 2.6 ft",
         "tide off the low"
       ],
-      "wind_speed_mph": 15.0,
-      "wind_speed_kt": 13.03,
+      "wind_speed_mph": 20.0,
+      "wind_speed_kt": 17.38,
       "wind_direction_deg": 225,
       "wind_direction_compass": "SW",
       "wind_class": "offshore",
       "wind_source": "hourly-forecast",
-      "air_f": 75,
+      "air_f": 76,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Window is open",
-        "sentence": "Waves are 1.6 ft with SW at 15 mph (offshore), and the tide is off the low, so look before you paddle."
+        "sentence": "Waves are 2.6 ft with SW at 20 mph (offshore), and the tide is off the low, so look before you paddle."
       },
       "spots": {
         "rc_reef": {
@@ -464,7 +491,7 @@
           "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Smaller, peaky waves on this swell",
+            "Can produce smaller, peaky waves",
             "Sandier peaks, check for coquina"
           ]
         }
@@ -478,7 +505,7 @@
       "label_status": "GO",
       "reasons": [
         "offshore wind",
-        "waves 1.6 ft",
+        "waves 2.6 ft",
         "tide off the low"
       ],
       "wind_speed_mph": 20.0,
@@ -492,7 +519,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Window is open",
-        "sentence": "Waves are 1.6 ft with SW at 20 mph (offshore), and the tide is off the low, so look before you paddle."
+        "sentence": "Waves are 2.6 ft with SW at 20 mph (offshore), and the tide is off the low, so look before you paddle."
       },
       "spots": {
         "rc_reef": {
@@ -511,7 +538,7 @@
           "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Smaller, peaky waves on this swell",
+            "Can produce smaller, peaky waves",
             "Sandier peaks, check for coquina"
           ]
         }
@@ -525,21 +552,21 @@
       "label_status": "GO",
       "reasons": [
         "offshore wind",
-        "waves 1.6 ft",
+        "waves 2.6 ft",
         "tide off the low"
       ],
       "wind_speed_mph": 20.0,
       "wind_speed_kt": 17.38,
-      "wind_direction_deg": 270,
-      "wind_direction_compass": "W",
+      "wind_direction_deg": 248,
+      "wind_direction_compass": "WSW",
       "wind_class": "offshore",
       "wind_source": "hourly-forecast",
-      "air_f": 77,
+      "air_f": 78,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Window is open",
-        "sentence": "Waves are 1.6 ft with W at 20 mph (offshore), and the tide is off the low, so look before you paddle."
+        "sentence": "Waves are 2.6 ft with WSW at 20 mph (offshore), and the tide is off the low, so look before you paddle."
       },
       "spots": {
         "rc_reef": {
@@ -558,7 +585,7 @@
           "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Smaller, peaky waves on this swell",
+            "Can produce smaller, peaky waves",
             "Sandier peaks, check for coquina"
           ]
         }
@@ -572,21 +599,21 @@
       "label_status": "GO",
       "reasons": [
         "offshore wind",
-        "waves 1.6 ft",
+        "waves 2.6 ft",
         "tide off the low"
       ],
       "wind_speed_mph": 20.0,
       "wind_speed_kt": 17.38,
-      "wind_direction_deg": 270,
-      "wind_direction_compass": "W",
+      "wind_direction_deg": 248,
+      "wind_direction_compass": "WSW",
       "wind_class": "offshore",
       "wind_source": "hourly-forecast",
-      "air_f": 78,
+      "air_f": 79,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Window is open",
-        "sentence": "Waves are 1.6 ft with W at 20 mph (offshore), and the tide is off the low, so look before you paddle."
+        "sentence": "Waves are 2.6 ft with WSW at 20 mph (offshore), and the tide is off the low, so look before you paddle."
       },
       "spots": {
         "rc_reef": {
@@ -605,7 +632,7 @@
           "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Smaller, peaky waves on this swell",
+            "Can produce smaller, peaky waves",
             "Sandier peaks, check for coquina"
           ]
         }
@@ -626,12 +653,12 @@
       "wind_direction_compass": "W",
       "wind_class": "offshore",
       "wind_source": "hourly-forecast",
-      "air_f": 77,
+      "air_f": 78,
       "rip_risk": "moderate",
       "dead_low": true,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "The tide is near low, waves are 1.6 ft with W at 20 mph (offshore), and the window is mixed."
+        "sentence": "The tide is near low, waves are 2.6 ft with W at 20 mph (offshore), and the window is mixed."
       },
       "spots": {
         "rc_reef": {
@@ -650,7 +677,7 @@
           "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Smaller, peaky waves on this swell",
+            "Can produce smaller, peaky waves",
             "Low tide can expose coquina, so check first"
           ]
         }
@@ -671,12 +698,12 @@
       "wind_direction_compass": "W",
       "wind_class": "offshore",
       "wind_source": "hourly-forecast",
-      "air_f": 76,
+      "air_f": 77,
       "rip_risk": "moderate",
       "dead_low": true,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "The tide is near low, waves are 1.6 ft with W at 20 mph (offshore), and the window is mixed."
+        "sentence": "The tide is near low, waves are 2.6 ft with W at 20 mph (offshore), and the window is mixed."
       },
       "spots": {
         "rc_reef": {
@@ -695,7 +722,7 @@
           "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Smaller, peaky waves on this swell",
+            "Can produce smaller, peaky waves",
             "Low tide can expose coquina, so check first"
           ]
         }
@@ -709,7 +736,7 @@
       "label_status": "GO",
       "reasons": [
         "offshore wind",
-        "waves 1.6 ft",
+        "waves 2.6 ft",
         "tide off the low"
       ],
       "wind_speed_mph": 20.0,
@@ -718,12 +745,12 @@
       "wind_direction_compass": "WNW",
       "wind_class": "offshore",
       "wind_source": "hourly-forecast",
-      "air_f": 76,
+      "air_f": 77,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Window is open",
-        "sentence": "Waves are 1.6 ft with WNW at 20 mph (offshore), and the tide is off the low, so look before you paddle."
+        "sentence": "Waves are 2.6 ft with WNW at 20 mph (offshore), and the tide is off the low, so look before you paddle."
       },
       "spots": {
         "rc_reef": {
@@ -742,7 +769,7 @@
           "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Smaller, peaky waves on this swell",
+            "Can produce smaller, peaky waves",
             "Sandier peaks, check for coquina"
           ]
         }
@@ -756,13 +783,13 @@
       "label_status": "GO",
       "reasons": [
         "offshore wind",
-        "waves 1.6 ft",
+        "waves 2.6 ft",
         "tide off the low"
       ],
       "wind_speed_mph": 20.0,
       "wind_speed_kt": 17.38,
-      "wind_direction_deg": 270,
-      "wind_direction_compass": "W",
+      "wind_direction_deg": 293,
+      "wind_direction_compass": "WNW",
       "wind_class": "offshore",
       "wind_source": "hourly-forecast",
       "air_f": 74,
@@ -770,7 +797,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Window is open",
-        "sentence": "Waves are 1.6 ft with W at 20 mph (offshore), and the tide is off the low, so look before you paddle."
+        "sentence": "Waves are 2.6 ft with WNW at 20 mph (offshore), and the tide is off the low, so look before you paddle."
       },
       "spots": {
         "rc_reef": {
@@ -789,7 +816,7 @@
           "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Smaller, peaky waves on this swell",
+            "Can produce smaller, peaky waves",
             "Sandier peaks, check for coquina"
           ]
         }
@@ -803,7 +830,7 @@
       "label_status": "GO",
       "reasons": [
         "offshore wind",
-        "waves 1.6 ft",
+        "waves 2.6 ft",
         "tide off the low"
       ],
       "wind_speed_mph": 20.0,
@@ -817,7 +844,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Window is open",
-        "sentence": "Waves are 1.6 ft with W at 20 mph (offshore), and the tide is off the low, so look before you paddle."
+        "sentence": "Waves are 2.6 ft with W at 20 mph (offshore), and the tide is off the low, so look before you paddle."
       },
       "spots": {
         "rc_reef": {
@@ -836,7 +863,7 @@
           "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Smaller, peaky waves on this swell",
+            "Can produce smaller, peaky waves",
             "Sandier peaks, check for coquina"
           ]
         }
@@ -844,8 +871,8 @@
     }
   ],
   "insight": {
-    "headline": "Check it, then decide",
-    "sentence": "The tide is near low, waves are 1.6 ft with SW at 10 mph (offshore), and the window is mixed."
+    "headline": "Window is open",
+    "sentence": "Waves are 2.6 ft with SW at 10 mph (offshore), and the tide is off the low, so look before you paddle."
   },
   "spots": {
     "rc_reef": {
@@ -855,7 +882,7 @@
       "bullets": [
         "Coquina reef with shallow, rocky sections",
         "Faster, more powerful lefts",
-        "Very shallow near this low tide"
+        "Moderate rip risk, more consequence"
       ]
     },
     "hightower": {
@@ -864,8 +891,8 @@
       "tone": "go",
       "bullets": [
         "Sandier beach-break sections",
-        "Smaller, peaky waves on this swell",
-        "Low tide can expose coquina, so check first"
+        "Can produce smaller, peaky waves",
+        "Sandier peaks, check for coquina"
       ]
     }
   },
@@ -874,7 +901,7 @@
       "name": "NDBC 41113",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-10T00:56:00-05:00",
+      "fetched_at": "2026-12-10T03:56:00-05:00",
       "error": null,
       "detail": "41113"
     },
@@ -882,14 +909,14 @@
       "name": "NWS MLB hourly MLB 58,56",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-10T01:30:30-05:00",
+      "fetched_at": "2026-12-10T04:22:56-05:00",
       "error": null
     },
     "tides": {
       "name": "CO-OPS 8721604",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-10T01:30:30-05:00",
+      "fetched_at": "2026-12-10T04:22:56-05:00",
       "error": null,
       "detail": "MLLW, Port Canaveral Trident Pier"
     },
@@ -897,23 +924,23 @@
       "name": "NWS Melbourne SRF",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-09T11:00:00-05:00",
+      "fetched_at": "2026-12-10T03:00:00-05:00",
       "error": null,
       "detail": "Southern Brevard Barrier Islands"
     }
   },
   "rip_spans": [
     {
-      "name": "REST OF TODAY",
-      "risk": "moderate",
-      "start": "2026-12-09T00:00:00-05:00",
-      "end": "2026-12-10T00:00:00-05:00"
-    },
-    {
-      "name": "THURSDAY",
+      "name": "TODAY",
       "risk": "moderate",
       "start": "2026-12-10T00:00:00-05:00",
       "end": "2026-12-11T00:00:00-05:00"
+    },
+    {
+      "name": "FRIDAY",
+      "risk": "moderate",
+      "start": "2026-12-11T00:00:00-05:00",
+      "end": "2026-12-12T00:00:00-05:00"
     }
   ]
 }
