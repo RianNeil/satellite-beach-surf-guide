@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-11T03:17:29-05:00",
+  "generated_at": "2026-12-11T05:51:54-05:00",
   "timezone": "America/New_York",
   "header": {
     "location": "Hightower Beach Park",
     "area": "Satellite Beach, Brevard County, FL",
     "date": "2026-12-11",
     "date_label": "FRI \u00b7 DEC 11",
-    "updated": "2026-12-11T03:17:29-05:00",
-    "updated_label": "3:17 AM EST"
+    "updated": "2026-12-11T05:51:54-05:00",
+    "updated_label": "5:51 AM EST"
   },
   "chip": {
     "status": "GO",
@@ -15,20 +15,20 @@
     "rating": "green"
   },
   "surf": {
-    "height_ft": 2.6,
+    "height_ft": 3.0,
     "range_low_ft": 2,
     "range_high_ft": 3,
     "range_label": "2-3 ft",
     "size_label": "waist",
     "period_s": 3.0,
-    "direction_deg": 314,
+    "direction_deg": 306,
     "direction_compass": "NW"
   },
   "wind": {
     "speed_mph": 25.0,
     "speed_kt": 21.72,
-    "direction_deg": 293,
-    "direction_compass": "WNW",
+    "direction_deg": 315,
+    "direction_compass": "NW",
     "class": "offshore"
   },
   "tide": {
@@ -217,6 +217,26 @@
       {
         "time": "2026-12-11T21:00:00-05:00",
         "ft": 2.92
+      },
+      {
+        "time": "2026-12-11T21:30:00-05:00",
+        "ft": 2.9
+      },
+      {
+        "time": "2026-12-11T22:00:00-05:00",
+        "ft": 2.79
+      },
+      {
+        "time": "2026-12-11T22:30:00-05:00",
+        "ft": 2.61
+      },
+      {
+        "time": "2026-12-11T23:00:00-05:00",
+        "ft": 2.38
+      },
+      {
+        "time": "2026-12-11T23:30:00-05:00",
+        "ft": 2.11
       }
     ],
     "extremes": [
@@ -252,7 +272,7 @@
     "source": "NWS Melbourne surf zone forecast, Southern Brevard Barrier Islands"
   },
   "temps": {
-    "air_f": 61,
+    "air_f": 58,
     "water_f": 74
   },
   "hourly": [
@@ -264,7 +284,7 @@
       "label_status": "GO",
       "reasons": [
         "offshore wind",
-        "waves 2.6 ft",
+        "waves 3.0 ft",
         "tide off the low"
       ],
       "wind_speed_mph": 20.0,
@@ -278,7 +298,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Window is open",
-        "sentence": "Waves are 2.6 ft with NW at 20 mph (offshore), and the tide is off the low, so look before you paddle."
+        "sentence": "Waves are 3.0 ft with NW at 20 mph (offshore), and the tide is off the low, so look before you paddle."
       },
       "spots": {
         "rc_reef": {
@@ -288,7 +308,7 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "Powerful reef, more consequence"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
@@ -311,7 +331,7 @@
       "label_status": "GO",
       "reasons": [
         "offshore wind",
-        "waves 2.6 ft",
+        "waves 3.0 ft",
         "tide off the low"
       ],
       "wind_speed_mph": 20.0,
@@ -325,7 +345,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Window is open",
-        "sentence": "Waves are 2.6 ft with NW at 20 mph (offshore), and the tide is off the low, so look before you paddle."
+        "sentence": "Waves are 3.0 ft with NW at 20 mph (offshore), and the tide is off the low, so look before you paddle."
       },
       "spots": {
         "rc_reef": {
@@ -335,7 +355,7 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "Powerful reef, more consequence"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
@@ -358,7 +378,7 @@
       "label_status": "GO",
       "reasons": [
         "offshore wind",
-        "waves 2.6 ft",
+        "waves 3.0 ft",
         "tide off the low"
       ],
       "wind_speed_mph": 20.0,
@@ -372,7 +392,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Window is open",
-        "sentence": "Waves are 2.6 ft with NW at 20 mph (offshore), and the tide is off the low, so look before you paddle."
+        "sentence": "Waves are 3.0 ft with NW at 20 mph (offshore), and the tide is off the low, so look before you paddle."
       },
       "spots": {
         "rc_reef": {
@@ -382,7 +402,7 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "Powerful reef, more consequence"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
@@ -405,7 +425,7 @@
       "label_status": "GO",
       "reasons": [
         "offshore wind",
-        "waves 2.6 ft",
+        "waves 3.0 ft",
         "tide off the low"
       ],
       "wind_speed_mph": 20.0,
@@ -419,7 +439,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Window is open",
-        "sentence": "Waves are 2.6 ft with NW at 20 mph (offshore), and the tide is off the low, so look before you paddle."
+        "sentence": "Waves are 3.0 ft with NW at 20 mph (offshore), and the tide is off the low, so look before you paddle."
       },
       "spots": {
         "rc_reef": {
@@ -429,7 +449,7 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "Powerful reef, more consequence"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
@@ -452,7 +472,7 @@
       "label_status": "GO",
       "reasons": [
         "offshore wind",
-        "waves 2.6 ft",
+        "waves 3.0 ft",
         "tide off the low"
       ],
       "wind_speed_mph": 20.0,
@@ -466,7 +486,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Window is open",
-        "sentence": "Waves are 2.6 ft with NW at 20 mph (offshore), and the tide is off the low, so look before you paddle."
+        "sentence": "Waves are 3.0 ft with NW at 20 mph (offshore), and the tide is off the low, so look before you paddle."
       },
       "spots": {
         "rc_reef": {
@@ -476,7 +496,7 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "Powerful reef, more consequence"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
@@ -499,7 +519,7 @@
       "label_status": "GO",
       "reasons": [
         "offshore wind",
-        "waves 2.6 ft",
+        "waves 3.0 ft",
         "tide off the low"
       ],
       "wind_speed_mph": 20.0,
@@ -513,7 +533,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Window is open",
-        "sentence": "Waves are 2.6 ft with NW at 20 mph (offshore), and the tide is off the low, so look before you paddle."
+        "sentence": "Waves are 3.0 ft with NW at 20 mph (offshore), and the tide is off the low, so look before you paddle."
       },
       "spots": {
         "rc_reef": {
@@ -523,7 +543,7 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "Powerful reef, more consequence"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
@@ -546,7 +566,7 @@
       "label_status": "GO",
       "reasons": [
         "offshore wind",
-        "waves 2.6 ft",
+        "waves 3.0 ft",
         "tide off the low"
       ],
       "wind_speed_mph": 15.0,
@@ -560,7 +580,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Window is open",
-        "sentence": "Waves are 2.6 ft with NW at 15 mph (offshore), and the tide is off the low, so look before you paddle."
+        "sentence": "Waves are 3.0 ft with NW at 15 mph (offshore), and the tide is off the low, so look before you paddle."
       },
       "spots": {
         "rc_reef": {
@@ -570,7 +590,7 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "Powerful reef, more consequence"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
@@ -593,7 +613,7 @@
       "label_status": "GO",
       "reasons": [
         "offshore wind",
-        "waves 2.6 ft",
+        "waves 3.0 ft",
         "tide off the low"
       ],
       "wind_speed_mph": 15.0,
@@ -607,7 +627,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Window is open",
-        "sentence": "Waves are 2.6 ft with NW at 15 mph (offshore), and the tide is off the low, so look before you paddle."
+        "sentence": "Waves are 3.0 ft with NW at 15 mph (offshore), and the tide is off the low, so look before you paddle."
       },
       "spots": {
         "rc_reef": {
@@ -617,7 +637,7 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "Powerful reef, more consequence"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
@@ -652,7 +672,7 @@
       "dead_low": true,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "The tide is near low, waves are 2.6 ft with NW at 15 mph (offshore), and the window is mixed."
+        "sentence": "The tide is near low, waves are 3.0 ft with NW at 15 mph (offshore), and the window is mixed."
       },
       "spots": {
         "rc_reef": {
@@ -697,7 +717,7 @@
       "dead_low": true,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "The tide is near low, waves are 2.6 ft with NW at 15 mph (offshore), and the window is mixed."
+        "sentence": "The tide is near low, waves are 3.0 ft with NW at 15 mph (offshore), and the window is mixed."
       },
       "spots": {
         "rc_reef": {
@@ -742,7 +762,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is NNW at 10 mph (cross), so the face is less clean, with waves about 2.6 ft."
+        "sentence": "Wind is NNW at 10 mph (cross), so the face is less clean, with waves about 3.0 ft."
       },
       "spots": {
         "rc_reef": {
@@ -752,7 +772,7 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "Powerful reef, more consequence"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
@@ -787,7 +807,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is NNW at 10 mph (cross), so the face is less clean, with waves about 2.6 ft."
+        "sentence": "Wind is NNW at 10 mph (cross), so the face is less clean, with waves about 3.0 ft."
       },
       "spots": {
         "rc_reef": {
@@ -797,7 +817,7 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "Powerful reef, more consequence"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
@@ -832,7 +852,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is NNW at 10 mph (cross), so the face is less clean, with waves about 2.6 ft."
+        "sentence": "Wind is NNW at 10 mph (cross), so the face is less clean, with waves about 3.0 ft."
       },
       "spots": {
         "rc_reef": {
@@ -842,7 +862,7 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "Powerful reef, more consequence"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
@@ -860,7 +880,7 @@
   ],
   "insight": {
     "headline": "Window is open",
-    "sentence": "Waves are 2.6 ft with WNW at 25 mph (offshore), and the tide is off the low, so look before you paddle."
+    "sentence": "Waves are 3.0 ft with NW at 25 mph (offshore), and the tide is off the low, so look before you paddle."
   },
   "spots": {
     "rc_reef": {
@@ -870,7 +890,7 @@
       "bullets": [
         "Coquina reef with shallow, rocky sections",
         "Faster, more powerful lefts",
-        "Powerful reef, more consequence"
+        "More power on the reef at this size"
       ]
     },
     "hightower": {
@@ -889,7 +909,7 @@
       "name": "NDBC 41113",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-11T02:26:00-05:00",
+      "fetched_at": "2026-12-11T05:26:00-05:00",
       "error": null,
       "detail": "41113"
     },
@@ -897,14 +917,14 @@
       "name": "NWS MLB hourly MLB 58,56",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-11T03:17:29-05:00",
+      "fetched_at": "2026-12-11T05:51:54-05:00",
       "error": null
     },
     "tides": {
       "name": "CO-OPS 8721604",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-11T03:17:29-05:00",
+      "fetched_at": "2026-12-11T05:51:54-05:00",
       "error": null,
       "detail": "MLLW, Port Canaveral Trident Pier"
     },
