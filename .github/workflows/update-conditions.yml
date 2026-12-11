@@ -2,10 +2,9 @@ name: Update surf conditions
 
 on:
   schedule:
-    # 11:30, 17:00, and 21:00 UTC. About 6:30 AM, noon, and 4:00 PM Eastern.
-    - cron: "30 11 * * *"
-    - cron: "0 17 * * *"
-    - cron: "0 21 * * *"
+    # Every hour from 10:17 through 23:17 UTC, off the top of the hour.
+    # GitHub drops scheduled runs under load, especially a new workflow's first slots.
+    - cron: "17 10-23 * * *"
   workflow_dispatch:
 
 permissions:
