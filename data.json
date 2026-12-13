@@ -1,49 +1,49 @@
 {
-  "generated_at": "2026-12-12T05:57:07-05:00",
+  "generated_at": "2026-12-12T22:04:21-05:00",
   "timezone": "America/New_York",
   "header": {
     "location": "Hightower Beach Park",
     "area": "Satellite Beach, Brevard County, FL",
     "date": "2026-12-12",
     "date_label": "SAT \u00b7 DEC 12",
-    "updated": "2026-12-12T05:57:07-05:00",
-    "updated_label": "5:57 AM EST"
+    "updated": "2026-12-12T22:04:21-05:00",
+    "updated_label": "10:04 PM EST"
   },
   "chip": {
-    "status": "GO",
+    "status": "AVOID",
     "label": "1-2 ft (knee-thigh)",
-    "rating": "green"
+    "rating": "red"
   },
   "surf": {
-    "height_ft": 1.6,
+    "height_ft": 2.0,
     "range_low_ft": 1,
     "range_high_ft": 2,
     "range_label": "1-2 ft",
     "size_label": "knee-thigh",
-    "period_s": 5.0,
-    "direction_deg": 64,
-    "direction_compass": "ENE"
+    "period_s": 4.0,
+    "direction_deg": 103,
+    "direction_compass": "ESE"
   },
   "wind": {
-    "speed_mph": 5.0,
-    "speed_kt": 4.34,
-    "direction_deg": 0,
-    "direction_compass": "N",
-    "class": "cross"
+    "speed_mph": 15.0,
+    "speed_kt": 13.03,
+    "direction_deg": 113,
+    "direction_compass": "ESE",
+    "class": "onshore"
   },
   "tide": {
-    "state": "rising",
+    "state": "falling",
     "datum": "MLLW",
     "station": "8721604",
     "next_high": {
-      "time": "2026-12-12T09:36:00-05:00",
-      "time_label": "9:36 AM",
-      "height_ft": 3.92
+      "time": "2026-12-13T10:16:00-05:00",
+      "time_label": "10:16 AM SUN",
+      "height_ft": 3.78
     },
     "next_low": {
-      "time": "2026-12-12T15:59:00-05:00",
-      "time_label": "3:59 PM",
-      "height_ft": 0.72
+      "time": "2026-12-13T03:41:00-05:00",
+      "time_label": "3:41 AM SUN",
+      "height_ft": 0.55
     },
     "curve": [
       {
@@ -237,6 +237,138 @@
       {
         "time": "2026-12-12T23:30:00-05:00",
         "ft": 2.44
+      },
+      {
+        "time": "2026-12-13T00:00:00-05:00",
+        "ft": 2.2
+      },
+      {
+        "time": "2026-12-13T00:30:00-05:00",
+        "ft": 1.92
+      },
+      {
+        "time": "2026-12-13T01:00:00-05:00",
+        "ft": 1.63
+      },
+      {
+        "time": "2026-12-13T01:30:00-05:00",
+        "ft": 1.32
+      },
+      {
+        "time": "2026-12-13T02:00:00-05:00",
+        "ft": 1.04
+      },
+      {
+        "time": "2026-12-13T02:30:00-05:00",
+        "ft": 0.8
+      },
+      {
+        "time": "2026-12-13T03:00:00-05:00",
+        "ft": 0.63
+      },
+      {
+        "time": "2026-12-13T03:30:00-05:00",
+        "ft": 0.55
+      },
+      {
+        "time": "2026-12-13T04:00:00-05:00",
+        "ft": 0.56
+      },
+      {
+        "time": "2026-12-13T04:30:00-05:00",
+        "ft": 0.66
+      },
+      {
+        "time": "2026-12-13T05:00:00-05:00",
+        "ft": 0.84
+      },
+      {
+        "time": "2026-12-13T05:30:00-05:00",
+        "ft": 1.07
+      },
+      {
+        "time": "2026-12-13T06:00:00-05:00",
+        "ft": 1.36
+      },
+      {
+        "time": "2026-12-13T06:30:00-05:00",
+        "ft": 1.69
+      },
+      {
+        "time": "2026-12-13T07:00:00-05:00",
+        "ft": 2.05
+      },
+      {
+        "time": "2026-12-13T07:30:00-05:00",
+        "ft": 2.42
+      },
+      {
+        "time": "2026-12-13T08:00:00-05:00",
+        "ft": 2.79
+      },
+      {
+        "time": "2026-12-13T08:30:00-05:00",
+        "ft": 3.13
+      },
+      {
+        "time": "2026-12-13T09:00:00-05:00",
+        "ft": 3.43
+      },
+      {
+        "time": "2026-12-13T09:30:00-05:00",
+        "ft": 3.65
+      },
+      {
+        "time": "2026-12-13T10:00:00-05:00",
+        "ft": 3.76
+      },
+      {
+        "time": "2026-12-13T10:30:00-05:00",
+        "ft": 3.77
+      },
+      {
+        "time": "2026-12-13T11:00:00-05:00",
+        "ft": 3.66
+      },
+      {
+        "time": "2026-12-13T11:30:00-05:00",
+        "ft": 3.47
+      },
+      {
+        "time": "2026-12-13T12:00:00-05:00",
+        "ft": 3.22
+      },
+      {
+        "time": "2026-12-13T12:30:00-05:00",
+        "ft": 2.91
+      },
+      {
+        "time": "2026-12-13T13:00:00-05:00",
+        "ft": 2.57
+      },
+      {
+        "time": "2026-12-13T13:30:00-05:00",
+        "ft": 2.21
+      },
+      {
+        "time": "2026-12-13T14:00:00-05:00",
+        "ft": 1.84
+      },
+      {
+        "time": "2026-12-13T14:30:00-05:00",
+        "ft": 1.49
+      },
+      {
+        "time": "2026-12-13T15:00:00-05:00",
+        "ft": 1.19
+      },
+      {
+        "time": "2026-12-13T15:30:00-05:00",
+        "ft": 0.96
+      },
+      {
+        "time": "2026-12-13T16:00:00-05:00",
+        "ft": 0.81
       }
     ],
     "extremes": [
@@ -264,6 +396,16 @@
         "time": "2026-12-12T21:50:00-05:00",
         "height_ft": 2.89,
         "type": "H"
+      },
+      {
+        "time": "2026-12-13T03:41:00-05:00",
+        "height_ft": 0.55,
+        "type": "L"
+      },
+      {
+        "time": "2026-12-13T10:16:00-05:00",
+        "height_ft": 3.78,
+        "type": "H"
       }
     ]
   },
@@ -272,7 +414,7 @@
     "source": "NWS Melbourne surf zone forecast, Southern Brevard Barrier Islands"
   },
   "temps": {
-    "air_f": 58,
+    "air_f": 74,
     "water_f": 73
   },
   "hourly": [
@@ -284,7 +426,7 @@
       "label_status": "GO",
       "reasons": [
         "wind under 8 kt",
-        "waves 1.6 ft",
+        "waves 2.0 ft",
         "tide off the low"
       ],
       "wind_speed_mph": 5.0,
@@ -292,13 +434,13 @@
       "wind_direction_deg": 0,
       "wind_direction_compass": "N",
       "wind_class": "cross",
-      "wind_source": "hourly-forecast",
+      "wind_source": "previous",
       "air_f": 59,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Window is open",
-        "sentence": "Waves are 1.6 ft with N at 5 mph (cross), and the tide is off the low, so look before you paddle."
+        "sentence": "Waves are 2.0 ft with N at 5 mph (cross), and the tide is off the low, so look before you paddle."
       },
       "spots": {
         "rc_reef": {
@@ -317,7 +459,7 @@
           "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Smaller, peaky waves on this swell",
+            "Can produce smaller, peaky waves",
             "Sandier peaks, check for coquina"
           ]
         }
@@ -331,7 +473,7 @@
       "label_status": "GO",
       "reasons": [
         "wind under 8 kt",
-        "waves 1.6 ft",
+        "waves 2.0 ft",
         "tide off the low"
       ],
       "wind_speed_mph": 5.0,
@@ -339,13 +481,13 @@
       "wind_direction_deg": 0,
       "wind_direction_compass": "N",
       "wind_class": "cross",
-      "wind_source": "hourly-forecast",
+      "wind_source": "previous",
       "air_f": 60,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Window is open",
-        "sentence": "Waves are 1.6 ft with N at 5 mph (cross), and the tide is off the low, so look before you paddle."
+        "sentence": "Waves are 2.0 ft with N at 5 mph (cross), and the tide is off the low, so look before you paddle."
       },
       "spots": {
         "rc_reef": {
@@ -364,7 +506,7 @@
           "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Smaller, peaky waves on this swell",
+            "Can produce smaller, peaky waves",
             "Sandier peaks, check for coquina"
           ]
         }
@@ -378,7 +520,7 @@
       "label_status": "GO",
       "reasons": [
         "wind under 8 kt",
-        "waves 1.6 ft",
+        "waves 2.0 ft",
         "tide off the low"
       ],
       "wind_speed_mph": 5.0,
@@ -386,13 +528,13 @@
       "wind_direction_deg": 23,
       "wind_direction_compass": "NNE",
       "wind_class": "cross-onshore",
-      "wind_source": "hourly-forecast",
+      "wind_source": "previous",
       "air_f": 62,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Window is open",
-        "sentence": "Waves are 1.6 ft with NNE at 5 mph (cross-onshore), and the tide is off the low, so look before you paddle."
+        "sentence": "Waves are 2.0 ft with NNE at 5 mph (cross-onshore), and the tide is off the low, so look before you paddle."
       },
       "spots": {
         "rc_reef": {
@@ -411,7 +553,7 @@
           "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Smaller, peaky waves on this swell",
+            "Can produce smaller, peaky waves",
             "Sandier peaks, check for coquina"
           ]
         }
@@ -431,13 +573,13 @@
       "wind_direction_deg": 68,
       "wind_direction_compass": "ENE",
       "wind_class": "onshore",
-      "wind_source": "hourly-forecast",
+      "wind_source": "previous",
       "air_f": 65,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is ENE at 10 mph (onshore), so the face is less clean, with waves about 1.6 ft."
+        "sentence": "Wind is ENE at 10 mph (onshore), so the face is less clean, with waves about 2.0 ft."
       },
       "spots": {
         "rc_reef": {
@@ -456,7 +598,7 @@
           "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Smaller, peaky waves on this swell",
+            "Can produce smaller, peaky waves",
             "Sandier peaks, check for coquina"
           ]
         }
@@ -476,13 +618,13 @@
       "wind_direction_deg": 90,
       "wind_direction_compass": "E",
       "wind_class": "onshore",
-      "wind_source": "hourly-forecast",
+      "wind_source": "previous",
       "air_f": 68,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is E at 10 mph (onshore), so the face is less clean, with waves about 1.6 ft."
+        "sentence": "Wind is E at 10 mph (onshore), so the face is less clean, with waves about 2.0 ft."
       },
       "spots": {
         "rc_reef": {
@@ -501,7 +643,7 @@
           "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Smaller, peaky waves on this swell",
+            "Can produce smaller, peaky waves",
             "Sandier peaks, check for coquina"
           ]
         }
@@ -521,7 +663,7 @@
       "wind_direction_deg": 90,
       "wind_direction_compass": "E",
       "wind_class": "onshore",
-      "wind_source": "hourly-forecast",
+      "wind_source": "previous",
       "air_f": 69,
       "rip_risk": "moderate",
       "dead_low": false,
@@ -546,7 +688,7 @@
           "tone": "avoid",
           "bullets": [
             "Sandier beach-break sections",
-            "Smaller, peaky waves on this swell",
+            "Can produce smaller, peaky waves",
             "Scout, don't paddle out"
           ]
         }
@@ -561,18 +703,18 @@
       "reasons": [
         "onshore wind over 10 kt"
       ],
-      "wind_speed_mph": 15.0,
-      "wind_speed_kt": 13.03,
-      "wind_direction_deg": 113,
-      "wind_direction_compass": "ESE",
+      "wind_speed_mph": 12.7,
+      "wind_speed_kt": 11.0,
+      "wind_direction_deg": 100,
+      "wind_direction_compass": "E",
       "wind_class": "onshore",
-      "wind_source": "hourly-forecast",
-      "air_f": 71,
+      "wind_source": "gridpoint",
+      "air_f": 72,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Scout, don't paddle out",
-        "sentence": "Wind is ESE at 15 mph (onshore) and over 10 knots, so watch from the dune."
+        "sentence": "Wind is E at 13 mph (onshore) and over 10 knots, so watch from the dune."
       },
       "spots": {
         "rc_reef": {
@@ -591,7 +733,7 @@
           "tone": "avoid",
           "bullets": [
             "Sandier beach-break sections",
-            "Smaller, peaky waves on this swell",
+            "Can produce smaller, peaky waves",
             "Scout, don't paddle out"
           ]
         }
@@ -606,18 +748,18 @@
       "reasons": [
         "onshore wind over 10 kt"
       ],
-      "wind_speed_mph": 15.0,
-      "wind_speed_kt": 13.03,
-      "wind_direction_deg": 113,
+      "wind_speed_mph": 13.8,
+      "wind_speed_kt": 12.0,
+      "wind_direction_deg": 110,
       "wind_direction_compass": "ESE",
       "wind_class": "onshore",
-      "wind_source": "hourly-forecast",
-      "air_f": 71,
+      "wind_source": "gridpoint",
+      "air_f": 73,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Scout, don't paddle out",
-        "sentence": "Wind is ESE at 15 mph (onshore) and over 10 knots, so watch from the dune."
+        "sentence": "Wind is ESE at 14 mph (onshore) and over 10 knots, so watch from the dune."
       },
       "spots": {
         "rc_reef": {
@@ -636,7 +778,7 @@
           "tone": "avoid",
           "bullets": [
             "Sandier beach-break sections",
-            "Smaller, peaky waves on this swell",
+            "Can produce smaller, peaky waves",
             "Scout, don't paddle out"
           ]
         }
@@ -651,18 +793,18 @@
       "reasons": [
         "onshore wind over 10 kt"
       ],
-      "wind_speed_mph": 15.0,
-      "wind_speed_kt": 13.03,
-      "wind_direction_deg": 113,
+      "wind_speed_mph": 12.7,
+      "wind_speed_kt": 11.0,
+      "wind_direction_deg": 110,
       "wind_direction_compass": "ESE",
       "wind_class": "onshore",
-      "wind_source": "hourly-forecast",
-      "air_f": 73,
+      "wind_source": "gridpoint",
+      "air_f": 74,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Scout, don't paddle out",
-        "sentence": "Wind is ESE at 15 mph (onshore) and over 10 knots, so watch from the dune."
+        "sentence": "Wind is ESE at 13 mph (onshore) and over 10 knots, so watch from the dune."
       },
       "spots": {
         "rc_reef": {
@@ -681,7 +823,7 @@
           "tone": "avoid",
           "bullets": [
             "Sandier beach-break sections",
-            "Smaller, peaky waves on this swell",
+            "Can produce smaller, peaky waves",
             "Scout, don't paddle out"
           ]
         }
@@ -696,18 +838,18 @@
       "reasons": [
         "onshore wind over 10 kt"
       ],
-      "wind_speed_mph": 15.0,
-      "wind_speed_kt": 13.03,
-      "wind_direction_deg": 90,
-      "wind_direction_compass": "E",
+      "wind_speed_mph": 12.7,
+      "wind_speed_kt": 11.0,
+      "wind_direction_deg": 110,
+      "wind_direction_compass": "ESE",
       "wind_class": "onshore",
-      "wind_source": "hourly-forecast",
-      "air_f": 73,
+      "wind_source": "gridpoint",
+      "air_f": 74,
       "rip_risk": "moderate",
       "dead_low": true,
       "insight": {
         "headline": "Scout, don't paddle out",
-        "sentence": "Wind is E at 15 mph (onshore) and over 10 knots, so watch from the dune."
+        "sentence": "Wind is ESE at 13 mph (onshore) and over 10 knots, so watch from the dune."
       },
       "spots": {
         "rc_reef": {
@@ -726,7 +868,7 @@
           "tone": "avoid",
           "bullets": [
             "Sandier beach-break sections",
-            "Smaller, peaky waves on this swell",
+            "Can produce smaller, peaky waves",
             "Scout, don't paddle out"
           ]
         }
@@ -742,18 +884,18 @@
         "wind is onshore and not under 8 kt",
         "near low tide"
       ],
-      "wind_speed_mph": 10.0,
-      "wind_speed_kt": 8.69,
-      "wind_direction_deg": 90,
-      "wind_direction_compass": "E",
+      "wind_speed_mph": 11.5,
+      "wind_speed_kt": 10.0,
+      "wind_direction_deg": 110,
+      "wind_direction_compass": "ESE",
       "wind_class": "onshore",
-      "wind_source": "hourly-forecast",
-      "air_f": 73,
+      "wind_source": "gridpoint",
+      "air_f": 74,
       "rip_risk": "moderate",
       "dead_low": true,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "The tide is near low, waves are 1.6 ft with E at 10 mph (onshore), and the window is mixed."
+        "sentence": "The tide is near low, waves are 2.0 ft with ESE at 12 mph (onshore), and the window is mixed."
       },
       "spots": {
         "rc_reef": {
@@ -772,7 +914,7 @@
           "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Smaller, peaky waves on this swell",
+            "Can produce smaller, peaky waves",
             "Low tide can expose coquina, so check first"
           ]
         }
@@ -787,18 +929,18 @@
       "reasons": [
         "wind is onshore and not under 8 kt"
       ],
-      "wind_speed_mph": 10.0,
-      "wind_speed_kt": 8.69,
-      "wind_direction_deg": 90,
-      "wind_direction_compass": "E",
+      "wind_speed_mph": 11.5,
+      "wind_speed_kt": 10.0,
+      "wind_direction_deg": 110,
+      "wind_direction_compass": "ESE",
       "wind_class": "onshore",
-      "wind_source": "hourly-forecast",
+      "wind_source": "gridpoint",
       "air_f": 75,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is E at 10 mph (onshore), so the face is less clean, with waves about 1.6 ft."
+        "sentence": "Wind is ESE at 12 mph (onshore), so the face is less clean, with waves about 2.0 ft."
       },
       "spots": {
         "rc_reef": {
@@ -817,7 +959,7 @@
           "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Smaller, peaky waves on this swell",
+            "Can produce smaller, peaky waves",
             "Sandier peaks, check for coquina"
           ]
         }
@@ -832,18 +974,18 @@
       "reasons": [
         "wind is onshore and not under 8 kt"
       ],
-      "wind_speed_mph": 10.0,
-      "wind_speed_kt": 8.69,
-      "wind_direction_deg": 90,
-      "wind_direction_compass": "E",
+      "wind_speed_mph": 11.5,
+      "wind_speed_kt": 10.0,
+      "wind_direction_deg": 110,
+      "wind_direction_compass": "ESE",
       "wind_class": "onshore",
-      "wind_source": "hourly-forecast",
+      "wind_source": "gridpoint",
       "air_f": 74,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is E at 10 mph (onshore), so the face is less clean, with waves about 1.6 ft."
+        "sentence": "Wind is ESE at 12 mph (onshore), so the face is less clean, with waves about 2.0 ft."
       },
       "spots": {
         "rc_reef": {
@@ -862,7 +1004,7 @@
           "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Smaller, peaky waves on this swell",
+            "Can produce smaller, peaky waves",
             "Sandier peaks, check for coquina"
           ]
         }
@@ -870,8 +1012,8 @@
     }
   ],
   "insight": {
-    "headline": "Window is open",
-    "sentence": "Waves are 1.6 ft with N at 5 mph (cross), and the tide is off the low, so look before you paddle."
+    "headline": "Scout, don't paddle out",
+    "sentence": "Wind is ESE at 15 mph (onshore) and over 10 knots, so watch from the dune."
   },
   "spots": {
     "rc_reef": {
@@ -881,17 +1023,17 @@
       "bullets": [
         "Coquina reef with shallow, rocky sections",
         "Faster, more powerful lefts",
-        "Moderate rip risk, more consequence"
+        "Scout, don't paddle out"
       ]
     },
     "hightower": {
       "name": "Hightower",
-      "tag": "Scout first",
-      "tone": "go",
+      "tag": "More consequence",
+      "tone": "avoid",
       "bullets": [
         "Sandier beach-break sections",
-        "Smaller, peaky waves on this swell",
-        "Sandier peaks, check for coquina"
+        "Can produce smaller, peaky waves",
+        "Scout, don't paddle out"
       ]
     }
   },
@@ -900,7 +1042,7 @@
       "name": "NDBC 41113",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-12T05:26:00-05:00",
+      "fetched_at": "2026-12-12T21:26:00-05:00",
       "error": null,
       "detail": "41113"
     },
@@ -908,14 +1050,14 @@
       "name": "NWS MLB hourly MLB 58,56",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-12T05:57:07-05:00",
+      "fetched_at": "2026-12-12T22:04:21-05:00",
       "error": null
     },
     "tides": {
       "name": "CO-OPS 8721604",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-12T05:57:07-05:00",
+      "fetched_at": "2026-12-12T22:04:21-05:00",
       "error": null,
       "detail": "MLLW, Port Canaveral Trident Pier"
     },
@@ -923,14 +1065,14 @@
       "name": "NWS Melbourne SRF",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-12T03:00:00-05:00",
+      "fetched_at": "2026-12-12T11:00:00-05:00",
       "error": null,
       "detail": "Southern Brevard Barrier Islands"
     }
   },
   "rip_spans": [
     {
-      "name": "TODAY",
+      "name": "REST OF TODAY",
       "risk": "moderate",
       "start": "2026-12-12T00:00:00-05:00",
       "end": "2026-12-13T00:00:00-05:00"
