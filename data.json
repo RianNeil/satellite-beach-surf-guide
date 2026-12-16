@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-16T15:22:09-05:00",
+  "generated_at": "2026-12-16T18:17:11-05:00",
   "timezone": "America/New_York",
   "header": {
     "location": "Hightower Beach Park",
     "area": "Satellite Beach, Brevard County, FL",
     "date": "2026-12-16",
     "date_label": "WED \u00b7 DEC 16",
-    "updated": "2026-12-16T15:22:09-05:00",
-    "updated_label": "3:22 PM EST"
+    "updated": "2026-12-16T18:17:11-05:00",
+    "updated_label": "6:17 PM EST"
   },
   "chip": {
-    "status": "CAUTION",
+    "status": "AVOID",
     "label": "3-4 ft (waist)",
-    "rating": "blue"
+    "rating": "red"
   },
   "surf": {
     "height_ft": 3.3,
@@ -21,15 +21,15 @@
     "range_label": "3-4 ft",
     "size_label": "waist",
     "period_s": 11.0,
-    "direction_deg": 92,
+    "direction_deg": 93,
     "direction_compass": "E"
   },
   "wind": {
     "speed_mph": 20.0,
     "speed_kt": 17.38,
-    "direction_deg": 0,
-    "direction_compass": "N",
-    "class": "cross"
+    "direction_deg": 23,
+    "direction_compass": "NNE",
+    "class": "cross-onshore"
   },
   "tide": {
     "state": "falling",
@@ -313,6 +313,30 @@
       {
         "time": "2026-12-17T09:00:00-05:00",
         "ft": 1.35
+      },
+      {
+        "time": "2026-12-17T09:30:00-05:00",
+        "ft": 1.6
+      },
+      {
+        "time": "2026-12-17T10:00:00-05:00",
+        "ft": 1.87
+      },
+      {
+        "time": "2026-12-17T10:30:00-05:00",
+        "ft": 2.15
+      },
+      {
+        "time": "2026-12-17T11:00:00-05:00",
+        "ft": 2.42
+      },
+      {
+        "time": "2026-12-17T11:30:00-05:00",
+        "ft": 2.68
+      },
+      {
+        "time": "2026-12-17T12:00:00-05:00",
+        "ft": 2.9
       }
     ],
     "extremes": [
@@ -359,7 +383,7 @@
   },
   "temps": {
     "air_f": 65,
-    "water_f": 72
+    "water_f": 71
   },
   "hourly": [
     {
@@ -772,23 +796,23 @@
       "hour": 15,
       "label": "3 PM",
       "start": "2026-12-16T15:00:00-05:00",
-      "color": "blue",
-      "label_status": "OK",
+      "color": "red",
+      "label_status": "AVOID",
       "reasons": [
-        "wind is cross and not under 8 kt"
+        "cross-onshore wind over 10 kt"
       ],
-      "wind_speed_mph": 20.0,
-      "wind_speed_kt": 17.38,
-      "wind_direction_deg": 0,
+      "wind_speed_mph": 19.6,
+      "wind_speed_kt": 17.0,
+      "wind_direction_deg": 10,
       "wind_direction_compass": "N",
-      "wind_class": "cross",
-      "wind_source": "hourly-forecast",
+      "wind_class": "cross-onshore",
+      "wind_source": "gridpoint",
       "air_f": 65,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
-        "headline": "Check it, then decide",
-        "sentence": "Wind is N at 20 mph (cross), so the face is less clean, with waves about 3.3 ft."
+        "headline": "Scout, don't paddle out",
+        "sentence": "Wind is N at 20 mph (cross-onshore) and over 10 knots, so watch from the dune."
       },
       "spots": {
         "rc_reef": {
@@ -798,17 +822,17 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "More power on the reef at this size"
+            "Scout, don't paddle out"
           ]
         },
         "hightower": {
           "name": "Hightower",
-          "tag": "Scout first",
-          "tone": "go",
+          "tag": "More consequence",
+          "tone": "avoid",
           "bullets": [
             "Sandier beach-break sections",
             "Can produce smaller, peaky waves",
-            "Sandier peaks, check for coquina"
+            "Scout, don't paddle out"
           ]
         }
       }
@@ -817,23 +841,23 @@
       "hour": 16,
       "label": "4 PM",
       "start": "2026-12-16T16:00:00-05:00",
-      "color": "blue",
-      "label_status": "OK",
+      "color": "red",
+      "label_status": "AVOID",
       "reasons": [
-        "wind is cross and not under 8 kt"
+        "cross-onshore wind over 10 kt"
       ],
-      "wind_speed_mph": 20.0,
-      "wind_speed_kt": 17.38,
-      "wind_direction_deg": 0,
+      "wind_speed_mph": 18.4,
+      "wind_speed_kt": 16.0,
+      "wind_direction_deg": 10,
       "wind_direction_compass": "N",
-      "wind_class": "cross",
-      "wind_source": "hourly-forecast",
+      "wind_class": "cross-onshore",
+      "wind_source": "gridpoint",
       "air_f": 65,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
-        "headline": "Check it, then decide",
-        "sentence": "Wind is N at 20 mph (cross), so the face is less clean, with waves about 3.3 ft."
+        "headline": "Scout, don't paddle out",
+        "sentence": "Wind is N at 18 mph (cross-onshore) and over 10 knots, so watch from the dune."
       },
       "spots": {
         "rc_reef": {
@@ -843,17 +867,17 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "More power on the reef at this size"
+            "Scout, don't paddle out"
           ]
         },
         "hightower": {
           "name": "Hightower",
-          "tag": "Scout first",
-          "tone": "go",
+          "tag": "More consequence",
+          "tone": "avoid",
           "bullets": [
             "Sandier beach-break sections",
             "Can produce smaller, peaky waves",
-            "Sandier peaks, check for coquina"
+            "Scout, don't paddle out"
           ]
         }
       }
@@ -867,18 +891,18 @@
       "reasons": [
         "cross-onshore wind over 10 kt"
       ],
-      "wind_speed_mph": 20.0,
-      "wind_speed_kt": 17.38,
-      "wind_direction_deg": 23,
+      "wind_speed_mph": 18.4,
+      "wind_speed_kt": 16.0,
+      "wind_direction_deg": 20,
       "wind_direction_compass": "NNE",
       "wind_class": "cross-onshore",
-      "wind_source": "hourly-forecast",
+      "wind_source": "gridpoint",
       "air_f": 67,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Scout, don't paddle out",
-        "sentence": "Wind is NNE at 20 mph (cross-onshore) and over 10 knots, so watch from the dune."
+        "sentence": "Wind is NNE at 18 mph (cross-onshore) and over 10 knots, so watch from the dune."
       },
       "spots": {
         "rc_reef": {
@@ -950,8 +974,8 @@
     }
   ],
   "insight": {
-    "headline": "Check it, then decide",
-    "sentence": "Wind is N at 20 mph (cross), so the face is less clean, with waves about 3.3 ft."
+    "headline": "Scout, don't paddle out",
+    "sentence": "Wind is NNE at 20 mph (cross-onshore) and over 10 knots, so watch from the dune."
   },
   "spots": {
     "rc_reef": {
@@ -961,17 +985,17 @@
       "bullets": [
         "Coquina reef with shallow, rocky sections",
         "Faster, more powerful lefts",
-        "More power on the reef at this size"
+        "Scout, don't paddle out"
       ]
     },
     "hightower": {
       "name": "Hightower",
-      "tag": "Scout first",
-      "tone": "go",
+      "tag": "More consequence",
+      "tone": "avoid",
       "bullets": [
         "Sandier beach-break sections",
         "Can produce smaller, peaky waves",
-        "Sandier peaks, check for coquina"
+        "Scout, don't paddle out"
       ]
     }
   },
@@ -980,7 +1004,7 @@
       "name": "NDBC 41113",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-16T14:56:00-05:00",
+      "fetched_at": "2026-12-16T17:26:00-05:00",
       "error": null,
       "detail": "41113"
     },
@@ -988,14 +1012,14 @@
       "name": "NWS MLB hourly MLB 58,56",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-16T15:22:09-05:00",
+      "fetched_at": "2026-12-16T18:17:11-05:00",
       "error": null
     },
     "tides": {
       "name": "CO-OPS 8721604",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-16T15:22:09-05:00",
+      "fetched_at": "2026-12-16T18:17:11-05:00",
       "error": null,
       "detail": "MLLW, Port Canaveral Trident Pier"
     },
