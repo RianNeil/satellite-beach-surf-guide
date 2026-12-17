@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-17T12:15:57-05:00",
+  "generated_at": "2026-12-17T15:52:17-05:00",
   "timezone": "America/New_York",
   "header": {
     "location": "Hightower Beach Park",
     "area": "Satellite Beach, Brevard County, FL",
     "date": "2026-12-17",
     "date_label": "THU \u00b7 DEC 17",
-    "updated": "2026-12-17T12:15:57-05:00",
-    "updated_label": "12:15 PM EST"
+    "updated": "2026-12-17T15:52:17-05:00",
+    "updated_label": "3:52 PM EST"
   },
   "chip": {
     "status": "AVOID",
@@ -20,25 +20,25 @@
     "range_high_ft": 3,
     "range_label": "2-3 ft",
     "size_label": "waist",
-    "period_s": 10.0,
+    "period_s": 9.0,
     "direction_deg": 105,
     "direction_compass": "ESE"
   },
   "wind": {
-    "speed_mph": 10.0,
-    "speed_kt": 8.69,
-    "direction_deg": 68,
-    "direction_compass": "ENE",
-    "class": "onshore"
+    "speed_mph": 15.0,
+    "speed_kt": 13.03,
+    "direction_deg": 23,
+    "direction_compass": "NNE",
+    "class": "cross-onshore"
   },
   "tide": {
-    "state": "rising",
+    "state": "falling",
     "datum": "MLLW",
     "station": "8721604",
     "next_high": {
-      "time": "2026-12-17T13:13:00-05:00",
-      "time_label": "1:13 PM",
-      "height_ft": 3.16
+      "time": "2026-12-18T01:57:00-05:00",
+      "time_label": "1:57 AM FRI",
+      "height_ft": 3.35
     },
     "next_low": {
       "time": "2026-12-17T19:30:00-05:00",
@@ -289,6 +289,34 @@
       {
         "time": "2026-12-18T06:00:00-05:00",
         "ft": 1.54
+      },
+      {
+        "time": "2026-12-18T06:30:00-05:00",
+        "ft": 1.25
+      },
+      {
+        "time": "2026-12-18T07:00:00-05:00",
+        "ft": 1.02
+      },
+      {
+        "time": "2026-12-18T07:30:00-05:00",
+        "ft": 0.86
+      },
+      {
+        "time": "2026-12-18T08:00:00-05:00",
+        "ft": 0.79
+      },
+      {
+        "time": "2026-12-18T08:30:00-05:00",
+        "ft": 0.81
+      },
+      {
+        "time": "2026-12-18T09:00:00-05:00",
+        "ft": 0.91
+      },
+      {
+        "time": "2026-12-18T09:30:00-05:00",
+        "ft": 1.08
       }
     ],
     "extremes": [
@@ -321,6 +349,11 @@
         "time": "2026-12-18T01:57:00-05:00",
         "height_ft": 3.35,
         "type": "H"
+      },
+      {
+        "time": "2026-12-18T08:08:00-05:00",
+        "height_ft": 0.79,
+        "type": "L"
       }
     ]
   },
@@ -329,7 +362,7 @@
     "source": "NWS Melbourne surf zone forecast, Southern Brevard Barrier Islands"
   },
   "temps": {
-    "air_f": 70,
+    "air_f": 71,
     "water_f": 71
   },
   "hourly": [
@@ -348,7 +381,7 @@
       "wind_direction_deg": 80,
       "wind_direction_compass": "E",
       "wind_class": "onshore",
-      "wind_source": "gridpoint",
+      "wind_source": "previous",
       "air_f": 69,
       "rip_risk": "high",
       "dead_low": true,
@@ -529,16 +562,16 @@
       ],
       "wind_speed_mph": 12.7,
       "wind_speed_kt": 11.0,
-      "wind_direction_deg": 80,
-      "wind_direction_compass": "E",
+      "wind_direction_deg": 60,
+      "wind_direction_compass": "ENE",
       "wind_class": "onshore",
       "wind_source": "gridpoint",
-      "air_f": 69,
+      "air_f": 70,
       "rip_risk": "high",
       "dead_low": false,
       "insight": {
         "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is E at 13 mph (onshore), so stay on the sand."
+        "sentence": "Rip current risk is high and wind is ENE at 13 mph (onshore), so stay on the sand."
       },
       "spots": {
         "rc_reef": {
@@ -570,12 +603,13 @@
       "color": "red",
       "label_status": "AVOID",
       "reasons": [
-        "rip risk high"
+        "rip risk high",
+        "onshore wind over 10 kt"
       ],
-      "wind_speed_mph": 11.5,
-      "wind_speed_kt": 10.0,
-      "wind_direction_deg": 80,
-      "wind_direction_compass": "E",
+      "wind_speed_mph": 12.7,
+      "wind_speed_kt": 11.0,
+      "wind_direction_deg": 60,
+      "wind_direction_compass": "ENE",
       "wind_class": "onshore",
       "wind_source": "gridpoint",
       "air_f": 70,
@@ -583,7 +617,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is E at 12 mph (onshore), so stay on the sand."
+        "sentence": "Rip current risk is high and wind is ENE at 13 mph (onshore), so stay on the sand."
       },
       "spots": {
         "rc_reef": {
@@ -617,18 +651,18 @@
       "reasons": [
         "rip risk high"
       ],
-      "wind_speed_mph": 10.0,
-      "wind_speed_kt": 8.69,
-      "wind_direction_deg": 68,
+      "wind_speed_mph": 11.5,
+      "wind_speed_kt": 10.0,
+      "wind_direction_deg": 60,
       "wind_direction_compass": "ENE",
       "wind_class": "onshore",
-      "wind_source": "hourly-forecast",
+      "wind_source": "gridpoint",
       "air_f": 70,
       "rip_risk": "high",
       "dead_low": false,
       "insight": {
         "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is ENE at 10 mph (onshore), so stay on the sand."
+        "sentence": "Rip current risk is high and wind is ENE at 12 mph (onshore), so stay on the sand."
       },
       "spots": {
         "rc_reef": {
@@ -662,18 +696,18 @@
       "reasons": [
         "rip risk high"
       ],
-      "wind_speed_mph": 10.0,
-      "wind_speed_kt": 8.69,
-      "wind_direction_deg": 45,
+      "wind_speed_mph": 11.5,
+      "wind_speed_kt": 10.0,
+      "wind_direction_deg": 50,
       "wind_direction_compass": "NE",
       "wind_class": "onshore",
-      "wind_source": "hourly-forecast",
+      "wind_source": "gridpoint",
       "air_f": 70,
       "rip_risk": "high",
       "dead_low": false,
       "insight": {
         "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is NE at 10 mph (onshore), so stay on the sand."
+        "sentence": "Rip current risk is high and wind is NE at 12 mph (onshore), so stay on the sand."
       },
       "spots": {
         "rc_reef": {
@@ -707,18 +741,18 @@
       "reasons": [
         "rip risk high"
       ],
-      "wind_speed_mph": 10.0,
-      "wind_speed_kt": 8.69,
-      "wind_direction_deg": 45,
+      "wind_speed_mph": 11.5,
+      "wind_speed_kt": 10.0,
+      "wind_direction_deg": 40,
       "wind_direction_compass": "NE",
-      "wind_class": "onshore",
-      "wind_source": "hourly-forecast",
+      "wind_class": "cross-onshore",
+      "wind_source": "gridpoint",
       "air_f": 70,
       "rip_risk": "high",
       "dead_low": false,
       "insight": {
         "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is NE at 10 mph (onshore), so stay on the sand."
+        "sentence": "Rip current risk is high and wind is NE at 12 mph (cross-onshore), so stay on the sand."
       },
       "spots": {
         "rc_reef": {
@@ -750,20 +784,21 @@
       "color": "red",
       "label_status": "AVOID",
       "reasons": [
-        "rip risk high"
+        "rip risk high",
+        "cross-onshore wind over 10 kt"
       ],
-      "wind_speed_mph": 10.0,
-      "wind_speed_kt": 8.69,
+      "wind_speed_mph": 15.0,
+      "wind_speed_kt": 13.03,
       "wind_direction_deg": 23,
       "wind_direction_compass": "NNE",
       "wind_class": "cross-onshore",
       "wind_source": "hourly-forecast",
-      "air_f": 70,
+      "air_f": 71,
       "rip_risk": "high",
       "dead_low": false,
       "insight": {
         "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is NNE at 10 mph (cross-onshore), so stay on the sand."
+        "sentence": "Rip current risk is high and wind is NNE at 15 mph (cross-onshore), so stay on the sand."
       },
       "spots": {
         "rc_reef": {
@@ -804,7 +839,7 @@
       "wind_direction_compass": "NNE",
       "wind_class": "cross-onshore",
       "wind_source": "hourly-forecast",
-      "air_f": 71,
+      "air_f": 70,
       "rip_risk": "high",
       "dead_low": false,
       "insight": {
@@ -850,7 +885,7 @@
       "wind_direction_compass": "NNE",
       "wind_class": "cross-onshore",
       "wind_source": "hourly-forecast",
-      "air_f": 71,
+      "air_f": 70,
       "rip_risk": "high",
       "dead_low": false,
       "insight": {
@@ -896,7 +931,7 @@
       "wind_direction_compass": "NNE",
       "wind_class": "cross-onshore",
       "wind_source": "hourly-forecast",
-      "air_f": 70,
+      "air_f": 69,
       "rip_risk": "high",
       "dead_low": true,
       "insight": {
@@ -929,7 +964,7 @@
   ],
   "insight": {
     "headline": "Scout, don't paddle out",
-    "sentence": "Rip current risk is high and wind is ENE at 10 mph (onshore), so stay on the sand."
+    "sentence": "Rip current risk is high and wind is NNE at 15 mph (cross-onshore), so stay on the sand."
   },
   "spots": {
     "rc_reef": {
@@ -958,7 +993,7 @@
       "name": "NDBC 41113",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-17T11:26:00-05:00",
+      "fetched_at": "2026-12-17T15:26:00-05:00",
       "error": null,
       "detail": "41113"
     },
@@ -966,14 +1001,14 @@
       "name": "NWS MLB hourly MLB 58,56",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-17T12:15:57-05:00",
+      "fetched_at": "2026-12-17T15:52:17-05:00",
       "error": null
     },
     "tides": {
       "name": "CO-OPS 8721604",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-17T12:15:57-05:00",
+      "fetched_at": "2026-12-17T15:52:17-05:00",
       "error": null,
       "detail": "MLLW, Port Canaveral Trident Pier"
     },
