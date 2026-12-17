@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-16T18:17:11-05:00",
+  "generated_at": "2026-12-16T20:44:46-05:00",
   "timezone": "America/New_York",
   "header": {
     "location": "Hightower Beach Park",
     "area": "Satellite Beach, Brevard County, FL",
     "date": "2026-12-16",
     "date_label": "WED \u00b7 DEC 16",
-    "updated": "2026-12-16T18:17:11-05:00",
-    "updated_label": "6:17 PM EST"
+    "updated": "2026-12-16T20:44:46-05:00",
+    "updated_label": "8:44 PM EST"
   },
   "chip": {
     "status": "AVOID",
-    "label": "3-4 ft (waist)",
+    "label": "2-3 ft (waist)",
     "rating": "red"
   },
   "surf": {
-    "height_ft": 3.3,
-    "range_low_ft": 3,
-    "range_high_ft": 4,
-    "range_label": "3-4 ft",
+    "height_ft": 3.0,
+    "range_low_ft": 2,
+    "range_high_ft": 3,
+    "range_label": "2-3 ft",
     "size_label": "waist",
-    "period_s": 11.0,
-    "direction_deg": 93,
+    "period_s": 10.0,
+    "direction_deg": 95,
     "direction_compass": "E"
   },
   "wind": {
-    "speed_mph": 20.0,
-    "speed_kt": 17.38,
-    "direction_deg": 23,
-    "direction_compass": "NNE",
-    "class": "cross-onshore"
+    "speed_mph": 15.0,
+    "speed_kt": 13.03,
+    "direction_deg": 45,
+    "direction_compass": "NE",
+    "class": "onshore"
   },
   "tide": {
-    "state": "falling",
+    "state": "rising",
     "datum": "MLLW",
     "station": "8721604",
     "next_high": {
@@ -41,9 +41,9 @@
       "height_ft": 3.14
     },
     "next_low": {
-      "time": "2026-12-16T18:46:00-05:00",
-      "time_label": "6:46 PM",
-      "height_ft": 0.52
+      "time": "2026-12-17T07:08:00-05:00",
+      "time_label": "7:08 AM THU",
+      "height_ft": 0.83
     },
     "curve": [
       {
@@ -337,6 +337,26 @@
       {
         "time": "2026-12-17T12:00:00-05:00",
         "ft": 2.9
+      },
+      {
+        "time": "2026-12-17T12:30:00-05:00",
+        "ft": 3.06
+      },
+      {
+        "time": "2026-12-17T13:00:00-05:00",
+        "ft": 3.15
+      },
+      {
+        "time": "2026-12-17T13:30:00-05:00",
+        "ft": 3.14
+      },
+      {
+        "time": "2026-12-17T14:00:00-05:00",
+        "ft": 3.04
+      },
+      {
+        "time": "2026-12-17T14:30:00-05:00",
+        "ft": 2.86
       }
     ],
     "extremes": [
@@ -374,6 +394,11 @@
         "time": "2026-12-17T07:08:00-05:00",
         "height_ft": 0.83,
         "type": "L"
+      },
+      {
+        "time": "2026-12-17T13:13:00-05:00",
+        "height_ft": 3.16,
+        "type": "H"
       }
     ]
   },
@@ -407,7 +432,7 @@
       "dead_low": true,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "The tide is near low, waves are 3.3 ft with NNW at 20 mph (cross), and the window is mixed."
+        "sentence": "The tide is near low, waves are 3.0 ft with NNW at 20 mph (cross), and the window is mixed."
       },
       "spots": {
         "rc_reef": {
@@ -452,7 +477,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is NNW at 20 mph (cross), so the face is less clean, with waves about 3.3 ft."
+        "sentence": "Wind is NNW at 20 mph (cross), so the face is less clean, with waves about 3.0 ft."
       },
       "spots": {
         "rc_reef": {
@@ -497,7 +522,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is NNW at 18 mph (cross), so the face is less clean, with waves about 3.3 ft."
+        "sentence": "Wind is NNW at 18 mph (cross), so the face is less clean, with waves about 3.0 ft."
       },
       "spots": {
         "rc_reef": {
@@ -542,7 +567,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is NNW at 17 mph (cross), so the face is less clean, with waves about 3.3 ft."
+        "sentence": "Wind is NNW at 17 mph (cross), so the face is less clean, with waves about 3.0 ft."
       },
       "spots": {
         "rc_reef": {
@@ -587,7 +612,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is NNW at 17 mph (cross), so the face is less clean, with waves about 3.3 ft."
+        "sentence": "Wind is NNW at 17 mph (cross), so the face is less clean, with waves about 3.0 ft."
       },
       "spots": {
         "rc_reef": {
@@ -632,7 +657,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is N at 18 mph (cross), so the face is less clean, with waves about 3.3 ft."
+        "sentence": "Wind is N at 18 mph (cross), so the face is less clean, with waves about 3.0 ft."
       },
       "spots": {
         "rc_reef": {
@@ -677,7 +702,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is N at 20 mph (cross), so the face is less clean, with waves about 3.3 ft."
+        "sentence": "Wind is N at 20 mph (cross), so the face is less clean, with waves about 3.0 ft."
       },
       "spots": {
         "rc_reef": {
@@ -722,7 +747,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is N at 20 mph (cross), so the face is less clean, with waves about 3.3 ft."
+        "sentence": "Wind is N at 20 mph (cross), so the face is less clean, with waves about 3.0 ft."
       },
       "spots": {
         "rc_reef": {
@@ -767,7 +792,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is N at 20 mph (cross), so the face is less clean, with waves about 3.3 ft."
+        "sentence": "Wind is N at 20 mph (cross), so the face is less clean, with waves about 3.0 ft."
       },
       "spots": {
         "rc_reef": {
@@ -936,18 +961,18 @@
       "reasons": [
         "cross-onshore wind over 10 kt"
       ],
-      "wind_speed_mph": 20.0,
-      "wind_speed_kt": 17.38,
-      "wind_direction_deg": 23,
+      "wind_speed_mph": 18.4,
+      "wind_speed_kt": 16.0,
+      "wind_direction_deg": 20,
       "wind_direction_compass": "NNE",
       "wind_class": "cross-onshore",
-      "wind_source": "hourly-forecast",
+      "wind_source": "gridpoint",
       "air_f": 65,
       "rip_risk": "moderate",
       "dead_low": true,
       "insight": {
         "headline": "Scout, don't paddle out",
-        "sentence": "Wind is NNE at 20 mph (cross-onshore) and over 10 knots, so watch from the dune."
+        "sentence": "Wind is NNE at 18 mph (cross-onshore) and over 10 knots, so watch from the dune."
       },
       "spots": {
         "rc_reef": {
@@ -975,7 +1000,7 @@
   ],
   "insight": {
     "headline": "Scout, don't paddle out",
-    "sentence": "Wind is NNE at 20 mph (cross-onshore) and over 10 knots, so watch from the dune."
+    "sentence": "Wind is NE at 15 mph (onshore) and over 10 knots, so watch from the dune."
   },
   "spots": {
     "rc_reef": {
@@ -1004,7 +1029,7 @@
       "name": "NDBC 41113",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-16T17:26:00-05:00",
+      "fetched_at": "2026-12-16T20:26:00-05:00",
       "error": null,
       "detail": "41113"
     },
@@ -1012,14 +1037,14 @@
       "name": "NWS MLB hourly MLB 58,56",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-16T18:17:11-05:00",
+      "fetched_at": "2026-12-16T20:44:46-05:00",
       "error": null
     },
     "tides": {
       "name": "CO-OPS 8721604",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-16T18:17:11-05:00",
+      "fetched_at": "2026-12-16T20:44:46-05:00",
       "error": null,
       "detail": "MLLW, Port Canaveral Trident Pier"
     },
