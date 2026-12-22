@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T18:22:08-05:00",
+  "generated_at": "2026-12-21T21:37:29-05:00",
   "timezone": "America/New_York",
   "header": {
     "location": "Hightower Beach Park",
     "area": "Satellite Beach, Brevard County, FL",
     "date": "2026-12-21",
     "date_label": "MON \u00b7 DEC 21",
-    "updated": "2026-12-21T18:22:08-05:00",
-    "updated_label": "6:22 PM EST"
+    "updated": "2026-12-21T21:37:29-05:00",
+    "updated_label": "9:37 PM EST"
   },
   "chip": {
     "status": "AVOID",
@@ -20,8 +20,8 @@
     "range_high_ft": 3,
     "range_label": "2-3 ft",
     "size_label": "knee-thigh",
-    "period_s": 13.0,
-    "direction_deg": 86,
+    "period_s": 11.0,
+    "direction_deg": 85,
     "direction_compass": "E"
   },
   "wind": {
@@ -337,6 +337,34 @@
       {
         "time": "2026-12-22T12:00:00-05:00",
         "ft": 0.12
+      },
+      {
+        "time": "2026-12-22T12:30:00-05:00",
+        "ft": 0.15
+      },
+      {
+        "time": "2026-12-22T13:00:00-05:00",
+        "ft": 0.29
+      },
+      {
+        "time": "2026-12-22T13:30:00-05:00",
+        "ft": 0.52
+      },
+      {
+        "time": "2026-12-22T14:00:00-05:00",
+        "ft": 0.83
+      },
+      {
+        "time": "2026-12-22T14:30:00-05:00",
+        "ft": 1.18
+      },
+      {
+        "time": "2026-12-22T15:00:00-05:00",
+        "ft": 1.57
+      },
+      {
+        "time": "2026-12-22T15:30:00-05:00",
+        "ft": 1.97
       }
     ],
     "extremes": [
@@ -382,7 +410,7 @@
     "source": "NWS Melbourne surf zone forecast, Southern Brevard Barrier Islands"
   },
   "temps": {
-    "air_f": 70,
+    "air_f": 71,
     "water_f": 68
   },
   "hourly": [
@@ -670,7 +698,7 @@
       "wind_direction_deg": 70,
       "wind_direction_compass": "ENE",
       "wind_class": "onshore",
-      "wind_source": "gridpoint",
+      "wind_source": "previous",
       "air_f": 70,
       "rip_risk": "high",
       "dead_low": false,
@@ -935,18 +963,18 @@
       "reasons": [
         "rip risk high"
       ],
-      "wind_speed_mph": 10.0,
-      "wind_speed_kt": 8.69,
-      "wind_direction_deg": 68,
+      "wind_speed_mph": 8.1,
+      "wind_speed_kt": 7.0,
+      "wind_direction_deg": 70,
       "wind_direction_compass": "ENE",
       "wind_class": "onshore",
-      "wind_source": "hourly-forecast",
+      "wind_source": "gridpoint",
       "air_f": 70,
       "rip_risk": "high",
       "dead_low": false,
       "insight": {
         "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is ENE at 10 mph (onshore), so stay on the sand."
+        "sentence": "Rip current risk is high and wind is ENE at 8 mph (onshore), so stay on the sand."
       },
       "spots": {
         "rc_reef": {
@@ -1003,7 +1031,7 @@
       "name": "NDBC 41113",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-21T17:56:00-05:00",
+      "fetched_at": "2026-12-21T20:56:00-05:00",
       "error": null,
       "detail": "41113"
     },
@@ -1011,14 +1039,14 @@
       "name": "NWS MLB hourly MLB 58,56",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-21T18:22:08-05:00",
+      "fetched_at": "2026-12-21T21:37:29-05:00",
       "error": null
     },
     "tides": {
       "name": "CO-OPS 8721604",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-21T18:22:08-05:00",
+      "fetched_at": "2026-12-21T21:37:29-05:00",
       "error": null,
       "detail": "MLLW, Port Canaveral Trident Pier"
     },
