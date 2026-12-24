@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-23T20:18:54-05:00",
+  "generated_at": "2026-12-24T12:51:09-05:00",
   "timezone": "America/New_York",
   "header": {
     "location": "Hightower Beach Park",
     "area": "Satellite Beach, Brevard County, FL",
-    "date": "2026-12-23",
-    "date_label": "WED \u00b7 DEC 23",
-    "updated": "2026-12-23T20:18:54-05:00",
-    "updated_label": "8:18 PM EST"
+    "date": "2026-12-24",
+    "date_label": "THU \u00b7 DEC 24",
+    "updated": "2026-12-24T12:51:09-05:00",
+    "updated_label": "12:51 PM EST"
   },
   "chip": {
-    "status": "AVOID",
-    "label": "4-5 ft (shoulder)",
-    "rating": "red"
+    "status": "CAUTION",
+    "label": "3-4 ft (waist)",
+    "rating": "blue"
   },
   "surf": {
-    "height_ft": 4.6,
-    "range_low_ft": 4,
-    "range_high_ft": 5,
-    "range_label": "4-5 ft",
-    "size_label": "shoulder",
-    "period_s": 6.0,
-    "direction_deg": 120,
+    "height_ft": 3.3,
+    "range_low_ft": 3,
+    "range_high_ft": 4,
+    "range_label": "3-4 ft",
+    "size_label": "waist",
+    "period_s": 10.0,
+    "direction_deg": 102,
     "direction_compass": "ESE"
   },
   "wind": {
-    "speed_mph": 15.0,
-    "speed_kt": 13.03,
+    "speed_mph": 20.0,
+    "speed_kt": 17.38,
     "direction_deg": 180,
     "direction_compass": "S",
     "class": "cross"
@@ -36,208 +36,16 @@
     "datum": "MLLW",
     "station": "8721604",
     "next_high": {
-      "time": "2026-12-24T07:31:00-05:00",
-      "time_label": "7:31 AM THU",
-      "height_ft": 4.8
+      "time": "2026-12-24T19:47:00-05:00",
+      "time_label": "7:47 PM",
+      "height_ft": 3.38
     },
     "next_low": {
-      "time": "2026-12-24T00:50:00-05:00",
-      "time_label": "12:50 AM THU",
-      "height_ft": -0.77
+      "time": "2026-12-24T13:55:00-05:00",
+      "time_label": "1:55 PM",
+      "height_ft": -0.16
     },
     "curve": [
-      {
-        "time": "2026-12-23T00:00:00-05:00",
-        "ft": -0.64
-      },
-      {
-        "time": "2026-12-23T00:30:00-05:00",
-        "ft": -0.54
-      },
-      {
-        "time": "2026-12-23T01:00:00-05:00",
-        "ft": -0.3
-      },
-      {
-        "time": "2026-12-23T01:30:00-05:00",
-        "ft": 0.06
-      },
-      {
-        "time": "2026-12-23T02:00:00-05:00",
-        "ft": 0.53
-      },
-      {
-        "time": "2026-12-23T02:30:00-05:00",
-        "ft": 1.07
-      },
-      {
-        "time": "2026-12-23T03:00:00-05:00",
-        "ft": 1.66
-      },
-      {
-        "time": "2026-12-23T03:30:00-05:00",
-        "ft": 2.27
-      },
-      {
-        "time": "2026-12-23T04:00:00-05:00",
-        "ft": 2.87
-      },
-      {
-        "time": "2026-12-23T04:30:00-05:00",
-        "ft": 3.44
-      },
-      {
-        "time": "2026-12-23T05:00:00-05:00",
-        "ft": 3.94
-      },
-      {
-        "time": "2026-12-23T05:30:00-05:00",
-        "ft": 4.34
-      },
-      {
-        "time": "2026-12-23T06:00:00-05:00",
-        "ft": 4.6
-      },
-      {
-        "time": "2026-12-23T06:30:00-05:00",
-        "ft": 4.71
-      },
-      {
-        "time": "2026-12-23T07:00:00-05:00",
-        "ft": 4.67
-      },
-      {
-        "time": "2026-12-23T07:30:00-05:00",
-        "ft": 4.49
-      },
-      {
-        "time": "2026-12-23T08:00:00-05:00",
-        "ft": 4.2
-      },
-      {
-        "time": "2026-12-23T08:30:00-05:00",
-        "ft": 3.81
-      },
-      {
-        "time": "2026-12-23T09:00:00-05:00",
-        "ft": 3.32
-      },
-      {
-        "time": "2026-12-23T09:30:00-05:00",
-        "ft": 2.77
-      },
-      {
-        "time": "2026-12-23T10:00:00-05:00",
-        "ft": 2.17
-      },
-      {
-        "time": "2026-12-23T10:30:00-05:00",
-        "ft": 1.58
-      },
-      {
-        "time": "2026-12-23T11:00:00-05:00",
-        "ft": 1.03
-      },
-      {
-        "time": "2026-12-23T11:30:00-05:00",
-        "ft": 0.58
-      },
-      {
-        "time": "2026-12-23T12:00:00-05:00",
-        "ft": 0.24
-      },
-      {
-        "time": "2026-12-23T12:30:00-05:00",
-        "ft": 0.03
-      },
-      {
-        "time": "2026-12-23T13:00:00-05:00",
-        "ft": -0.05
-      },
-      {
-        "time": "2026-12-23T13:30:00-05:00",
-        "ft": 0.01
-      },
-      {
-        "time": "2026-12-23T14:00:00-05:00",
-        "ft": 0.18
-      },
-      {
-        "time": "2026-12-23T14:30:00-05:00",
-        "ft": 0.45
-      },
-      {
-        "time": "2026-12-23T15:00:00-05:00",
-        "ft": 0.8
-      },
-      {
-        "time": "2026-12-23T15:30:00-05:00",
-        "ft": 1.2
-      },
-      {
-        "time": "2026-12-23T16:00:00-05:00",
-        "ft": 1.62
-      },
-      {
-        "time": "2026-12-23T16:30:00-05:00",
-        "ft": 2.06
-      },
-      {
-        "time": "2026-12-23T17:00:00-05:00",
-        "ft": 2.47
-      },
-      {
-        "time": "2026-12-23T17:30:00-05:00",
-        "ft": 2.82
-      },
-      {
-        "time": "2026-12-23T18:00:00-05:00",
-        "ft": 3.09
-      },
-      {
-        "time": "2026-12-23T18:30:00-05:00",
-        "ft": 3.25
-      },
-      {
-        "time": "2026-12-23T19:00:00-05:00",
-        "ft": 3.28
-      },
-      {
-        "time": "2026-12-23T19:30:00-05:00",
-        "ft": 3.17
-      },
-      {
-        "time": "2026-12-23T20:00:00-05:00",
-        "ft": 2.95
-      },
-      {
-        "time": "2026-12-23T20:30:00-05:00",
-        "ft": 2.63
-      },
-      {
-        "time": "2026-12-23T21:00:00-05:00",
-        "ft": 2.23
-      },
-      {
-        "time": "2026-12-23T21:30:00-05:00",
-        "ft": 1.76
-      },
-      {
-        "time": "2026-12-23T22:00:00-05:00",
-        "ft": 1.23
-      },
-      {
-        "time": "2026-12-23T22:30:00-05:00",
-        "ft": 0.7
-      },
-      {
-        "time": "2026-12-23T23:00:00-05:00",
-        "ft": 0.19
-      },
-      {
-        "time": "2026-12-23T23:30:00-05:00",
-        "ft": -0.24
-      },
       {
         "time": "2026-12-24T00:00:00-05:00",
         "ft": -0.56
@@ -353,24 +161,141 @@
       {
         "time": "2026-12-24T14:00:00-05:00",
         "ft": -0.16
+      },
+      {
+        "time": "2026-12-24T14:30:00-05:00",
+        "ft": -0.07
+      },
+      {
+        "time": "2026-12-24T15:00:00-05:00",
+        "ft": 0.14
+      },
+      {
+        "time": "2026-12-24T15:30:00-05:00",
+        "ft": 0.45
+      },
+      {
+        "time": "2026-12-24T16:00:00-05:00",
+        "ft": 0.84
+      },
+      {
+        "time": "2026-12-24T16:30:00-05:00",
+        "ft": 1.26
+      },
+      {
+        "time": "2026-12-24T17:00:00-05:00",
+        "ft": 1.71
+      },
+      {
+        "time": "2026-12-24T17:30:00-05:00",
+        "ft": 2.15
+      },
+      {
+        "time": "2026-12-24T18:00:00-05:00",
+        "ft": 2.57
+      },
+      {
+        "time": "2026-12-24T18:30:00-05:00",
+        "ft": 2.93
+      },
+      {
+        "time": "2026-12-24T19:00:00-05:00",
+        "ft": 3.2
+      },
+      {
+        "time": "2026-12-24T19:30:00-05:00",
+        "ft": 3.35
+      },
+      {
+        "time": "2026-12-24T20:00:00-05:00",
+        "ft": 3.36
+      },
+      {
+        "time": "2026-12-24T20:30:00-05:00",
+        "ft": 3.24
+      },
+      {
+        "time": "2026-12-24T21:00:00-05:00",
+        "ft": 2.99
+      },
+      {
+        "time": "2026-12-24T21:30:00-05:00",
+        "ft": 2.64
+      },
+      {
+        "time": "2026-12-24T22:00:00-05:00",
+        "ft": 2.2
+      },
+      {
+        "time": "2026-12-24T22:30:00-05:00",
+        "ft": 1.7
+      },
+      {
+        "time": "2026-12-24T23:00:00-05:00",
+        "ft": 1.16
+      },
+      {
+        "time": "2026-12-24T23:30:00-05:00",
+        "ft": 0.61
+      },
+      {
+        "time": "2026-12-25T00:00:00-05:00",
+        "ft": 0.1
+      },
+      {
+        "time": "2026-12-25T00:30:00-05:00",
+        "ft": -0.33
+      },
+      {
+        "time": "2026-12-25T01:00:00-05:00",
+        "ft": -0.63
+      },
+      {
+        "time": "2026-12-25T01:30:00-05:00",
+        "ft": -0.79
+      },
+      {
+        "time": "2026-12-25T02:00:00-05:00",
+        "ft": -0.79
+      },
+      {
+        "time": "2026-12-25T02:30:00-05:00",
+        "ft": -0.63
+      },
+      {
+        "time": "2026-12-25T03:00:00-05:00",
+        "ft": -0.32
+      },
+      {
+        "time": "2026-12-25T03:30:00-05:00",
+        "ft": 0.11
+      },
+      {
+        "time": "2026-12-25T04:00:00-05:00",
+        "ft": 0.63
+      },
+      {
+        "time": "2026-12-25T04:30:00-05:00",
+        "ft": 1.22
+      },
+      {
+        "time": "2026-12-25T05:00:00-05:00",
+        "ft": 1.84
+      },
+      {
+        "time": "2026-12-25T05:30:00-05:00",
+        "ft": 2.47
+      },
+      {
+        "time": "2026-12-25T06:00:00-05:00",
+        "ft": 3.08
+      },
+      {
+        "time": "2026-12-25T06:30:00-05:00",
+        "ft": 3.65
       }
     ],
     "extremes": [
-      {
-        "time": "2026-12-22T23:54:00-05:00",
-        "height_ft": -0.64,
-        "type": "L"
-      },
-      {
-        "time": "2026-12-23T06:37:00-05:00",
-        "height_ft": 4.71,
-        "type": "H"
-      },
-      {
-        "time": "2026-12-23T13:02:00-05:00",
-        "height_ft": -0.05,
-        "type": "L"
-      },
       {
         "time": "2026-12-23T18:51:00-05:00",
         "height_ft": 3.28,
@@ -390,40 +315,49 @@
         "time": "2026-12-24T13:55:00-05:00",
         "height_ft": -0.16,
         "type": "L"
+      },
+      {
+        "time": "2026-12-24T19:47:00-05:00",
+        "height_ft": 3.38,
+        "type": "H"
+      },
+      {
+        "time": "2026-12-25T01:45:00-05:00",
+        "height_ft": -0.81,
+        "type": "L"
       }
     ]
   },
   "rip": {
-    "risk": "high",
+    "risk": "moderate",
     "source": "NWS Melbourne surf zone forecast, Southern Brevard Barrier Islands"
   },
   "temps": {
-    "air_f": 74,
+    "air_f": 79,
     "water_f": 70
   },
   "hourly": [
     {
       "hour": 6,
       "label": "6 AM",
-      "start": "2026-12-23T06:00:00-05:00",
-      "color": "red",
-      "label_status": "AVOID",
+      "start": "2026-12-24T06:00:00-05:00",
+      "color": "blue",
+      "label_status": "OK",
       "reasons": [
-        "rip risk high",
-        "cross-onshore wind over 10 kt"
+        "wind is cross and not under 8 kt"
       ],
-      "wind_speed_mph": 15.0,
-      "wind_speed_kt": 13.0,
-      "wind_direction_deg": 140,
-      "wind_direction_compass": "SE",
-      "wind_class": "cross-onshore",
-      "wind_source": "previous",
-      "air_f": 72,
-      "rip_risk": "high",
+      "wind_speed_mph": 13.8,
+      "wind_speed_kt": 12.0,
+      "wind_direction_deg": 180,
+      "wind_direction_compass": "S",
+      "wind_class": "cross",
+      "wind_source": "gridpoint",
+      "air_f": 73,
+      "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
-        "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is SE at 15 mph (cross-onshore), so stay on the sand."
+        "headline": "Check it, then decide",
+        "sentence": "Wind is S at 14 mph (cross), so the face is less clean, with waves about 3.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -433,17 +367,17 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "High rip risk, so scout and don't paddle out"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
           "name": "Hightower",
-          "tag": "More consequence",
-          "tone": "avoid",
+          "tag": "Scout first",
+          "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Peaks can stack up on a solid swell",
-            "Scout, don't paddle out"
+            "Can produce smaller, peaky waves",
+            "Sandier peaks, check for coquina"
           ]
         }
       }
@@ -451,25 +385,24 @@
     {
       "hour": 7,
       "label": "7 AM",
-      "start": "2026-12-23T07:00:00-05:00",
-      "color": "red",
-      "label_status": "AVOID",
+      "start": "2026-12-24T07:00:00-05:00",
+      "color": "blue",
+      "label_status": "OK",
       "reasons": [
-        "rip risk high",
-        "cross-onshore wind over 10 kt"
+        "wind is cross and not under 8 kt"
       ],
       "wind_speed_mph": 13.8,
       "wind_speed_kt": 12.0,
-      "wind_direction_deg": 150,
-      "wind_direction_compass": "SSE",
-      "wind_class": "cross-onshore",
-      "wind_source": "previous",
-      "air_f": 72,
-      "rip_risk": "high",
+      "wind_direction_deg": 180,
+      "wind_direction_compass": "S",
+      "wind_class": "cross",
+      "wind_source": "gridpoint",
+      "air_f": 73,
+      "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
-        "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is SSE at 14 mph (cross-onshore), so stay on the sand."
+        "headline": "Check it, then decide",
+        "sentence": "Wind is S at 14 mph (cross), so the face is less clean, with waves about 3.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -479,17 +412,17 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "High rip risk, so scout and don't paddle out"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
           "name": "Hightower",
-          "tag": "More consequence",
-          "tone": "avoid",
+          "tag": "Scout first",
+          "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Peaks can stack up on a solid swell",
-            "Scout, don't paddle out"
+            "Can produce smaller, peaky waves",
+            "Sandier peaks, check for coquina"
           ]
         }
       }
@@ -497,25 +430,24 @@
     {
       "hour": 8,
       "label": "8 AM",
-      "start": "2026-12-23T08:00:00-05:00",
-      "color": "red",
-      "label_status": "AVOID",
+      "start": "2026-12-24T08:00:00-05:00",
+      "color": "blue",
+      "label_status": "OK",
       "reasons": [
-        "rip risk high",
-        "cross-onshore wind over 10 kt"
+        "wind is cross and not under 8 kt"
       ],
-      "wind_speed_mph": 13.8,
-      "wind_speed_kt": 12.0,
-      "wind_direction_deg": 150,
-      "wind_direction_compass": "SSE",
-      "wind_class": "cross-onshore",
-      "wind_source": "previous",
-      "air_f": 72,
-      "rip_risk": "high",
+      "wind_speed_mph": 15.0,
+      "wind_speed_kt": 13.0,
+      "wind_direction_deg": 180,
+      "wind_direction_compass": "S",
+      "wind_class": "cross",
+      "wind_source": "gridpoint",
+      "air_f": 74,
+      "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
-        "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is SSE at 14 mph (cross-onshore), so stay on the sand."
+        "headline": "Check it, then decide",
+        "sentence": "Wind is S at 15 mph (cross), so the face is less clean, with waves about 3.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -525,17 +457,17 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "High rip risk, so scout and don't paddle out"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
           "name": "Hightower",
-          "tag": "More consequence",
-          "tone": "avoid",
+          "tag": "Scout first",
+          "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Peaks can stack up on a solid swell",
-            "Scout, don't paddle out"
+            "Can produce smaller, peaky waves",
+            "Sandier peaks, check for coquina"
           ]
         }
       }
@@ -543,25 +475,24 @@
     {
       "hour": 9,
       "label": "9 AM",
-      "start": "2026-12-23T09:00:00-05:00",
-      "color": "red",
-      "label_status": "AVOID",
+      "start": "2026-12-24T09:00:00-05:00",
+      "color": "blue",
+      "label_status": "OK",
       "reasons": [
-        "rip risk high",
-        "cross-onshore wind over 10 kt"
+        "wind is cross and not under 8 kt"
       ],
-      "wind_speed_mph": 13.8,
-      "wind_speed_kt": 12.0,
-      "wind_direction_deg": 160,
-      "wind_direction_compass": "SSE",
-      "wind_class": "cross-onshore",
-      "wind_source": "previous",
-      "air_f": 73,
-      "rip_risk": "high",
+      "wind_speed_mph": 16.1,
+      "wind_speed_kt": 14.0,
+      "wind_direction_deg": 180,
+      "wind_direction_compass": "S",
+      "wind_class": "cross",
+      "wind_source": "gridpoint",
+      "air_f": 75,
+      "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
-        "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is SSE at 14 mph (cross-onshore), so stay on the sand."
+        "headline": "Check it, then decide",
+        "sentence": "Wind is S at 16 mph (cross), so the face is less clean, with waves about 3.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -571,17 +502,17 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "High rip risk, so scout and don't paddle out"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
           "name": "Hightower",
-          "tag": "More consequence",
-          "tone": "avoid",
+          "tag": "Scout first",
+          "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Peaks can stack up on a solid swell",
-            "Scout, don't paddle out"
+            "Can produce smaller, peaky waves",
+            "Sandier peaks, check for coquina"
           ]
         }
       }
@@ -589,25 +520,24 @@
     {
       "hour": 10,
       "label": "10 AM",
-      "start": "2026-12-23T10:00:00-05:00",
-      "color": "red",
-      "label_status": "AVOID",
+      "start": "2026-12-24T10:00:00-05:00",
+      "color": "blue",
+      "label_status": "OK",
       "reasons": [
-        "rip risk high",
-        "cross-onshore wind over 10 kt"
+        "wind is cross and not under 8 kt"
       ],
-      "wind_speed_mph": 15.0,
-      "wind_speed_kt": 13.0,
-      "wind_direction_deg": 160,
-      "wind_direction_compass": "SSE",
-      "wind_class": "cross-onshore",
-      "wind_source": "previous",
-      "air_f": 74,
-      "rip_risk": "high",
+      "wind_speed_mph": 17.3,
+      "wind_speed_kt": 15.0,
+      "wind_direction_deg": 180,
+      "wind_direction_compass": "S",
+      "wind_class": "cross",
+      "wind_source": "gridpoint",
+      "air_f": 77,
+      "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
-        "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is SSE at 15 mph (cross-onshore), so stay on the sand."
+        "headline": "Check it, then decide",
+        "sentence": "Wind is S at 17 mph (cross), so the face is less clean, with waves about 3.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -617,17 +547,17 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "High rip risk, so scout and don't paddle out"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
           "name": "Hightower",
-          "tag": "More consequence",
-          "tone": "avoid",
+          "tag": "Scout first",
+          "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Peaks can stack up on a solid swell",
-            "Scout, don't paddle out"
+            "Can produce smaller, peaky waves",
+            "Sandier peaks, check for coquina"
           ]
         }
       }
@@ -635,25 +565,24 @@
     {
       "hour": 11,
       "label": "11 AM",
-      "start": "2026-12-23T11:00:00-05:00",
-      "color": "red",
-      "label_status": "AVOID",
+      "start": "2026-12-24T11:00:00-05:00",
+      "color": "blue",
+      "label_status": "OK",
       "reasons": [
-        "rip risk high",
-        "cross-onshore wind over 10 kt"
+        "wind is cross and not under 8 kt"
       ],
-      "wind_speed_mph": 15.0,
-      "wind_speed_kt": 13.0,
-      "wind_direction_deg": 160,
-      "wind_direction_compass": "SSE",
-      "wind_class": "cross-onshore",
-      "wind_source": "previous",
-      "air_f": 75,
-      "rip_risk": "high",
+      "wind_speed_mph": 17.3,
+      "wind_speed_kt": 15.0,
+      "wind_direction_deg": 180,
+      "wind_direction_compass": "S",
+      "wind_class": "cross",
+      "wind_source": "gridpoint",
+      "air_f": 78,
+      "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
-        "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is SSE at 15 mph (cross-onshore), so stay on the sand."
+        "headline": "Check it, then decide",
+        "sentence": "Wind is S at 17 mph (cross), so the face is less clean, with waves about 3.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -663,17 +592,17 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "High rip risk, so scout and don't paddle out"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
           "name": "Hightower",
-          "tag": "More consequence",
-          "tone": "avoid",
+          "tag": "Scout first",
+          "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Peaks can stack up on a solid swell",
-            "Scout, don't paddle out"
+            "Can produce smaller, peaky waves",
+            "Sandier peaks, check for coquina"
           ]
         }
       }
@@ -681,25 +610,24 @@
     {
       "hour": 12,
       "label": "12 PM",
-      "start": "2026-12-23T12:00:00-05:00",
-      "color": "red",
-      "label_status": "AVOID",
+      "start": "2026-12-24T12:00:00-05:00",
+      "color": "blue",
+      "label_status": "OK",
       "reasons": [
-        "rip risk high",
-        "cross-onshore wind over 10 kt"
+        "wind is cross and not under 8 kt"
       ],
-      "wind_speed_mph": 16.1,
-      "wind_speed_kt": 14.0,
-      "wind_direction_deg": 160,
-      "wind_direction_compass": "SSE",
-      "wind_class": "cross-onshore",
-      "wind_source": "gridpoint",
-      "air_f": 76,
-      "rip_risk": "high",
-      "dead_low": true,
+      "wind_speed_mph": 20.0,
+      "wind_speed_kt": 17.38,
+      "wind_direction_deg": 180,
+      "wind_direction_compass": "S",
+      "wind_class": "cross",
+      "wind_source": "hourly-forecast",
+      "air_f": 79,
+      "rip_risk": "moderate",
+      "dead_low": false,
       "insight": {
-        "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is SSE at 16 mph (cross-onshore), so stay on the sand."
+        "headline": "Check it, then decide",
+        "sentence": "Wind is S at 20 mph (cross), so the face is less clean, with waves about 3.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -709,17 +637,17 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "High rip risk, so scout and don't paddle out"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
           "name": "Hightower",
-          "tag": "More consequence",
-          "tone": "avoid",
+          "tag": "Scout first",
+          "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Peaks can stack up on a solid swell",
-            "Scout, don't paddle out"
+            "Can produce smaller, peaky waves",
+            "Sandier peaks, check for coquina"
           ]
         }
       }
@@ -727,25 +655,25 @@
     {
       "hour": 13,
       "label": "1 PM",
-      "start": "2026-12-23T13:00:00-05:00",
-      "color": "red",
-      "label_status": "AVOID",
+      "start": "2026-12-24T13:00:00-05:00",
+      "color": "blue",
+      "label_status": "OK",
       "reasons": [
-        "rip risk high",
-        "cross-onshore wind over 10 kt"
+        "wind is cross and not under 8 kt",
+        "near low tide"
       ],
-      "wind_speed_mph": 16.1,
-      "wind_speed_kt": 14.0,
-      "wind_direction_deg": 160,
-      "wind_direction_compass": "SSE",
-      "wind_class": "cross-onshore",
-      "wind_source": "gridpoint",
-      "air_f": 76,
-      "rip_risk": "high",
+      "wind_speed_mph": 20.0,
+      "wind_speed_kt": 17.38,
+      "wind_direction_deg": 180,
+      "wind_direction_compass": "S",
+      "wind_class": "cross",
+      "wind_source": "hourly-forecast",
+      "air_f": 80,
+      "rip_risk": "moderate",
       "dead_low": true,
       "insight": {
-        "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is SSE at 16 mph (cross-onshore), so stay on the sand."
+        "headline": "Check it, then decide",
+        "sentence": "The tide is near low, waves are 3.3 ft with S at 20 mph (cross), and the window is mixed."
       },
       "spots": {
         "rc_reef": {
@@ -755,17 +683,17 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "High rip risk, so scout and don't paddle out"
+            "Very shallow near this low tide"
           ]
         },
         "hightower": {
           "name": "Hightower",
-          "tag": "More consequence",
-          "tone": "avoid",
+          "tag": "Scout first",
+          "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Peaks can stack up on a solid swell",
-            "Scout, don't paddle out"
+            "Can produce smaller, peaky waves",
+            "Low tide can expose coquina, so check first"
           ]
         }
       }
@@ -773,25 +701,25 @@
     {
       "hour": 14,
       "label": "2 PM",
-      "start": "2026-12-23T14:00:00-05:00",
-      "color": "red",
-      "label_status": "AVOID",
+      "start": "2026-12-24T14:00:00-05:00",
+      "color": "blue",
+      "label_status": "OK",
       "reasons": [
-        "rip risk high",
-        "cross-onshore wind over 10 kt"
+        "wind is cross and not under 8 kt",
+        "near low tide"
       ],
-      "wind_speed_mph": 16.1,
-      "wind_speed_kt": 14.0,
-      "wind_direction_deg": 160,
-      "wind_direction_compass": "SSE",
-      "wind_class": "cross-onshore",
-      "wind_source": "gridpoint",
-      "air_f": 77,
-      "rip_risk": "high",
-      "dead_low": false,
+      "wind_speed_mph": 20.0,
+      "wind_speed_kt": 17.38,
+      "wind_direction_deg": 180,
+      "wind_direction_compass": "S",
+      "wind_class": "cross",
+      "wind_source": "hourly-forecast",
+      "air_f": 79,
+      "rip_risk": "moderate",
+      "dead_low": true,
       "insight": {
-        "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is SSE at 16 mph (cross-onshore), so stay on the sand."
+        "headline": "Check it, then decide",
+        "sentence": "The tide is near low, waves are 3.3 ft with S at 20 mph (cross), and the window is mixed."
       },
       "spots": {
         "rc_reef": {
@@ -801,17 +729,17 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "High rip risk, so scout and don't paddle out"
+            "Very shallow near this low tide"
           ]
         },
         "hightower": {
           "name": "Hightower",
-          "tag": "More consequence",
-          "tone": "avoid",
+          "tag": "Scout first",
+          "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Peaks can stack up on a solid swell",
-            "Scout, don't paddle out"
+            "Can produce smaller, peaky waves",
+            "Low tide can expose coquina, so check first"
           ]
         }
       }
@@ -819,25 +747,24 @@
     {
       "hour": 15,
       "label": "3 PM",
-      "start": "2026-12-23T15:00:00-05:00",
-      "color": "red",
-      "label_status": "AVOID",
+      "start": "2026-12-24T15:00:00-05:00",
+      "color": "blue",
+      "label_status": "OK",
       "reasons": [
-        "rip risk high",
-        "cross-onshore wind over 10 kt"
+        "wind is cross and not under 8 kt"
       ],
-      "wind_speed_mph": 16.1,
-      "wind_speed_kt": 14.0,
-      "wind_direction_deg": 160,
-      "wind_direction_compass": "SSE",
-      "wind_class": "cross-onshore",
-      "wind_source": "gridpoint",
-      "air_f": 76,
-      "rip_risk": "high",
+      "wind_speed_mph": 20.0,
+      "wind_speed_kt": 17.38,
+      "wind_direction_deg": 180,
+      "wind_direction_compass": "S",
+      "wind_class": "cross",
+      "wind_source": "hourly-forecast",
+      "air_f": 79,
+      "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
-        "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is SSE at 16 mph (cross-onshore), so stay on the sand."
+        "headline": "Check it, then decide",
+        "sentence": "Wind is S at 20 mph (cross), so the face is less clean, with waves about 3.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -847,17 +774,17 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "High rip risk, so scout and don't paddle out"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
           "name": "Hightower",
-          "tag": "More consequence",
-          "tone": "avoid",
+          "tag": "Scout first",
+          "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Peaks can stack up on a solid swell",
-            "Scout, don't paddle out"
+            "Can produce smaller, peaky waves",
+            "Sandier peaks, check for coquina"
           ]
         }
       }
@@ -865,25 +792,24 @@
     {
       "hour": 16,
       "label": "4 PM",
-      "start": "2026-12-23T16:00:00-05:00",
-      "color": "red",
-      "label_status": "AVOID",
+      "start": "2026-12-24T16:00:00-05:00",
+      "color": "blue",
+      "label_status": "OK",
       "reasons": [
-        "rip risk high",
-        "cross-onshore wind over 10 kt"
+        "wind is cross and not under 8 kt"
       ],
-      "wind_speed_mph": 15.0,
-      "wind_speed_kt": 13.0,
-      "wind_direction_deg": 170,
-      "wind_direction_compass": "S",
-      "wind_class": "cross-onshore",
-      "wind_source": "gridpoint",
-      "air_f": 77,
-      "rip_risk": "high",
+      "wind_speed_mph": 20.0,
+      "wind_speed_kt": 17.38,
+      "wind_direction_deg": 203,
+      "wind_direction_compass": "SSW",
+      "wind_class": "cross",
+      "wind_source": "hourly-forecast",
+      "air_f": 78,
+      "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
-        "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is S at 15 mph (cross-onshore), so stay on the sand."
+        "headline": "Check it, then decide",
+        "sentence": "Wind is SSW at 20 mph (cross), so the face is less clean, with waves about 3.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -893,17 +819,17 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "High rip risk, so scout and don't paddle out"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
           "name": "Hightower",
-          "tag": "More consequence",
-          "tone": "avoid",
+          "tag": "Scout first",
+          "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Peaks can stack up on a solid swell",
-            "Scout, don't paddle out"
+            "Can produce smaller, peaky waves",
+            "Sandier peaks, check for coquina"
           ]
         }
       }
@@ -911,25 +837,24 @@
     {
       "hour": 17,
       "label": "5 PM",
-      "start": "2026-12-23T17:00:00-05:00",
-      "color": "red",
-      "label_status": "AVOID",
+      "start": "2026-12-24T17:00:00-05:00",
+      "color": "blue",
+      "label_status": "OK",
       "reasons": [
-        "rip risk high",
-        "cross-onshore wind over 10 kt"
+        "wind is cross and not under 8 kt"
       ],
-      "wind_speed_mph": 13.8,
-      "wind_speed_kt": 12.0,
-      "wind_direction_deg": 170,
-      "wind_direction_compass": "S",
-      "wind_class": "cross-onshore",
-      "wind_source": "gridpoint",
+      "wind_speed_mph": 20.0,
+      "wind_speed_kt": 17.38,
+      "wind_direction_deg": 203,
+      "wind_direction_compass": "SSW",
+      "wind_class": "cross",
+      "wind_source": "hourly-forecast",
       "air_f": 76,
-      "rip_risk": "high",
+      "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
-        "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is S at 14 mph (cross-onshore), so stay on the sand."
+        "headline": "Check it, then decide",
+        "sentence": "Wind is SSW at 20 mph (cross), so the face is less clean, with waves about 3.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -939,17 +864,17 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "High rip risk, so scout and don't paddle out"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
           "name": "Hightower",
-          "tag": "More consequence",
-          "tone": "avoid",
+          "tag": "Scout first",
+          "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Peaks can stack up on a solid swell",
-            "Scout, don't paddle out"
+            "Can produce smaller, peaky waves",
+            "Sandier peaks, check for coquina"
           ]
         }
       }
@@ -957,25 +882,26 @@
     {
       "hour": 18,
       "label": "6 PM",
-      "start": "2026-12-23T18:00:00-05:00",
-      "color": "red",
-      "label_status": "AVOID",
+      "start": "2026-12-24T18:00:00-05:00",
+      "color": "green",
+      "label_status": "GO",
       "reasons": [
-        "rip risk high",
-        "cross-onshore wind over 10 kt"
+        "offshore wind",
+        "waves 3.3 ft",
+        "tide off the low"
       ],
-      "wind_speed_mph": 13.8,
-      "wind_speed_kt": 12.0,
-      "wind_direction_deg": 170,
-      "wind_direction_compass": "S",
-      "wind_class": "cross-onshore",
-      "wind_source": "gridpoint",
-      "air_f": 76,
-      "rip_risk": "high",
+      "wind_speed_mph": 20.0,
+      "wind_speed_kt": 17.38,
+      "wind_direction_deg": 225,
+      "wind_direction_compass": "SW",
+      "wind_class": "offshore",
+      "wind_source": "hourly-forecast",
+      "air_f": 73,
+      "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
-        "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is S at 14 mph (cross-onshore), so stay on the sand."
+        "headline": "Window is open",
+        "sentence": "Waves are 3.3 ft with SW at 20 mph (offshore), and the tide is off the low, so look before you paddle."
       },
       "spots": {
         "rc_reef": {
@@ -985,25 +911,25 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "High rip risk, so scout and don't paddle out"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
           "name": "Hightower",
-          "tag": "More consequence",
-          "tone": "avoid",
+          "tag": "Scout first",
+          "tone": "go",
           "bullets": [
             "Sandier beach-break sections",
-            "Peaks can stack up on a solid swell",
-            "Scout, don't paddle out"
+            "Can produce smaller, peaky waves",
+            "Sandier peaks, check for coquina"
           ]
         }
       }
     }
   ],
   "insight": {
-    "headline": "Scout, don't paddle out",
-    "sentence": "Rip current risk is high and wind is S at 15 mph (cross), so stay on the sand."
+    "headline": "Check it, then decide",
+    "sentence": "Wind is S at 20 mph (cross), so the face is less clean, with waves about 3.3 ft."
   },
   "spots": {
     "rc_reef": {
@@ -1013,17 +939,17 @@
       "bullets": [
         "Coquina reef with shallow, rocky sections",
         "Faster, more powerful lefts",
-        "High rip risk, so scout and don't paddle out"
+        "More power on the reef at this size"
       ]
     },
     "hightower": {
       "name": "Hightower",
-      "tag": "More consequence",
-      "tone": "avoid",
+      "tag": "Scout first",
+      "tone": "go",
       "bullets": [
         "Sandier beach-break sections",
-        "Peaks can stack up on a solid swell",
-        "Scout, don't paddle out"
+        "Can produce smaller, peaky waves",
+        "Sandier peaks, check for coquina"
       ]
     }
   },
@@ -1032,7 +958,7 @@
       "name": "NDBC 41113",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-23T19:56:00-05:00",
+      "fetched_at": "2026-12-24T12:26:00-05:00",
       "error": null,
       "detail": "41113"
     },
@@ -1040,14 +966,14 @@
       "name": "NWS MLB hourly MLB 58,56",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-23T20:18:54-05:00",
+      "fetched_at": "2026-12-24T12:51:09-05:00",
       "error": null
     },
     "tides": {
       "name": "CO-OPS 8721604",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-23T20:18:54-05:00",
+      "fetched_at": "2026-12-24T12:51:09-05:00",
       "error": null,
       "detail": "MLLW, Port Canaveral Trident Pier"
     },
@@ -1055,7 +981,7 @@
       "name": "NWS Melbourne SRF",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-23T11:00:00-05:00",
+      "fetched_at": "2026-12-24T11:00:00-05:00",
       "error": null,
       "detail": "Southern Brevard Barrier Islands"
     }
@@ -1064,12 +990,12 @@
     {
       "name": "REST OF TODAY",
       "risk": "high",
-      "start": "2026-12-23T00:00:00-05:00",
-      "end": "2026-12-24T00:00:00-05:00"
+      "start": "2026-12-24T00:00:00-05:00",
+      "end": "2026-12-25T00:00:00-05:00"
     },
     {
-      "name": "THURSDAY",
-      "risk": "high",
+      "name": "CHRISTMAS DAY",
+      "risk": "moderate",
       "start": "2026-12-24T00:00:00-05:00",
       "end": "2026-12-25T00:00:00-05:00"
     }
