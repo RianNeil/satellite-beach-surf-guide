@@ -310,6 +310,7 @@
       transform: translateX(-50%);
       pointer-events: none;
     }
+    .now[hidden] { display: none !important; }
     .now-pill {
       background: #ffd000;
       border: 3px solid #3a2214;
@@ -810,7 +811,7 @@
           stage.style.left = "";
           stage.style.top = "";
         }
-        if (data) renderBar(currentHour(Date.now()));
+        if (data) renderBar(nyParts(new Date()));
       }
 
       function nyParts(date) {
@@ -854,6 +855,19 @@
 
       function dateLabel(date, parts) {
         return parts.weekday.toUpperCase() + " · " + monthName(date) + " " + parts.d;
+      }
+
+      function isoDate(parts) {
+        return parts.y + "-" + String(parts.mo).padStart(2, "0") + "-" + String(parts.d).padStart(2, "0");
+      }
+
+      function shiftDay(parts, days) {
+        var noon = new Date(Date.UTC(parts.y, parts.mo - 1, parts.d, 17, 0, 0));
+        return nyParts(new Date(noon.getTime() + days * 86400000));
+      }
+
+      function dataIsToday(parts) {
+        return !!data && data.header && data.header.date === isoDate(parts);
       }
 
       function num(value, digits) {
@@ -909,9 +923,10 @@
         return n == null ? "n/a" : n + " ft";
       }
 
-      function renderBar(hourNow) {
+      function renderBar(parts) {
         var grid = document.getElementById("hours");
         var marker = document.getElementById("now");
+        var pill = document.getElementById("now-pill");
         grid.replaceChildren();
         var hours = (data && data.hourly) || [];
         grid.style.setProperty("--hours", String(hours.length || 13));
@@ -929,51 +944,64 @@
           cell.appendChild(tick);
           grid.appendChild(cell);
         });
-        if (!hourNow || !hours.length) {
+        if (!hours.length || !dataIsToday(parts)) {
           marker.hidden = true;
           return;
         }
         var index = -1;
-        for (var i = 0; i < hours.length; i++) {
-          if (hours[i].start === hourNow.start) index = i;
+        var frac = 0;
+        var label = "";
+        if (parts.hour < 6) {
+          index = 0;
+          frac = 0;
+          label = "BEFORE WINDOW";
+        } else if (parts.hour >= 19) {
+          index = hours.length - 1;
+          frac = 1;
+          label = "AFTER WINDOW";
+        } else {
+          for (var i = 0; i < hours.length; i++) {
+            if (hours[i].hour === parts.hour) index = i;
+          }
+          frac = parts.minute / 60;
+          label = (parts.hour % 12 || 12) + ":" + String(parts.minute).padStart(2, "0") + " " + (parts.hour < 12 ? "AM" : "PM");
         }
-        if (index < 0) {
+        if (index < 0 || !grid.children[index]) {
           marker.hidden = true;
           return;
         }
+        pill.textContent = label;
         marker.hidden = false;
-        var minute = (Date.now() - Date.parse(hourNow.start)) / 3600000;
-        minute = Math.max(0, Math.min(1, minute));
-        var pill = document.getElementById("now-pill");
-        var pillW = pill.offsetWidth || 96;
-        if (document.documentElement.classList.contains("tv")) {
-          var width = grid.clientWidth;
-          var styles = window.getComputedStyle(grid);
-          var gap = parseFloat(styles.columnGap) || 0;
-          var col = (width - gap * (hours.length - 1)) / hours.length;
-          var x = index * (col + gap) + minute * col;
-          var left = Math.max(pillW / 2, Math.min(width - pillW / 2, x));
-          marker.style.top = "";
-          marker.style.left = left + "px";
-          return;
-        }
         var cell = grid.children[index];
         var seg = cell.querySelector(".seg");
-        var at = cell.offsetLeft + minute * seg.offsetWidth;
+        var at = cell.offsetLeft + frac * seg.offsetWidth;
         var wrap = grid.parentElement.clientWidth;
-        marker.style.left = Math.max(pillW / 2, Math.min(wrap - pillW / 2, at)) + "px";
-        marker.style.top = Math.max(0, cell.offsetTop - pill.offsetHeight - 4) + "px";
+        var pillW = pill.offsetWidth || 96;
+        marker.style.left = Math.max(pillW / 2, Math.min(Math.max(pillW / 2, wrap - pillW / 2), at)) + "px";
+        if (document.documentElement.classList.contains("tv")) marker.style.top = "";
+        else marker.style.top = Math.max(0, cell.offsetTop - pill.offsetHeight - 4) + "px";
+      }
+
+      function tidePhrase(item, now, parts, kind) {
+        if (!item || !item.time) return null;
+        var when = formatWhen(item.time, parts);
+        var height = feet(item.height_ft != null ? item.height_ft : item.ft);
+        var ahead = Date.parse(item.time) + 60000 >= now;
+        return (ahead ? "Next " + kind : kind) + " " + height + " · " + when;
       }
 
       function renderTide(now, parts) {
         var svg = document.getElementById("tide");
         var curve = (data.tide && data.tide.curve) || [];
         var extremes = (data.tide && data.tide.extremes) || [];
-        var prev = previousExtreme(extremes, now);
-        var nextHigh = upcoming(extremes, now, "H") || data.tide.next_high;
-        var nextLow = upcoming(extremes, now, "L") || data.tide.next_low;
-        var start = now - 8 * 3600000;
-        var end = now + 8 * 3600000;
+        var fresh = dataIsToday(parts);
+        var updated = data.header && data.header.updated ? Date.parse(data.header.updated) : NaN;
+        var anchor = fresh || !isFinite(updated) ? now : updated;
+        var prev = previousExtreme(extremes, anchor);
+        var nextHigh = upcoming(extremes, anchor, "H") || (data.tide && data.tide.next_high);
+        var nextLow = upcoming(extremes, anchor, "L") || (data.tide && data.tide.next_low);
+        var start = anchor - 8 * 3600000;
+        var end = anchor + 8 * 3600000;
         if (prev) start = Math.min(start, Date.parse(prev.time) - 90 * 60000);
         [nextHigh, nextLow].forEach(function (item) {
           if (item && item.time) end = Math.max(end, Date.parse(item.time) + 60 * 60000);
@@ -1018,7 +1046,7 @@
           '<path d="' + fill + '" fill="#9fe3df"></path>' +
           '<path d="' + d + '" fill="none" stroke="#2a9aaf" stroke-width="4" stroke-linejoin="round"></path>'
         );
-        if (now >= start && now <= end) {
+        if (fresh && now >= start && now <= end) {
           var nx = x(now);
           var before = pts[0];
           var after = pts[pts.length - 1];
@@ -1048,14 +1076,13 @@
           state = data.tide.state;
         }
         var tideLine = state.toUpperCase() + " TIDE";
-        if (nextExtreme && nextExtreme.time) {
-          tideLine += " · " + (nextExtreme.type === "H" || nextExtreme === nextHigh && state === "rising" ? "HIGH " : "LOW ");
-          tideLine += formatWhen(nextExtreme.time, parts);
-        }
+        if (nextExtreme && nextExtreme.time) tideLine += " · " + formatWhen(nextExtreme.time, parts);
         text("tide-line", tideLine);
         var bits = [];
-        if (nextHigh && nextHigh.time) bits.push("Next high " + feet(nextHigh.height_ft != null ? nextHigh.height_ft : nextHigh.ft) + " · " + formatWhen(nextHigh.time, parts));
-        if (nextLow && nextLow.time) bits.push("Next low " + feet(nextLow.height_ft != null ? nextLow.height_ft : nextLow.ft) + " · " + formatWhen(nextLow.time, parts));
+        var highText = tidePhrase(nextHigh, now, parts, "high");
+        var lowText = tidePhrase(nextLow, now, parts, "low");
+        if (highText) bits.push(highText);
+        if (lowText) bits.push(lowText);
         text("tide-next", bits.join("   ") || "Tide unavailable");
       }
 
@@ -1078,9 +1105,13 @@
         var nowDate = new Date();
         var now = nowDate.getTime();
         var parts = nyParts(nowDate);
-        text("date", dateLabel(nowDate, parts));
-        text("clock", clockLabel(parts));
         var header = data.header || {};
+        var todayIso = isoDate(parts);
+        var yestIso = isoDate(shiftDay(parts, -1));
+        if (!header.date || header.date === todayIso) text("date", dateLabel(nowDate, parts));
+        else if (header.date === yestIso) text("date", "YESTERDAY · " + (header.date_label || header.date));
+        else text("date", header.date_label || header.date);
+        text("clock", clockLabel(parts));
         text("location", header.location || "Hightower Beach Park");
         text("area", header.area || "Satellite Beach, Brevard County, FL");
         var updated = document.getElementById("updated");
@@ -1090,7 +1121,7 @@
           return data.sources && data.sources[key] && data.sources[key].stale;
         });
         var age = header.updated ? now - Date.parse(header.updated) : 0;
-        if (stale || age > 8 * 3600000) {
+        if (stale || age > 8 * 3600000 || (header.date && header.date !== todayIso)) {
           var mark = document.createElement("span");
           mark.className = "stale";
           mark.textContent = "STALE";
@@ -1125,9 +1156,7 @@
         side.innerHTML = airText + ' · <span class="water">' + waterText + "</span>";
         text("temp-line", airText + " · " + waterText);
         renderTide(now, parts);
-        renderBar(hour);
-        var pill = document.getElementById("now-pill");
-        pill.textContent = (parts.hour % 12 || 12) + ":" + String(parts.minute).padStart(2, "0") + " " + (parts.hour < 12 ? "AM" : "PM");
+        renderBar(parts);
         var insight = (hour && hour.insight) || data.insight || {};
         text("headline", insight.headline || "—");
         text("sentence", insight.sentence || "");
@@ -1136,10 +1165,19 @@
         if (spots.hightower) fillSpot("ht", spots.hightower);
       }
 
-      function load() {
-        fetch("data.json?t=" + Date.now(), { cache: "no-store" }).then(function (response) {
+      var RAW_DATA = "https://raw.githubusercontent.com/RianNeil/satellite-beach-surf-guide/main/data.json";
+
+      function fetchJson(url) {
+        return fetch(url, { cache: "no-store" }).then(function (response) {
           if (!response.ok) throw new Error("missing data");
           return response.json();
+        });
+      }
+
+      function load() {
+        var bust = "?t=" + Date.now();
+        fetchJson(RAW_DATA + bust).catch(function () {
+          return fetchJson("data.json" + bust);
         }).then(function (json) {
           data = json;
           paint();
