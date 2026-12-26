@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-25T16:45:09-05:00",
+  "generated_at": "2026-12-25T20:01:41-05:00",
   "timezone": "America/New_York",
   "header": {
     "location": "Hightower Beach Park",
     "area": "Satellite Beach, Brevard County, FL",
     "date": "2026-12-25",
     "date_label": "FRI \u00b7 DEC 25",
-    "updated": "2026-12-25T16:45:09-05:00",
-    "updated_label": "4:45 PM EST"
+    "updated": "2026-12-25T20:01:41-05:00",
+    "updated_label": "8:01 PM EST"
   },
   "chip": {
     "status": "CAUTION",
-    "label": "2-3 ft (waist)",
+    "label": "3-4 ft (waist)",
     "rating": "blue"
   },
   "surf": {
-    "height_ft": 2.6,
-    "range_low_ft": 2,
-    "range_high_ft": 3,
-    "range_label": "2-3 ft",
+    "height_ft": 3.3,
+    "range_low_ft": 3,
+    "range_high_ft": 4,
+    "range_label": "3-4 ft",
     "size_label": "waist",
-    "period_s": 10.0,
-    "direction_deg": 100,
+    "period_s": 9.0,
+    "direction_deg": 90,
     "direction_compass": "E"
   },
   "wind": {
     "speed_mph": 15.0,
     "speed_kt": 13.03,
-    "direction_deg": 338,
-    "direction_compass": "NNW",
+    "direction_deg": 0,
+    "direction_compass": "N",
     "class": "cross"
   },
   "tide": {
@@ -325,6 +325,34 @@
       {
         "time": "2026-12-26T10:30:00-05:00",
         "ft": 4.18
+      },
+      {
+        "time": "2026-12-26T11:00:00-05:00",
+        "ft": 3.8
+      },
+      {
+        "time": "2026-12-26T11:30:00-05:00",
+        "ft": 3.33
+      },
+      {
+        "time": "2026-12-26T12:00:00-05:00",
+        "ft": 2.78
+      },
+      {
+        "time": "2026-12-26T12:30:00-05:00",
+        "ft": 2.19
+      },
+      {
+        "time": "2026-12-26T13:00:00-05:00",
+        "ft": 1.58
+      },
+      {
+        "time": "2026-12-26T13:30:00-05:00",
+        "ft": 1.01
+      },
+      {
+        "time": "2026-12-26T14:00:00-05:00",
+        "ft": 0.52
       }
     ],
     "extremes": [
@@ -394,7 +422,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is NW at 22 mph (cross), so the face is less clean, with waves about 2.6 ft."
+        "sentence": "Wind is NW at 22 mph (cross), so the face is less clean, with waves about 3.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -404,7 +432,7 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "Moderate rip risk, more consequence"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
@@ -439,7 +467,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is NW at 23 mph (cross), so the face is less clean, with waves about 2.6 ft."
+        "sentence": "Wind is NW at 23 mph (cross), so the face is less clean, with waves about 3.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -449,7 +477,7 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "Moderate rip risk, more consequence"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
@@ -478,13 +506,13 @@
       "wind_direction_deg": 320,
       "wind_direction_compass": "NW",
       "wind_class": "cross",
-      "wind_source": "gridpoint",
+      "wind_source": "previous",
       "air_f": 50,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is NW at 22 mph (cross), so the face is less clean, with waves about 2.6 ft."
+        "sentence": "Wind is NW at 22 mph (cross), so the face is less clean, with waves about 3.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -494,7 +522,7 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "Moderate rip risk, more consequence"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
@@ -523,13 +551,13 @@
       "wind_direction_deg": 330,
       "wind_direction_compass": "NNW",
       "wind_class": "cross",
-      "wind_source": "gridpoint",
+      "wind_source": "previous",
       "air_f": 50,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is NNW at 20 mph (cross), so the face is less clean, with waves about 2.6 ft."
+        "sentence": "Wind is NNW at 20 mph (cross), so the face is less clean, with waves about 3.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -539,7 +567,7 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "Moderate rip risk, more consequence"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
@@ -568,13 +596,13 @@
       "wind_direction_deg": 330,
       "wind_direction_compass": "NNW",
       "wind_class": "cross",
-      "wind_source": "gridpoint",
+      "wind_source": "previous",
       "air_f": 52,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is NNW at 20 mph (cross), so the face is less clean, with waves about 2.6 ft."
+        "sentence": "Wind is NNW at 20 mph (cross), so the face is less clean, with waves about 3.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -584,7 +612,7 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "Moderate rip risk, more consequence"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
@@ -613,13 +641,13 @@
       "wind_direction_deg": 330,
       "wind_direction_compass": "NNW",
       "wind_class": "cross",
-      "wind_source": "gridpoint",
+      "wind_source": "previous",
       "air_f": 51,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is NNW at 18 mph (cross), so the face is less clean, with waves about 2.6 ft."
+        "sentence": "Wind is NNW at 18 mph (cross), so the face is less clean, with waves about 3.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -629,7 +657,7 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "Moderate rip risk, more consequence"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
@@ -664,7 +692,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is NNW at 17 mph (cross), so the face is less clean, with waves about 2.6 ft."
+        "sentence": "Wind is NNW at 17 mph (cross), so the face is less clean, with waves about 3.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -674,7 +702,7 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "Moderate rip risk, more consequence"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
@@ -709,7 +737,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is NNW at 17 mph (cross), so the face is less clean, with waves about 2.6 ft."
+        "sentence": "Wind is NNW at 17 mph (cross), so the face is less clean, with waves about 3.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -719,7 +747,7 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "Moderate rip risk, more consequence"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
@@ -755,7 +783,7 @@
       "dead_low": true,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "The tide is near low, waves are 2.6 ft with NNW at 17 mph (cross), and the window is mixed."
+        "sentence": "The tide is near low, waves are 3.3 ft with NNW at 17 mph (cross), and the window is mixed."
       },
       "spots": {
         "rc_reef": {
@@ -801,7 +829,7 @@
       "dead_low": true,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "The tide is near low, waves are 2.6 ft with NNW at 18 mph (cross), and the window is mixed."
+        "sentence": "The tide is near low, waves are 3.3 ft with NNW at 18 mph (cross), and the window is mixed."
       },
       "spots": {
         "rc_reef": {
@@ -835,18 +863,18 @@
       "reasons": [
         "wind is cross and not under 8 kt"
       ],
-      "wind_speed_mph": 15.0,
-      "wind_speed_kt": 13.03,
-      "wind_direction_deg": 338,
+      "wind_speed_mph": 17.3,
+      "wind_speed_kt": 15.0,
+      "wind_direction_deg": 340,
       "wind_direction_compass": "NNW",
       "wind_class": "cross",
-      "wind_source": "hourly-forecast",
+      "wind_source": "gridpoint",
       "air_f": 52,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is NNW at 15 mph (cross), so the face is less clean, with waves about 2.6 ft."
+        "sentence": "Wind is NNW at 17 mph (cross), so the face is less clean, with waves about 3.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -856,7 +884,7 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "Moderate rip risk, more consequence"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
@@ -880,18 +908,18 @@
       "reasons": [
         "wind is cross and not under 8 kt"
       ],
-      "wind_speed_mph": 15.0,
-      "wind_speed_kt": 13.03,
-      "wind_direction_deg": 0,
+      "wind_speed_mph": 17.3,
+      "wind_speed_kt": 15.0,
+      "wind_direction_deg": 350,
       "wind_direction_compass": "N",
       "wind_class": "cross",
-      "wind_source": "hourly-forecast",
+      "wind_source": "gridpoint",
       "air_f": 52,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is N at 15 mph (cross), so the face is less clean, with waves about 2.6 ft."
+        "sentence": "Wind is N at 17 mph (cross), so the face is less clean, with waves about 3.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -901,7 +929,7 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "Moderate rip risk, more consequence"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
@@ -925,18 +953,18 @@
       "reasons": [
         "wind is cross and not under 8 kt"
       ],
-      "wind_speed_mph": 15.0,
-      "wind_speed_kt": 13.03,
-      "wind_direction_deg": 0,
+      "wind_speed_mph": 16.1,
+      "wind_speed_kt": 14.0,
+      "wind_direction_deg": 350,
       "wind_direction_compass": "N",
       "wind_class": "cross",
-      "wind_source": "hourly-forecast",
+      "wind_source": "gridpoint",
       "air_f": 52,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is N at 15 mph (cross), so the face is less clean, with waves about 2.6 ft."
+        "sentence": "Wind is N at 16 mph (cross), so the face is less clean, with waves about 3.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -946,7 +974,7 @@
           "bullets": [
             "Coquina reef with shallow, rocky sections",
             "Faster, more powerful lefts",
-            "Moderate rip risk, more consequence"
+            "More power on the reef at this size"
           ]
         },
         "hightower": {
@@ -964,7 +992,7 @@
   ],
   "insight": {
     "headline": "Check it, then decide",
-    "sentence": "Wind is NNW at 15 mph (cross), so the face is less clean, with waves about 2.6 ft."
+    "sentence": "Wind is N at 15 mph (cross), so the face is less clean, with waves about 3.3 ft."
   },
   "spots": {
     "rc_reef": {
@@ -974,7 +1002,7 @@
       "bullets": [
         "Coquina reef with shallow, rocky sections",
         "Faster, more powerful lefts",
-        "Moderate rip risk, more consequence"
+        "More power on the reef at this size"
       ]
     },
     "hightower": {
@@ -993,7 +1021,7 @@
       "name": "NDBC 41113",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-25T15:56:00-05:00",
+      "fetched_at": "2026-12-25T19:26:00-05:00",
       "error": null,
       "detail": "41113"
     },
@@ -1001,14 +1029,14 @@
       "name": "NWS MLB hourly MLB 58,56",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-25T16:45:09-05:00",
+      "fetched_at": "2026-12-25T20:01:41-05:00",
       "error": null
     },
     "tides": {
       "name": "CO-OPS 8721604",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-25T16:45:09-05:00",
+      "fetched_at": "2026-12-25T20:01:41-05:00",
       "error": null,
       "detail": "MLLW, Port Canaveral Trident Pier"
     },
