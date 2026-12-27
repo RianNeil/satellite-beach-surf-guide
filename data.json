@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-26T19:31:52-05:00",
+  "generated_at": "2026-12-27T12:27:22-05:00",
   "timezone": "America/New_York",
   "header": {
     "location": "Hightower Beach Park",
     "area": "Satellite Beach, Brevard County, FL",
-    "date": "2026-12-26",
-    "date_label": "SAT \u00b7 DEC 26",
-    "updated": "2026-12-26T19:31:52-05:00",
-    "updated_label": "7:31 PM EST"
+    "date": "2026-12-27",
+    "date_label": "SUN \u00b7 DEC 27",
+    "updated": "2026-12-27T12:27:22-05:00",
+    "updated_label": "12:27 PM EST"
   },
   "chip": {
     "status": "AVOID",
@@ -21,223 +21,31 @@
     "range_label": "2-3 ft",
     "size_label": "waist",
     "period_s": 10.0,
-    "direction_deg": 103,
+    "direction_deg": 106,
     "direction_compass": "ESE"
   },
   "wind": {
-    "speed_mph": 15.0,
-    "speed_kt": 13.03,
-    "direction_deg": 68,
-    "direction_compass": "ENE",
-    "class": "onshore"
+    "speed_mph": 5.0,
+    "speed_kt": 4.34,
+    "direction_deg": 203,
+    "direction_compass": "SSW",
+    "class": "cross"
   },
   "tide": {
-    "state": "rising",
+    "state": "falling",
     "datum": "MLLW",
     "station": "8721604",
     "next_high": {
-      "time": "2026-12-26T21:37:00-05:00",
-      "time_label": "9:37 PM",
+      "time": "2026-12-27T22:35:00-05:00",
+      "time_label": "10:35 PM",
       "height_ft": 3.47
     },
     "next_low": {
-      "time": "2026-12-27T03:36:00-05:00",
-      "time_label": "3:36 AM SUN",
-      "height_ft": -0.52
+      "time": "2026-12-27T16:33:00-05:00",
+      "time_label": "4:33 PM",
+      "height_ft": -0.17
     },
     "curve": [
-      {
-        "time": "2026-12-26T00:00:00-05:00",
-        "ft": 1.14
-      },
-      {
-        "time": "2026-12-26T00:30:00-05:00",
-        "ft": 0.6
-      },
-      {
-        "time": "2026-12-26T01:00:00-05:00",
-        "ft": 0.1
-      },
-      {
-        "time": "2026-12-26T01:30:00-05:00",
-        "ft": -0.31
-      },
-      {
-        "time": "2026-12-26T02:00:00-05:00",
-        "ft": -0.59
-      },
-      {
-        "time": "2026-12-26T02:30:00-05:00",
-        "ft": -0.71
-      },
-      {
-        "time": "2026-12-26T03:00:00-05:00",
-        "ft": -0.68
-      },
-      {
-        "time": "2026-12-26T03:30:00-05:00",
-        "ft": -0.5
-      },
-      {
-        "time": "2026-12-26T04:00:00-05:00",
-        "ft": -0.19
-      },
-      {
-        "time": "2026-12-26T04:30:00-05:00",
-        "ft": 0.23
-      },
-      {
-        "time": "2026-12-26T05:00:00-05:00",
-        "ft": 0.74
-      },
-      {
-        "time": "2026-12-26T05:30:00-05:00",
-        "ft": 1.3
-      },
-      {
-        "time": "2026-12-26T06:00:00-05:00",
-        "ft": 1.89
-      },
-      {
-        "time": "2026-12-26T06:30:00-05:00",
-        "ft": 2.5
-      },
-      {
-        "time": "2026-12-26T07:00:00-05:00",
-        "ft": 3.09
-      },
-      {
-        "time": "2026-12-26T07:30:00-05:00",
-        "ft": 3.64
-      },
-      {
-        "time": "2026-12-26T08:00:00-05:00",
-        "ft": 4.09
-      },
-      {
-        "time": "2026-12-26T08:30:00-05:00",
-        "ft": 4.42
-      },
-      {
-        "time": "2026-12-26T09:00:00-05:00",
-        "ft": 4.58
-      },
-      {
-        "time": "2026-12-26T09:30:00-05:00",
-        "ft": 4.59
-      },
-      {
-        "time": "2026-12-26T10:00:00-05:00",
-        "ft": 4.45
-      },
-      {
-        "time": "2026-12-26T10:30:00-05:00",
-        "ft": 4.18
-      },
-      {
-        "time": "2026-12-26T11:00:00-05:00",
-        "ft": 3.8
-      },
-      {
-        "time": "2026-12-26T11:30:00-05:00",
-        "ft": 3.33
-      },
-      {
-        "time": "2026-12-26T12:00:00-05:00",
-        "ft": 2.78
-      },
-      {
-        "time": "2026-12-26T12:30:00-05:00",
-        "ft": 2.19
-      },
-      {
-        "time": "2026-12-26T13:00:00-05:00",
-        "ft": 1.58
-      },
-      {
-        "time": "2026-12-26T13:30:00-05:00",
-        "ft": 1.01
-      },
-      {
-        "time": "2026-12-26T14:00:00-05:00",
-        "ft": 0.52
-      },
-      {
-        "time": "2026-12-26T14:30:00-05:00",
-        "ft": 0.14
-      },
-      {
-        "time": "2026-12-26T15:00:00-05:00",
-        "ft": -0.1
-      },
-      {
-        "time": "2026-12-26T15:30:00-05:00",
-        "ft": -0.2
-      },
-      {
-        "time": "2026-12-26T16:00:00-05:00",
-        "ft": -0.17
-      },
-      {
-        "time": "2026-12-26T16:30:00-05:00",
-        "ft": -0.02
-      },
-      {
-        "time": "2026-12-26T17:00:00-05:00",
-        "ft": 0.23
-      },
-      {
-        "time": "2026-12-26T17:30:00-05:00",
-        "ft": 0.56
-      },
-      {
-        "time": "2026-12-26T18:00:00-05:00",
-        "ft": 0.96
-      },
-      {
-        "time": "2026-12-26T18:30:00-05:00",
-        "ft": 1.4
-      },
-      {
-        "time": "2026-12-26T19:00:00-05:00",
-        "ft": 1.86
-      },
-      {
-        "time": "2026-12-26T19:30:00-05:00",
-        "ft": 2.33
-      },
-      {
-        "time": "2026-12-26T20:00:00-05:00",
-        "ft": 2.77
-      },
-      {
-        "time": "2026-12-26T20:30:00-05:00",
-        "ft": 3.12
-      },
-      {
-        "time": "2026-12-26T21:00:00-05:00",
-        "ft": 3.36
-      },
-      {
-        "time": "2026-12-26T21:30:00-05:00",
-        "ft": 3.47
-      },
-      {
-        "time": "2026-12-26T22:00:00-05:00",
-        "ft": 3.43
-      },
-      {
-        "time": "2026-12-26T22:30:00-05:00",
-        "ft": 3.27
-      },
-      {
-        "time": "2026-12-26T23:00:00-05:00",
-        "ft": 3.01
-      },
-      {
-        "time": "2026-12-26T23:30:00-05:00",
-        "ft": 2.65
-      },
       {
         "time": "2026-12-27T00:00:00-05:00",
         "ft": 2.22
@@ -349,29 +157,141 @@
       {
         "time": "2026-12-27T13:30:00-05:00",
         "ft": 1.93
+      },
+      {
+        "time": "2026-12-27T14:00:00-05:00",
+        "ft": 1.37
+      },
+      {
+        "time": "2026-12-27T14:30:00-05:00",
+        "ft": 0.85
+      },
+      {
+        "time": "2026-12-27T15:00:00-05:00",
+        "ft": 0.42
+      },
+      {
+        "time": "2026-12-27T15:30:00-05:00",
+        "ft": 0.1
+      },
+      {
+        "time": "2026-12-27T16:00:00-05:00",
+        "ft": -0.09
+      },
+      {
+        "time": "2026-12-27T16:30:00-05:00",
+        "ft": -0.17
+      },
+      {
+        "time": "2026-12-27T17:00:00-05:00",
+        "ft": -0.12
+      },
+      {
+        "time": "2026-12-27T17:30:00-05:00",
+        "ft": 0.04
+      },
+      {
+        "time": "2026-12-27T18:00:00-05:00",
+        "ft": 0.29
+      },
+      {
+        "time": "2026-12-27T18:30:00-05:00",
+        "ft": 0.63
+      },
+      {
+        "time": "2026-12-27T19:00:00-05:00",
+        "ft": 1.03
+      },
+      {
+        "time": "2026-12-27T19:30:00-05:00",
+        "ft": 1.48
+      },
+      {
+        "time": "2026-12-27T20:00:00-05:00",
+        "ft": 1.95
+      },
+      {
+        "time": "2026-12-27T20:30:00-05:00",
+        "ft": 2.41
+      },
+      {
+        "time": "2026-12-27T21:00:00-05:00",
+        "ft": 2.83
+      },
+      {
+        "time": "2026-12-27T21:30:00-05:00",
+        "ft": 3.16
+      },
+      {
+        "time": "2026-12-27T22:00:00-05:00",
+        "ft": 3.38
+      },
+      {
+        "time": "2026-12-27T22:30:00-05:00",
+        "ft": 3.47
+      },
+      {
+        "time": "2026-12-27T23:00:00-05:00",
+        "ft": 3.43
+      },
+      {
+        "time": "2026-12-27T23:30:00-05:00",
+        "ft": 3.28
+      },
+      {
+        "time": "2026-12-28T00:00:00-05:00",
+        "ft": 3.03
+      },
+      {
+        "time": "2026-12-28T00:30:00-05:00",
+        "ft": 2.69
+      },
+      {
+        "time": "2026-12-28T01:00:00-05:00",
+        "ft": 2.28
+      },
+      {
+        "time": "2026-12-28T01:30:00-05:00",
+        "ft": 1.81
+      },
+      {
+        "time": "2026-12-28T02:00:00-05:00",
+        "ft": 1.31
+      },
+      {
+        "time": "2026-12-28T02:30:00-05:00",
+        "ft": 0.83
+      },
+      {
+        "time": "2026-12-28T03:00:00-05:00",
+        "ft": 0.41
+      },
+      {
+        "time": "2026-12-28T03:30:00-05:00",
+        "ft": 0.08
+      },
+      {
+        "time": "2026-12-28T04:00:00-05:00",
+        "ft": -0.14
+      },
+      {
+        "time": "2026-12-28T04:30:00-05:00",
+        "ft": -0.24
+      },
+      {
+        "time": "2026-12-28T05:00:00-05:00",
+        "ft": -0.22
+      },
+      {
+        "time": "2026-12-28T05:30:00-05:00",
+        "ft": -0.08
+      },
+      {
+        "time": "2026-12-28T06:00:00-05:00",
+        "ft": 0.17
       }
     ],
     "extremes": [
-      {
-        "time": "2026-12-25T20:42:00-05:00",
-        "height_ft": 3.44,
-        "type": "H"
-      },
-      {
-        "time": "2026-12-26T02:39:00-05:00",
-        "height_ft": -0.72,
-        "type": "L"
-      },
-      {
-        "time": "2026-12-26T09:16:00-05:00",
-        "height_ft": 4.61,
-        "type": "H"
-      },
-      {
-        "time": "2026-12-26T15:37:00-05:00",
-        "height_ft": -0.2,
-        "type": "L"
-      },
       {
         "time": "2026-12-26T21:37:00-05:00",
         "height_ft": 3.47,
@@ -386,6 +306,21 @@
         "time": "2026-12-27T10:08:00-05:00",
         "height_ft": 4.33,
         "type": "H"
+      },
+      {
+        "time": "2026-12-27T16:33:00-05:00",
+        "height_ft": -0.17,
+        "type": "L"
+      },
+      {
+        "time": "2026-12-27T22:35:00-05:00",
+        "height_ft": 3.47,
+        "type": "H"
+      },
+      {
+        "time": "2026-12-28T04:39:00-05:00",
+        "height_ft": -0.25,
+        "type": "L"
       }
     ]
   },
@@ -394,32 +329,31 @@
     "source": "NWS Melbourne surf zone forecast, Southern Brevard Barrier Islands"
   },
   "temps": {
-    "air_f": 68,
+    "air_f": 72,
     "water_f": 68
   },
   "hourly": [
     {
       "hour": 6,
       "label": "6 AM",
-      "start": "2026-12-26T06:00:00-05:00",
+      "start": "2026-12-27T06:00:00-05:00",
       "color": "red",
       "label_status": "AVOID",
       "reasons": [
-        "rip risk high",
-        "onshore wind over 10 kt"
+        "rip risk high"
       ],
-      "wind_speed_mph": 15.0,
-      "wind_speed_kt": 13.0,
-      "wind_direction_deg": 50,
-      "wind_direction_compass": "NE",
-      "wind_class": "onshore",
-      "wind_source": "previous",
-      "air_f": 60,
+      "wind_speed_mph": 4.6,
+      "wind_speed_kt": 4.0,
+      "wind_direction_deg": 320,
+      "wind_direction_compass": "NW",
+      "wind_class": "cross",
+      "wind_source": "gridpoint",
+      "air_f": 69,
       "rip_risk": "high",
       "dead_low": false,
       "insight": {
         "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is NE at 15 mph (onshore), so stay on the sand."
+        "sentence": "Rip current risk is high and wind is NW at 5 mph (cross), so stay on the sand."
       },
       "spots": {
         "rc_reef": {
@@ -447,25 +381,24 @@
     {
       "hour": 7,
       "label": "7 AM",
-      "start": "2026-12-26T07:00:00-05:00",
+      "start": "2026-12-27T07:00:00-05:00",
       "color": "red",
       "label_status": "AVOID",
       "reasons": [
-        "rip risk high",
-        "onshore wind over 10 kt"
+        "rip risk high"
       ],
-      "wind_speed_mph": 16.1,
-      "wind_speed_kt": 14.0,
-      "wind_direction_deg": 60,
-      "wind_direction_compass": "ENE",
-      "wind_class": "onshore",
-      "wind_source": "previous",
-      "air_f": 52,
+      "wind_speed_mph": 4.6,
+      "wind_speed_kt": 4.0,
+      "wind_direction_deg": 310,
+      "wind_direction_compass": "NW",
+      "wind_class": "offshore",
+      "wind_source": "gridpoint",
+      "air_f": 68,
       "rip_risk": "high",
       "dead_low": false,
       "insight": {
         "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is ENE at 16 mph (onshore), so stay on the sand."
+        "sentence": "Rip current risk is high and wind is NW at 5 mph (offshore), so stay on the sand."
       },
       "spots": {
         "rc_reef": {
@@ -493,25 +426,24 @@
     {
       "hour": 8,
       "label": "8 AM",
-      "start": "2026-12-26T08:00:00-05:00",
+      "start": "2026-12-27T08:00:00-05:00",
       "color": "red",
       "label_status": "AVOID",
       "reasons": [
-        "rip risk high",
-        "onshore wind over 10 kt"
+        "rip risk high"
       ],
-      "wind_speed_mph": 16.1,
-      "wind_speed_kt": 14.0,
-      "wind_direction_deg": 70,
-      "wind_direction_compass": "ENE",
-      "wind_class": "onshore",
-      "wind_source": "previous",
-      "air_f": 58,
+      "wind_speed_mph": 4.6,
+      "wind_speed_kt": 4.0,
+      "wind_direction_deg": 320,
+      "wind_direction_compass": "NW",
+      "wind_class": "cross",
+      "wind_source": "gridpoint",
+      "air_f": 68,
       "rip_risk": "high",
       "dead_low": false,
       "insight": {
         "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is ENE at 16 mph (onshore), so stay on the sand."
+        "sentence": "Rip current risk is high and wind is NW at 5 mph (cross), so stay on the sand."
       },
       "spots": {
         "rc_reef": {
@@ -539,25 +471,24 @@
     {
       "hour": 9,
       "label": "9 AM",
-      "start": "2026-12-26T09:00:00-05:00",
+      "start": "2026-12-27T09:00:00-05:00",
       "color": "red",
       "label_status": "AVOID",
       "reasons": [
-        "rip risk high",
-        "onshore wind over 10 kt"
+        "rip risk high"
       ],
-      "wind_speed_mph": 16.1,
-      "wind_speed_kt": 14.0,
-      "wind_direction_deg": 70,
-      "wind_direction_compass": "ENE",
-      "wind_class": "onshore",
-      "wind_source": "previous",
-      "air_f": 58,
+      "wind_speed_mph": 4.6,
+      "wind_speed_kt": 4.0,
+      "wind_direction_deg": 330,
+      "wind_direction_compass": "NNW",
+      "wind_class": "cross",
+      "wind_source": "gridpoint",
+      "air_f": 68,
       "rip_risk": "high",
       "dead_low": false,
       "insight": {
         "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is ENE at 16 mph (onshore), so stay on the sand."
+        "sentence": "Rip current risk is high and wind is NNW at 5 mph (cross), so stay on the sand."
       },
       "spots": {
         "rc_reef": {
@@ -585,25 +516,24 @@
     {
       "hour": 10,
       "label": "10 AM",
-      "start": "2026-12-26T10:00:00-05:00",
+      "start": "2026-12-27T10:00:00-05:00",
       "color": "red",
       "label_status": "AVOID",
       "reasons": [
-        "rip risk high",
-        "onshore wind over 10 kt"
+        "rip risk high"
       ],
-      "wind_speed_mph": 13.8,
-      "wind_speed_kt": 12.0,
-      "wind_direction_deg": 60,
-      "wind_direction_compass": "ENE",
-      "wind_class": "onshore",
-      "wind_source": "previous",
-      "air_f": 63,
+      "wind_speed_mph": 4.6,
+      "wind_speed_kt": 4.0,
+      "wind_direction_deg": 190,
+      "wind_direction_compass": "S",
+      "wind_class": "cross",
+      "wind_source": "gridpoint",
+      "air_f": 70,
       "rip_risk": "high",
       "dead_low": false,
       "insight": {
         "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is ENE at 14 mph (onshore), so stay on the sand."
+        "sentence": "Rip current risk is high and wind is S at 5 mph (cross), so stay on the sand."
       },
       "spots": {
         "rc_reef": {
@@ -631,25 +561,24 @@
     {
       "hour": 11,
       "label": "11 AM",
-      "start": "2026-12-26T11:00:00-05:00",
+      "start": "2026-12-27T11:00:00-05:00",
       "color": "red",
       "label_status": "AVOID",
       "reasons": [
-        "rip risk high",
-        "onshore wind over 10 kt"
+        "rip risk high"
       ],
-      "wind_speed_mph": 13.8,
-      "wind_speed_kt": 12.0,
-      "wind_direction_deg": 70,
-      "wind_direction_compass": "ENE",
-      "wind_class": "onshore",
-      "wind_source": "previous",
-      "air_f": 67,
+      "wind_speed_mph": 5.8,
+      "wind_speed_kt": 5.0,
+      "wind_direction_deg": 180,
+      "wind_direction_compass": "S",
+      "wind_class": "cross",
+      "wind_source": "gridpoint",
+      "air_f": 71,
       "rip_risk": "high",
       "dead_low": false,
       "insight": {
         "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is ENE at 14 mph (onshore), so stay on the sand."
+        "sentence": "Rip current risk is high and wind is S at 6 mph (cross), so stay on the sand."
       },
       "spots": {
         "rc_reef": {
@@ -677,25 +606,24 @@
     {
       "hour": 12,
       "label": "12 PM",
-      "start": "2026-12-26T12:00:00-05:00",
+      "start": "2026-12-27T12:00:00-05:00",
       "color": "red",
       "label_status": "AVOID",
       "reasons": [
-        "rip risk high",
-        "onshore wind over 10 kt"
+        "rip risk high"
       ],
-      "wind_speed_mph": 13.8,
-      "wind_speed_kt": 12.0,
-      "wind_direction_deg": 70,
-      "wind_direction_compass": "ENE",
-      "wind_class": "onshore",
-      "wind_source": "gridpoint",
-      "air_f": 68,
+      "wind_speed_mph": 5.0,
+      "wind_speed_kt": 4.34,
+      "wind_direction_deg": 203,
+      "wind_direction_compass": "SSW",
+      "wind_class": "cross",
+      "wind_source": "hourly-forecast",
+      "air_f": 72,
       "rip_risk": "high",
       "dead_low": false,
       "insight": {
         "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is ENE at 14 mph (onshore), so stay on the sand."
+        "sentence": "Rip current risk is high and wind is SSW at 5 mph (cross), so stay on the sand."
       },
       "spots": {
         "rc_reef": {
@@ -723,25 +651,24 @@
     {
       "hour": 13,
       "label": "1 PM",
-      "start": "2026-12-26T13:00:00-05:00",
+      "start": "2026-12-27T13:00:00-05:00",
       "color": "red",
       "label_status": "AVOID",
       "reasons": [
-        "rip risk high",
-        "onshore wind over 10 kt"
+        "rip risk high"
       ],
-      "wind_speed_mph": 13.8,
-      "wind_speed_kt": 12.0,
-      "wind_direction_deg": 70,
-      "wind_direction_compass": "ENE",
-      "wind_class": "onshore",
-      "wind_source": "gridpoint",
-      "air_f": 69,
+      "wind_speed_mph": 10.0,
+      "wind_speed_kt": 8.69,
+      "wind_direction_deg": 203,
+      "wind_direction_compass": "SSW",
+      "wind_class": "cross",
+      "wind_source": "hourly-forecast",
+      "air_f": 73,
       "rip_risk": "high",
       "dead_low": false,
       "insight": {
         "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is ENE at 14 mph (onshore), so stay on the sand."
+        "sentence": "Rip current risk is high and wind is SSW at 10 mph (cross), so stay on the sand."
       },
       "spots": {
         "rc_reef": {
@@ -769,25 +696,24 @@
     {
       "hour": 14,
       "label": "2 PM",
-      "start": "2026-12-26T14:00:00-05:00",
+      "start": "2026-12-27T14:00:00-05:00",
       "color": "red",
       "label_status": "AVOID",
       "reasons": [
-        "rip risk high",
-        "onshore wind over 10 kt"
+        "rip risk high"
       ],
-      "wind_speed_mph": 12.7,
-      "wind_speed_kt": 11.0,
-      "wind_direction_deg": 70,
-      "wind_direction_compass": "ENE",
-      "wind_class": "onshore",
-      "wind_source": "gridpoint",
-      "air_f": 69,
+      "wind_speed_mph": 10.0,
+      "wind_speed_kt": 8.69,
+      "wind_direction_deg": 203,
+      "wind_direction_compass": "SSW",
+      "wind_class": "cross",
+      "wind_source": "hourly-forecast",
+      "air_f": 73,
       "rip_risk": "high",
       "dead_low": false,
       "insight": {
         "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is ENE at 13 mph (onshore), so stay on the sand."
+        "sentence": "Rip current risk is high and wind is SSW at 10 mph (cross), so stay on the sand."
       },
       "spots": {
         "rc_reef": {
@@ -815,25 +741,24 @@
     {
       "hour": 15,
       "label": "3 PM",
-      "start": "2026-12-26T15:00:00-05:00",
+      "start": "2026-12-27T15:00:00-05:00",
       "color": "red",
       "label_status": "AVOID",
       "reasons": [
-        "rip risk high",
-        "onshore wind over 10 kt"
+        "rip risk high"
       ],
-      "wind_speed_mph": 12.7,
-      "wind_speed_kt": 11.0,
-      "wind_direction_deg": 60,
-      "wind_direction_compass": "ENE",
-      "wind_class": "onshore",
-      "wind_source": "gridpoint",
-      "air_f": 69,
+      "wind_speed_mph": 10.0,
+      "wind_speed_kt": 8.69,
+      "wind_direction_deg": 203,
+      "wind_direction_compass": "SSW",
+      "wind_class": "cross",
+      "wind_source": "hourly-forecast",
+      "air_f": 74,
       "rip_risk": "high",
-      "dead_low": true,
+      "dead_low": false,
       "insight": {
         "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is ENE at 13 mph (onshore), so stay on the sand."
+        "sentence": "Rip current risk is high and wind is SSW at 10 mph (cross), so stay on the sand."
       },
       "spots": {
         "rc_reef": {
@@ -861,25 +786,24 @@
     {
       "hour": 16,
       "label": "4 PM",
-      "start": "2026-12-26T16:00:00-05:00",
+      "start": "2026-12-27T16:00:00-05:00",
       "color": "red",
       "label_status": "AVOID",
       "reasons": [
-        "rip risk high",
-        "onshore wind over 10 kt"
+        "rip risk high"
       ],
-      "wind_speed_mph": 12.7,
-      "wind_speed_kt": 11.0,
-      "wind_direction_deg": 60,
-      "wind_direction_compass": "ENE",
-      "wind_class": "onshore",
-      "wind_source": "gridpoint",
-      "air_f": 69,
+      "wind_speed_mph": 10.0,
+      "wind_speed_kt": 8.69,
+      "wind_direction_deg": 225,
+      "wind_direction_compass": "SW",
+      "wind_class": "offshore",
+      "wind_source": "hourly-forecast",
+      "air_f": 73,
       "rip_risk": "high",
       "dead_low": true,
       "insight": {
         "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is ENE at 13 mph (onshore), so stay on the sand."
+        "sentence": "Rip current risk is high and wind is SW at 10 mph (offshore), so stay on the sand."
       },
       "spots": {
         "rc_reef": {
@@ -907,25 +831,24 @@
     {
       "hour": 17,
       "label": "5 PM",
-      "start": "2026-12-26T17:00:00-05:00",
+      "start": "2026-12-27T17:00:00-05:00",
       "color": "red",
       "label_status": "AVOID",
       "reasons": [
-        "rip risk high",
-        "onshore wind over 10 kt"
+        "rip risk high"
       ],
-      "wind_speed_mph": 12.7,
-      "wind_speed_kt": 11.0,
-      "wind_direction_deg": 60,
-      "wind_direction_compass": "ENE",
-      "wind_class": "onshore",
-      "wind_source": "gridpoint",
-      "air_f": 69,
+      "wind_speed_mph": 10.0,
+      "wind_speed_kt": 8.69,
+      "wind_direction_deg": 225,
+      "wind_direction_compass": "SW",
+      "wind_class": "offshore",
+      "wind_source": "hourly-forecast",
+      "air_f": 73,
       "rip_risk": "high",
-      "dead_low": false,
+      "dead_low": true,
       "insight": {
         "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is ENE at 13 mph (onshore), so stay on the sand."
+        "sentence": "Rip current risk is high and wind is SW at 10 mph (offshore), so stay on the sand."
       },
       "spots": {
         "rc_reef": {
@@ -953,25 +876,24 @@
     {
       "hour": 18,
       "label": "6 PM",
-      "start": "2026-12-26T18:00:00-05:00",
+      "start": "2026-12-27T18:00:00-05:00",
       "color": "red",
       "label_status": "AVOID",
       "reasons": [
-        "rip risk high",
-        "onshore wind over 10 kt"
+        "rip risk high"
       ],
-      "wind_speed_mph": 12.7,
-      "wind_speed_kt": 11.0,
-      "wind_direction_deg": 60,
-      "wind_direction_compass": "ENE",
-      "wind_class": "onshore",
-      "wind_source": "gridpoint",
-      "air_f": 69,
+      "wind_speed_mph": 10.0,
+      "wind_speed_kt": 8.69,
+      "wind_direction_deg": 225,
+      "wind_direction_compass": "SW",
+      "wind_class": "offshore",
+      "wind_source": "hourly-forecast",
+      "air_f": 72,
       "rip_risk": "high",
       "dead_low": false,
       "insight": {
         "headline": "Scout, don't paddle out",
-        "sentence": "Rip current risk is high and wind is ENE at 13 mph (onshore), so stay on the sand."
+        "sentence": "Rip current risk is high and wind is SW at 10 mph (offshore), so stay on the sand."
       },
       "spots": {
         "rc_reef": {
@@ -999,7 +921,7 @@
   ],
   "insight": {
     "headline": "Scout, don't paddle out",
-    "sentence": "Rip current risk is high and wind is ENE at 15 mph (onshore), so stay on the sand."
+    "sentence": "Rip current risk is high and wind is SSW at 5 mph (cross), so stay on the sand."
   },
   "spots": {
     "rc_reef": {
@@ -1028,7 +950,7 @@
       "name": "NDBC 41113",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-26T18:56:00-05:00",
+      "fetched_at": "2026-12-27T11:56:00-05:00",
       "error": null,
       "detail": "41113"
     },
@@ -1036,14 +958,14 @@
       "name": "NWS MLB hourly MLB 58,56",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-26T19:31:52-05:00",
+      "fetched_at": "2026-12-27T12:27:22-05:00",
       "error": null
     },
     "tides": {
       "name": "CO-OPS 8721604",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-26T19:31:52-05:00",
+      "fetched_at": "2026-12-27T12:27:22-05:00",
       "error": null,
       "detail": "MLLW, Port Canaveral Trident Pier"
     },
@@ -1051,7 +973,7 @@
       "name": "NWS Melbourne SRF",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-26T11:00:00-05:00",
+      "fetched_at": "2026-12-27T11:00:00-05:00",
       "error": null,
       "detail": "Southern Brevard Barrier Islands"
     }
@@ -1060,14 +982,14 @@
     {
       "name": "REST OF TODAY",
       "risk": "high",
-      "start": "2026-12-26T00:00:00-05:00",
-      "end": "2026-12-27T00:00:00-05:00"
-    },
-    {
-      "name": "SUNDAY",
-      "risk": "high",
       "start": "2026-12-27T00:00:00-05:00",
       "end": "2026-12-28T00:00:00-05:00"
+    },
+    {
+      "name": "MONDAY",
+      "risk": "moderate",
+      "start": "2026-12-28T00:00:00-05:00",
+      "end": "2026-12-29T00:00:00-05:00"
     }
   ]
 }
