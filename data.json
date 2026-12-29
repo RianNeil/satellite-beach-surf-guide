@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-28T19:49:42-05:00",
+  "generated_at": "2026-12-28T22:34:35-05:00",
   "timezone": "America/New_York",
   "header": {
     "location": "Hightower Beach Park",
     "area": "Satellite Beach, Brevard County, FL",
     "date": "2026-12-28",
     "date_label": "MON \u00b7 DEC 28",
-    "updated": "2026-12-28T19:49:42-05:00",
-    "updated_label": "7:49 PM EST"
+    "updated": "2026-12-28T22:34:35-05:00",
+    "updated_label": "10:34 PM EST"
   },
   "chip": {
     "status": "GO",
-    "label": "1-2 ft (knee-thigh)",
+    "label": "2-3 ft (knee-thigh)",
     "rating": "green"
   },
   "surf": {
-    "height_ft": 2.0,
-    "range_low_ft": 1,
-    "range_high_ft": 2,
-    "range_label": "1-2 ft",
+    "height_ft": 2.3,
+    "range_low_ft": 2,
+    "range_high_ft": 3,
+    "range_label": "2-3 ft",
     "size_label": "knee-thigh",
     "period_s": 11.0,
-    "direction_deg": 109,
-    "direction_compass": "ESE"
+    "direction_deg": 100,
+    "direction_compass": "E"
   },
   "wind": {
     "speed_mph": 5.0,
@@ -349,6 +349,30 @@
       {
         "time": "2026-12-29T13:30:00-05:00",
         "ft": 3.11
+      },
+      {
+        "time": "2026-12-29T14:00:00-05:00",
+        "ft": 2.78
+      },
+      {
+        "time": "2026-12-29T14:30:00-05:00",
+        "ft": 2.4
+      },
+      {
+        "time": "2026-12-29T15:00:00-05:00",
+        "ft": 1.97
+      },
+      {
+        "time": "2026-12-29T15:30:00-05:00",
+        "ft": 1.51
+      },
+      {
+        "time": "2026-12-29T16:00:00-05:00",
+        "ft": 1.06
+      },
+      {
+        "time": "2026-12-29T16:30:00-05:00",
+        "ft": 0.66
       }
     ],
     "extremes": [
@@ -394,7 +418,7 @@
     "source": "NWS Melbourne surf zone forecast, Southern Brevard Barrier Islands"
   },
   "temps": {
-    "air_f": 56,
+    "air_f": 53,
     "water_f": 67
   },
   "hourly": [
@@ -413,7 +437,7 @@
       "wind_direction_compass": null,
       "wind_class": null,
       "wind_source": null,
-      "air_f": 61,
+      "air_f": 56,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
@@ -463,7 +487,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is NW at 14 mph (cross), so the face is less clean, with waves about 2.0 ft."
+        "sentence": "Wind is NW at 14 mph (cross), so the face is less clean, with waves about 2.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -508,7 +532,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is NW at 13 mph (cross), so the face is less clean, with waves about 2.0 ft."
+        "sentence": "Wind is NW at 13 mph (cross), so the face is less clean, with waves about 2.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -553,7 +577,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is NW at 13 mph (cross), so the face is less clean, with waves about 2.0 ft."
+        "sentence": "Wind is NW at 13 mph (cross), so the face is less clean, with waves about 2.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -598,7 +622,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is NW at 13 mph (cross), so the face is less clean, with waves about 2.0 ft."
+        "sentence": "Wind is NW at 13 mph (cross), so the face is less clean, with waves about 2.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -643,7 +667,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "Wind is NW at 12 mph (cross), so the face is less clean, with waves about 2.0 ft."
+        "sentence": "Wind is NW at 12 mph (cross), so the face is less clean, with waves about 2.3 ft."
       },
       "spots": {
         "rc_reef": {
@@ -676,7 +700,7 @@
       "label_status": "GO",
       "reasons": [
         "offshore wind",
-        "waves 2.0 ft",
+        "waves 2.3 ft",
         "tide off the low"
       ],
       "wind_speed_mph": 11.5,
@@ -684,13 +708,13 @@
       "wind_direction_deg": 310,
       "wind_direction_compass": "NW",
       "wind_class": "offshore",
-      "wind_source": "gridpoint",
+      "wind_source": "previous",
       "air_f": 60,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Window is open",
-        "sentence": "Waves are 2.0 ft with NW at 12 mph (offshore), and the tide is off the low, so look before you paddle."
+        "sentence": "Waves are 2.3 ft with NW at 12 mph (offshore), and the tide is off the low, so look before you paddle."
       },
       "spots": {
         "rc_reef": {
@@ -723,7 +747,7 @@
       "label_status": "GO",
       "reasons": [
         "offshore wind",
-        "waves 2.0 ft",
+        "waves 2.3 ft",
         "tide off the low"
       ],
       "wind_speed_mph": 10.4,
@@ -731,13 +755,13 @@
       "wind_direction_deg": 310,
       "wind_direction_compass": "NW",
       "wind_class": "offshore",
-      "wind_source": "gridpoint",
+      "wind_source": "previous",
       "air_f": 60,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Window is open",
-        "sentence": "Waves are 2.0 ft with NW at 10 mph (offshore), and the tide is off the low, so look before you paddle."
+        "sentence": "Waves are 2.3 ft with NW at 10 mph (offshore), and the tide is off the low, so look before you paddle."
       },
       "spots": {
         "rc_reef": {
@@ -770,7 +794,7 @@
       "label_status": "GO",
       "reasons": [
         "wind under 8 kt",
-        "waves 2.0 ft",
+        "waves 2.3 ft",
         "tide off the low"
       ],
       "wind_speed_mph": 8.1,
@@ -778,13 +802,13 @@
       "wind_direction_deg": 320,
       "wind_direction_compass": "NW",
       "wind_class": "cross",
-      "wind_source": "gridpoint",
+      "wind_source": "previous",
       "air_f": 60,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Window is open",
-        "sentence": "Waves are 2.0 ft with NW at 8 mph (cross), and the tide is off the low, so look before you paddle."
+        "sentence": "Waves are 2.3 ft with NW at 8 mph (cross), and the tide is off the low, so look before you paddle."
       },
       "spots": {
         "rc_reef": {
@@ -817,7 +841,7 @@
       "label_status": "GO",
       "reasons": [
         "wind under 8 kt",
-        "waves 2.0 ft",
+        "waves 2.3 ft",
         "tide off the low"
       ],
       "wind_speed_mph": 5.8,
@@ -825,13 +849,13 @@
       "wind_direction_deg": 320,
       "wind_direction_compass": "NW",
       "wind_class": "cross",
-      "wind_source": "gridpoint",
+      "wind_source": "previous",
       "air_f": 61,
       "rip_risk": "moderate",
       "dead_low": false,
       "insight": {
         "headline": "Window is open",
-        "sentence": "Waves are 2.0 ft with NW at 6 mph (cross), and the tide is off the low, so look before you paddle."
+        "sentence": "Waves are 2.3 ft with NW at 6 mph (cross), and the tide is off the low, so look before you paddle."
       },
       "spots": {
         "rc_reef": {
@@ -876,7 +900,7 @@
       "dead_low": true,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "The tide is near low, waves are 2.0 ft with NW at 5 mph (offshore), and the window is mixed."
+        "sentence": "The tide is near low, waves are 2.3 ft with NW at 5 mph (offshore), and the window is mixed."
       },
       "spots": {
         "rc_reef": {
@@ -921,7 +945,7 @@
       "dead_low": true,
       "insight": {
         "headline": "Check it, then decide",
-        "sentence": "The tide is near low, waves are 2.0 ft with NW at 3 mph (offshore), and the window is mixed."
+        "sentence": "The tide is near low, waves are 2.3 ft with NW at 3 mph (offshore), and the window is mixed."
       },
       "spots": {
         "rc_reef": {
@@ -954,7 +978,7 @@
       "label_status": "GO",
       "reasons": [
         "offshore wind",
-        "waves 2.0 ft",
+        "waves 2.3 ft",
         "tide off the low"
       ],
       "wind_speed_mph": 3.5,
@@ -968,7 +992,7 @@
       "dead_low": false,
       "insight": {
         "headline": "Window is open",
-        "sentence": "Waves are 2.0 ft with NW at 3 mph (offshore), and the tide is off the low, so look before you paddle."
+        "sentence": "Waves are 2.3 ft with NW at 3 mph (offshore), and the tide is off the low, so look before you paddle."
       },
       "spots": {
         "rc_reef": {
@@ -996,7 +1020,7 @@
   ],
   "insight": {
     "headline": "Window is open",
-    "sentence": "Waves are 2.0 ft with WNW at 5 mph (offshore), and the tide is off the low, so look before you paddle."
+    "sentence": "Waves are 2.3 ft with WNW at 5 mph (offshore), and the tide is off the low, so look before you paddle."
   },
   "spots": {
     "rc_reef": {
@@ -1025,7 +1049,7 @@
       "name": "NDBC 41113",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-28T19:26:00-05:00",
+      "fetched_at": "2026-12-28T21:56:00-05:00",
       "error": null,
       "detail": "41113"
     },
@@ -1033,14 +1057,14 @@
       "name": "NWS MLB hourly MLB 58,56",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-28T19:49:42-05:00",
+      "fetched_at": "2026-12-28T22:34:35-05:00",
       "error": null
     },
     "tides": {
       "name": "CO-OPS 8721604",
       "ok": true,
       "stale": false,
-      "fetched_at": "2026-12-28T19:49:42-05:00",
+      "fetched_at": "2026-12-28T22:34:35-05:00",
       "error": null,
       "detail": "MLLW, Port Canaveral Trident Pier"
     },
