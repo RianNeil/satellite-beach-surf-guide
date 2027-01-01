@@ -1281,6 +1281,19 @@ def build_document(now, waves, wind_for, air_for, curve, extremes, rip_spans_lis
     return document
 
 
+def comparable(document):
+    """Drop clocks so a rerun with the same conditions does not rewrite the file."""
+    copy = json.loads(json.dumps(document))
+    copy.pop("generated_at", None)
+    header = copy.get("header") or {}
+    header.pop("updated", None)
+    header.pop("updated_label", None)
+    for source in (copy.get("sources") or {}).values():
+        if isinstance(source, dict):
+            source.pop("fetched_at", None)
+    return copy
+
+
 def write_data(document):
     tmp = DATA_PATH.with_suffix(".json.tmp")
     tmp.write_text(json.dumps(document, indent=2) + "\n", encoding="utf-8")
@@ -1333,6 +1346,10 @@ def main():
         print("all sources failed and no previous data.json", file=sys.stderr)
         return 1
     document = build_document(now, waves, wind_for, air_for, curve, extremes, spans, sources)
+    if previous and comparable(previous) == comparable(document):
+        print("conditions unchanged")
+        print_summary(previous)
+        return 0
     write_data(document)
     print_summary(document)
     return 0
